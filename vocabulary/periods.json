@@ -1,0 +1,30 @@
+{
+ "facet": "periods",
+ "about": "When the music was written. The years are a guide to the term, not a rule checked by CI.",
+ "terms": [
+  {
+   "id": "baroque",
+   "label": "Baroque",
+   "alt": [],
+   "from": 1600,
+   "to": 1750,
+   "note": "About 1600 to 1750."
+  },
+  {
+   "id": "classical",
+   "label": "Classical",
+   "alt": [],
+   "from": 1750,
+   "to": 1820,
+   "note": "About 1750 to 1820."
+  },
+  {
+   "id": "romantic",
+   "label": "Romantic",
+   "alt": ["Romanticism"],
+   "from": 1820,
+   "to": 1910,
+   "note": "About 1820 to 1910, including music written in that style later."
+  }
+ ]
+}

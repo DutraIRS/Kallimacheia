@@ -1,0 +1,35 @@
+{
+ "facet": "instruments",
+ "about": "What a piece is written for. A narrower term lists its pieces under the broader one too (a piano piece is a keyboard piece).",
+ "terms": [
+  {
+   "id": "keyboard",
+   "label": "Keyboard",
+   "plural": "Keyboard",
+   "alt": [],
+   "note": "Any keyboard instrument. Used on its own only for music that does not say which one."
+  },
+  {
+   "id": "piano",
+   "label": "Piano",
+   "plural": "Piano",
+   "alt": ["Pianoforte", "Pianofortes", "Fortepiano"],
+   "broader": "keyboard",
+   "note": "Piano, including music printed for pianoforte or fortepiano. Two pianos: repeat the term."
+   },
+   {
+   "id": "violin",
+   "label": "Violin",
+   "plural": "Violin",
+   "alt": ["Violins"],
+   "note": "Violin. Two violins: repeat the term."
+   },
+  {
+   "id": "flute",
+   "label": "Flute",
+   "plural": "Flute",
+   "alt": ["Flutes", "Flûte"],
+   "note": "Flute. Two flutes: repeat the term."
+  }
+   ]
+}

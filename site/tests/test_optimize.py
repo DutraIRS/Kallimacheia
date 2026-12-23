@@ -1,0 +1,104 @@
+"""The optimized edition: A4, no publisher's numbers, and a part of a page moved to its top."""
+
+from __future__ import annotations
+
+import re
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from optimize import optimize  # noqa: E402
+
+PLACE = "\\once \\override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . {}))\n"
+
+
+def piece(*places: float, lead: str = "") -> str:
+    lines = "".join(PLACE.format(at) + "c'1 | \\break\n" for at in places)
+    return (
+        '#(set-default-paper-size "letter")\n#(set-global-staff-size 20)\n'
+        "\\paper {\n  left-margin = 10\\mm\n  right-margin = 10\\mm\n}\n"
+        f"study = {{\n{lines}}}\n{lead}"
+        '\\markup "Study"\n\\score { \\new Staff \\study }\n\\markup "17549"\n'
+    )
+
+
+class OptimizeTest(unittest.TestCase):
+    def test_letter_becomes_a4_without_the_plate_number(self):
+        text = optimize(piece(10.0))
+        self.assertIn('(set-default-paper-size "a4")', text)
+        self.assertNotIn("17549", text)
+        self.assertIn("left-margin = 15.00\\mm", text)
+
+    def test_a_plate_number_goes_with_the_letters_before_it(self):
+        imprint = '\\markup \\line { \\fontsize #-2 "A.L." \\fontsize #-2 "16588" }\n'
+        text = optimize(piece(10.0) + imprint)
+        self.assertNotIn("A.L.", text)
+        self.assertNotIn("16588", text)
+
+    def test_a_piece_from_lower_on_a_page_moves_up_with_its_lines(self):
+        text = optimize(piece(72.0, 84.0, lead='\\euterpes-space "70"\n'))
+        self.assertNotIn("euterpes-space", text)
+        self.assertIn("(Y-offset . 2.00)", text)
+        self.assertIn("(Y-offset . 14.00)", text)
+
+    def test_a_piece_over_two_printed_pages_loses_its_fixed_places(self):
+        text = optimize(piece(100.0, 112.0, 4.0, lead='\\euterpes-space "90"\n'))
+        self.assertNotIn("Y-offset", text)
+
+    def test_a_piece_at_the_top_keeps_its_places(self):
+        self.assertIn("(Y-offset . 10.0)", optimize(piece(10.0, 22.0)))
+
+    def test_the_line_before_a_printed_page_break_still_ends_there(self):
+        text = optimize(piece(100.0, 4.0, lead='\\euterpes-space "90"\n').replace("\\break", "\\pageBreak"))
+        self.assertNotIn("pageBreak", text)
+
+        over = piece(100.0, 4.0, lead='\\euterpes-space "90"\n').replace("c'1 | \\break", "c'1 |\n  \\pageBreak")
+        self.assertEqual(optimize(over).count("\\break"), 2)
+
+    def test_the_empty_room_above_a_piece_leaves_no_markup_behind(self):
+        text = optimize(piece(80.0, 4.0, lead='\\markup \\vspace #20\n\\euterpes-space "6.2"\n'))
+        self.assertNotRegex(text, r'\\markup\s+\\euterpes-space')
+
+    def test_lines_a_little_short_reach_the_right_margin(self):
+        bars = "".join(f'\\euterpes-bars "50 {end}"\n' for end in (110.5, 109.0, 60.0))
+        text = optimize(piece(10.0).replace("study = {\n", "study = {\n" + bars))
+        self.assertIn('"50.4 111.5"', text)
+        self.assertIn('"51.1 111.5"', text)
+        self.assertIn('"50 60.0"', text)
+
+    def test_a_two_sided_book_stands_in_the_middle_of_its_pages(self):
+        text = optimize("\\paper {\n  two-sided = ##t\n  inner-margin = 10\\mm\n  outer-margin = 10\\mm\n}\n")
+        inner, outer = (float(re.search(rf"{side}-margin = ([\d.]+)", text)[1]) for side in ("inner", "outer"))
+        self.assertAlmostEqual(inner + 5.0, outer, places=2)
+
+        text = optimize("\\paper {\n  two-sided = ##t\n  binding-offset = 0\\mm\n  inner-margin = 10\\mm\n  outer-margin = 10\\mm\n}\n")
+        inner, outer = (float(re.search(rf"{side}-margin = ([\d.]+)", text)[1]) for side in ("inner", "outer"))
+        self.assertAlmostEqual(inner, outer, places=2)
+
+    def test_what_is_for_one_edition_only_is_not_in_the_other(self):
+        price = '% facsimile only: begin\n\\markup "Price: 20 fr."\n% facsimile only: end\n'
+        contents = '%{ optimized only:\n\\markup "Contents"\n%}\n'
+        text = optimize(piece(10.0) + price + contents)
+        self.assertNotIn("Price", text)
+        self.assertRegex(text, r'(?m)^\\markup "Contents"$')
+        self.assertNotIn("only:", text)
+        self.assertNotIn("%}", text)
+
+    def test_the_number_of_the_page_a_piece_stood_on_goes(self):
+        marks = '\\markup \\line { \\bold "18" "Nº 23." } % printed page number\n'
+        header = "  oddHeaderMarkup = \\markup \\fromproperty #'page:page-number-string % printed page number\n"
+        text = optimize(piece(10.0).replace("\\paper {\n", "\\paper {\n" + header) + marks + '\\markup "24"\n')
+        self.assertIn('\\bold \\column { " " } "Nº 23." }', text)
+        self.assertIn('oddHeaderMarkup = \\markup \\column { " " }\n', text)
+        self.assertIn('\\markup "24"', text)
+
+    def test_a_mark_without_its_partner_is_an_error(self):
+        for mark in ("% facsimile only: begin", "% facsimile only: end", "%{ optimized only:"):
+            with self.subTest(mark), self.assertRaisesRegex(ValueError, "no partner"):
+                optimize(piece(10.0) + mark + "\n")
+
+
+if __name__ == "__main__":
+    unittest.main()

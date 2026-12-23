@@ -1,0 +1,55 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:  # by hand, from the Actions tab: this is what engraves the PDFs
+
+permissions:
+  contents: read
+
+env:
+  # The Euterpes commit that engraves the PDFs. The scores here were engraved and checked with
+  # 257ea04a, which is not on GitHub yet: name it here once it is, and only then run the job below.
+  EUTERPES: 1abfec87c2cd944c83c28fad3291bcc3f63329ad
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Site
+        run: pip install rational==0.6.2a1 pypdf==6.19.0 pypdfium2
+      - name: Library rules and pages
+        run: python -m unittest discover -s site/tests -v
+      - name: The library itself builds
+        run: python site/build_site.py --out build/ci-site
+
+  pdfs:
+    needs: check
+    if: github.event_name == 'workflow_dispatch'
+    # Windows, because the engraver sets text in Georgia and Arial: with other fonts the lines and
+    # pages would break elsewhere.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: The site and, of Euterpes, what engraving needs
+        run: |
+          pip install rational==0.6.2a1 PySide6-Essentials numpy pypdf==6.19.0 pypdfium2
+          pip install --no-deps "git+https://github.com/DutraIRS/Euterpes@${{ env.EUTERPES }}"
+      - name: Engrave and pack every piece
+        run: python site/engrave.py
+      - name: The library itself builds, with its PDFs
+        run: python site/build_site.py --files build/files
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: build/site
+          include-hidden-files: true

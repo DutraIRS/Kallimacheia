@@ -1,0 +1,51 @@
+{
+ "id": "wohlfahrt-sixty-studies-for-violin-24",
+ "title": "No. 24",
+ "work": "Sixty Studies for the Violin",
+ "number": "24",
+ "catalogue_number": "Op. 45 No. 24",
+ "people": [
+  {
+   "id": "wohlfahrt-franz",
+   "role": "composer"
+  },
+  {
+   "id": "blay-gaston",
+   "role": "editor"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "violin"
+ ],
+ "period": "romantic",
+ "key": "C major",
+ "time": [
+  "3/4"
+ ],
+ "tempo": "Moderato assai",
+ "source": {
+  "edition": "Franz Wohlfahrt, Sixty Studies for the Violin, Op. 45, edited by Gaston Blay (Schirmer's Library of Musical Classics, Vol. 838)",
+  "publisher": "G. Schirmer, Inc.",
+  "place": "New York",
+  "published": 1905,
+  "plate": "17549",
+  "copyright_notice": "Copyright, 1905, by G. Schirmer, Inc.",
+  "pages": "19"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/60_Studies_for_the_Violin,_Op.45_(Wohlfahrt,_Franz)",
+  "sha256": "2c060b0ce6f5abb9e27b2ac0e220ed4e140beaf26df858add28468f226578a39"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-16",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.3.0"
+ },
+ "notes": "Page 19 of the scan, upper part: the page number and Study No. 24 with its printed fingerings, slurs, staccato dots and two hairpins. No. 25, lower on the same page, is a separate piece. Checked bar by bar against the scan a second time on 2026-12-23. The type face, the curves of the slurs and the slant of the beams are Euterpes' own and differ a little from the print. Not yet reviewed by a second person."
+}

@@ -1,0 +1,27 @@
+{
+ "facet": "forms",
+ "about": "What a piece is. The folder it is filed under is the plural of its form.",
+ "terms": [
+  {
+   "id": "method",
+   "label": "Method",
+   "plural": "Methods",
+   "alt": ["Tutor", "School", "Studies and exercises"],
+   "note": "A book of exercises meant to be worked through in order, such as Hanon's The Virtuoso Pianist. A whole method, or one of its parts, is one piece. A single exercise from it is not."
+  },
+  {
+   "id": "etude",
+   "label": "Étude",
+   "plural": "Études",
+   "alt": ["Etude", "Study", "Studies"],
+   "note": "A piece written to train a skill and meant to be played as music. A set of études is one work; each étude is a piece."
+  },
+  {
+   "id": "collection",
+   "label": "Collection",
+   "plural": "Collections",
+   "alt": ["Anthology", "Album"],
+   "note": "Several pieces by different composers in one book. The pieces keep their own forms; the book is filed under collections."
+  }
+ ]
+}

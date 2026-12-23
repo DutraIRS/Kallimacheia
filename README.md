@@ -1,2 +1,71 @@
 # Kallimacheia
-Public-domain sheet music, transcribed from scans into editable LilyPond
+
+Public-domain sheet music, transcribed from scans into editable LilyPond, so that no piece is lost to
+a scan that is hard to find or hard to read.
+
+Each piece comes as a LilyPond score, a `metadata.json` that says where it comes from, and two PDFs
+engraved by [Euterpes](https://github.com/DutraIRS/Euterpes): one that follows the print page by
+page, and one laid out for A4. Anyone can play from a PDF, open the score in Euterpes, or compile it
+with LilyPond.
+
+The name means "Callimachus's [library]". Callimachus of Cyrene, a scholar at the Library of
+Alexandria, wrote the *Pinakes*, a catalogue of Greek writers and their works.
+
+## Rules
+
+1. **Public domain in the United States.** The edition transcribed was published 96 or more years
+   ago: in 2026, in 1930 or earlier. The year moves on every 1 January. CI checks it.
+2. **Public-domain scans.** Scans come only from sources that say they may be reused.
+   `metadata.json` links the scan and records its SHA-256; the scan itself is not stored here.
+3. **From the scan only.** Never copied from another digital edition.
+4. **A warning where copyright lasts longer.** Pieces still protected where copyright lasts 70 years
+   after death (Brazil, the EU and others) say so in the catalogue.
+5. **Free for anyone.** Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
+
+Text in a score stays as printed, in whatever language it is. Anyone can translate it in the `.ly`
+and engrave the piece again.
+
+## Layout
+
+    library/<initial>/<composer>/<form>/<work>/<number>/
+        <id>.ly          the score
+        metadata.json    where it comes from and what it is
+
+For example, `library/h/hanon-charles-louis/methods/the-virtuoso-pianist/01/`. A piece by several
+composers is filed under the first one named.
+
+PDFs, and a zip of each piece's files, are built with `site/engrave.py` and never committed, so every
+PDF is Euterpes' own export of the score beside it. [The workflow](.github/workflows/check.yml) names
+the Euterpes commit; its PDF job is started by hand.
+
+## Catalogue and vocabulary
+
+- The catalogue: `catalogue.json` on the site, one row per piece, gathered from every `metadata.json`
+  when the site is built. The browser loads it and searches it itself; see [site/README.md](site/README.md).
+- `vocabulary/`: the only accepted terms for forms, instruments, periods, roles, techniques, scan
+  sources and people. Each term has an id that never changes, accepted variant spellings and a note
+  on what it covers and what it doesn't. People's names follow the Library of Congress. The sources
+  on `vocabulary/sources.json` are the only ones a scan may come from.
+- `schema/metadata.schema.json`: the fields of `metadata.json`.
+
+## Tools
+
+    python site/engrave.py                             # PDFs and zips, with Euterpes, into build/files/
+    python site/build_site.py --files build/files      # the search website, into build/site/
+    python -m unittest discover -s site/tests -v      # every rule; CI runs it
+
+The site needs Python 3.11 or later and [Rational Web](https://pypi.org/project/rational/) 0.6;
+everything else is standard-library Python. Engraving needs Euterpes' `euterpes-cli`.
+
+## Status
+
+Transcribed so far:
+
+- Hanon, *The Virtuoso Pianist*, Parts 1 to 3: all 60 exercises (G. Schirmer, copyright 1900 and 1911)
+- Wohlfahrt, *Sixty Studies for the Violin*, Op. 45: both books and each study (G. Schirmer, 1905)
+- Taffanel and Gaubert, *Méthode complète de flûte*: Part 1 (Leduc, 1923)
+
+No second reader has compared them with the scans yet. The [search website](site/README.md) is not
+deployed yet, and the vocabularies are drafts until reviewed.
+
+To add a piece, see [CONTRIBUTING.md](CONTRIBUTING.md).

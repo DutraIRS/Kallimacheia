@@ -1,0 +1,171 @@
+{
+ "id": "wohlfahrt-sixty-studies-for-violin-book-2",
+ "title": "Book II (Nos. 31 to 60)",
+ "work": "Sixty Studies for the Violin",
+ "catalogue_number": "Op. 45",
+ "people": [
+  {
+   "id": "wohlfahrt-franz",
+   "role": "composer"
+  },
+  {
+   "id": "blay-gaston",
+   "role": "editor"
+  },
+  {
+   "id": "john-theodore",
+   "role": "editor"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "violin"
+ ],
+ "period": "romantic",
+ "source": {
+  "edition": "Franz Wohlfahrt, Sixty Studies for the Violin, Op. 45, Book II, edited by Gaston Blay, revised by Theodore John (Schirmer's Library of Musical Classics, Vol. 839)",
+  "publisher": "G. Schirmer, Inc.",
+  "place": "New York",
+  "published": 1905,
+  "plate": "17550",
+  "copyright_notice": "Copyright, 1905, by G. Schirmer, Inc.",
+  "pages": "1-29"
+ },
+ "scan": {
+  "source": "internet-archive",
+  "url": "https://archive.org/details/sixtystudiesforv02wohl",
+  "sha256": "cff836e2d7440a1fd6421a40d9da885fee929eacf28c70793e9da9e0f4bc8b8b"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-23",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.3.0"
+ },
+ "related": [
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-31"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-32"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-33"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-34"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-35"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-36"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-37"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-38"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-39"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-40"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-41"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-42"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-43"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-44"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-45"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-46"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-47"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-48"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-49"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-50"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-51"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-52"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-53"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-54"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-55"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-56"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-57"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-58"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-59"
+  },
+  {
+   "relation": "contains",
+   "piece": "wohlfahrt-sixty-studies-for-violin-60"
+  }
+ ],
+ "notes": "The cover and the title page and studies 31 to 60, each of which is also a piece of its own here. In the facsimile the studies of one printed page stand on it together, as in the print. On the front pages every line of text stands where the scan has it; the ornaments are plain rules and the letters are not the print's sans serif, and the publisher's emblem, a price that is struck out, and a library's stamps and handwriting are left out. The optimized edition has a title page without the publisher's lines and the editor, a list of the studies with links, and each study on a page of its own. The .ly file holds the front pages only; the zip has the studies' files too. Not yet reviewed by a second person."
+}

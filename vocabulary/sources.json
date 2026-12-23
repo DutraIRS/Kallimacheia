@@ -1,0 +1,45 @@
+{
+ "facet": "sources",
+ "about": "The only places a scan may come from. A source is added here by a pull request that quotes its terms and the day they were read; CI refuses a piece whose scan comes from anywhere else. Being listed does not make every file free: a reviewer confirms, for each piece, that the scan is offered there as a free download and that the edition is public domain in the United States.",
+ "terms": [
+  {
+   "id": "internet-archive",
+   "label": "Internet Archive",
+   "url": "https://archive.org/",
+   "hosts": ["archive.org"],
+   "rights": "The Internet Archive states no rights for an item on its own. Take only an item offered as a free download, not one to borrow, and read its year from its record.",
+   "rights_url": "https://archive.org/details/hanonvirtuosopia00hano",
+   "checked": "2026-12-12"
+  },
+  {
+   "id": "library-of-congress",
+   "label": "Library of Congress",
+   "url": "https://www.loc.gov/",
+   "hosts": ["loc.gov", "www.loc.gov", "tile.loc.gov"],
+   "rights": "The Library of Congress believes that this content is either in the public domain, has no known copyright, or has been cleared by the copyright owner for public use.",
+   "rights_url": "https://www.loc.gov/free-to-use/",
+   "checked": "2026-12-12",
+   "note": "Only from a collection whose own Rights and Access page says its items are free to use and reuse."
+  },
+  {
+   "id": "imslp",
+   "label": "IMSLP Petrucci Music Library",
+   "url": "https://imslp.org/",
+   "hosts": ["imslp.org"],
+   "rights": "IMSLP is a free music library. Each item listed on IMSLP is either in the public domain or has been released under license by its copyright holder(s).",
+   "rights_url": "https://imslp.org/wiki/IMSLP:General_disclaimer",
+   "checked": "2026-12-12",
+   "note": "Only a file IMSLP marks as public domain in the United States, with no licence and not blocked."
+  },
+  {
+   "id": "mutopia",
+   "label": "Mutopia Project",
+   "url": "https://www.mutopiaproject.org/",
+   "hosts": ["mutopiaproject.org", "www.mutopiaproject.org", "ibiblio.org"],
+   "rights": "All music on Mutopia may be freely downloaded, printed, copied, distributed, modified, performed and recorded. Public Domain: The contributor of this music has dedicated their contribution into the public domain. You can do what you like with this music - print it out, sell it, change it, distribute it, record it, and perform it, etc.",
+   "rights_url": "https://www.mutopiaproject.org/legal.html",
+   "checked": "2026-12-12",
+   "note": "Only a piece under Mutopia's Public Domain licence. Its Creative Commons licences need credit or the same licence, and this library is CC0."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "facet": "people",
+ "about": "Everyone named in a piece. Names follow the Library of Congress. A person's years are recorded here because copyright in most of the world lasts 70 years after the latest death among them.",
+ "terms": [
+  {
+   "id": "hanon-charles-louis",
+   "name": "Hanon, Charles-Louis, 1819-1900",
+   "label": "Charles-Louis Hanon",
+   "alt": ["Charles Louis Hanon", "C. L. Hanon"],
+   "born": 1819,
+   "died": 1900,
+   "lc": "https://id.loc.gov/authorities/names/n88623797"
+  },
+  {
+   "id": "wohlfahrt-franz",
+   "name": "Wohlfahrt, Franz, 1833-1884",
+   "label": "Franz Wohlfahrt",
+   "alt": ["F. Wohlfahrt"],
+   "born": 1833,
+   "died": 1884
+  },
+  {
+   "id": "blay-gaston",
+   "name": "Blay, Gaston",
+   "label": "Gaston Blay",
+   "alt": []
+  },
+  {
+   "id": "baker-theodore",
+   "name": "Baker, Theodore, 1851-1934",
+   "label": "Theodore Baker",
+   "alt": ["Dr. Theodore Baker"],
+   "born": 1851,
+   "died": 1934,
+   "lc": "https://id.loc.gov/authorities/names/n79069813"
+  },
+  {
+   "id": "john-theodore",
+   "name": "John, Theodore",
+   "label": "Theodore John",
+   "alt": []
+  },
+  {
+   "id": "taffanel-paul",
+   "name": "Taffanel, Paul, 1844-1908",
+   "label": "Paul Taffanel",
+   "alt": ["P. Taffanel"],
+   "born": 1844,
+   "died": 1908
+  },
+  {
+   "id": "gaubert-philippe",
+   "name": "Gaubert, Philippe, 1879-1941",
+   "label": "Philippe Gaubert",
+   "alt": ["Ph. Gaubert"],
+   "born": 1879,
+   "died": 1941
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "facet": "roles",
+ "about": "What a person did for a piece. Composers, arrangers and completers are its authors; the others worked on the edition.",
+ "terms": [
+  {
+   "id": "composer",
+   "label": "Composer",
+   "alt": [],
+   "note": "Wrote the music."
+  },
+  {
+   "id": "arranger",
+   "label": "Arranger",
+   "alt": [],
+   "note": "Rewrote the music for other instruments or forces."
+  },
+  {
+   "id": "editor",
+   "label": "Editor",
+   "alt": [],
+   "note": "Prepared the edition: fingering, phrasing, corrections."
+  },
+  {
+   "id": "translator",
+   "label": "Translator",
+   "alt": [],
+   "note": "Translated the preface and the printed instructions."
+  }
+ ]
+}

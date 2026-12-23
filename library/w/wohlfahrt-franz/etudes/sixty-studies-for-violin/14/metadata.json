@@ -1,0 +1,51 @@
+{
+ "id": "wohlfahrt-sixty-studies-for-violin-14",
+ "title": "No. 14",
+ "work": "Sixty Studies for the Violin",
+ "number": "14",
+ "catalogue_number": "Op. 45 No. 14",
+ "people": [
+  {
+   "id": "wohlfahrt-franz",
+   "role": "composer"
+  },
+  {
+   "id": "blay-gaston",
+   "role": "editor"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "violin"
+ ],
+ "period": "romantic",
+ "key": "D major",
+ "time": [
+  "4/4"
+ ],
+ "tempo": "Allegro non tanto",
+ "source": {
+  "edition": "Franz Wohlfahrt, Sixty Studies for the Violin, Op. 45, edited by Gaston Blay (Schirmer's Library of Musical Classics, Vol. 838)",
+  "publisher": "G. Schirmer, Inc.",
+  "place": "New York",
+  "published": 1905,
+  "plate": "17549",
+  "copyright_notice": "Copyright, 1905, by G. Schirmer, Inc.",
+  "pages": "10-11"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/60_Studies_for_the_Violin,_Op.45_(Wohlfahrt,_Franz)",
+  "sha256": "2c060b0ce6f5abb9e27b2ac0e220ed4e140beaf26df858add28468f226578a39"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-16",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.3.0"
+ },
+ "notes": "Study No. 14, which begins on page 10 of the scan and ends on page 11, engraved as two pages with the printed page number 11 and the plate number at the foot of page 10; page 10 is blank above the heading, where No. 13 stands. The study has no slurs. Fingerings, including the open-string 0, are set above or below the staff, where the scan often sets the 0 inside it. In bar 13 a fingering 0 stands over a c'' natural, as printed. A stray pen stroke in the first bar of the scan is left out. Checked bar by bar against the scan a second time on 2026-12-23. The type face, the curves of the slurs and the slant of the beams are Euterpes' own and differ a little from the print. Not yet reviewed by a second person."
+}

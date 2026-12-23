@@ -1,0 +1,36 @@
+{
+ "facet": "techniques",
+ "about": "What playing a piece trains. Only what the piece's own title or notes say it is for.",
+ "terms": [
+  {
+   "id": "agility",
+   "label": "Agility",
+   "alt": [],
+   "note": "Speed and ease of movement in the fingers."
+  },
+  {
+   "id": "finger-independence",
+   "label": "Finger independence",
+   "alt": ["Independence"],
+   "note": "Moving each finger on its own, especially the fourth and fifth."
+  },
+  {
+   "id": "finger-strength",
+   "label": "Finger strength",
+   "alt": ["Strength"],
+   "note": "Evenness of tone from weaker fingers."
+  },
+  {
+   "id": "evenness",
+   "label": "Evenness",
+   "alt": [],
+   "note": "Equal touch and timing from every finger."
+  },
+  {
+   "id": "wrist-suppleness",
+   "label": "Supple wrist",
+   "alt": ["Wrist suppleness", "Suppleness of the wrist"],
+   "note": "Freedom of the wrist."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+/* What styles.py cannot say: a rule for the page itself, not for one element of it. */
+
+/* The scrollbar is always there, so a centred page does not move sideways when a search makes it too
+   short to scroll. */
+html { overflow-y: scroll; }
