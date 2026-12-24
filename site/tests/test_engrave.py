@@ -14,7 +14,7 @@ from pathlib import Path
 
 from test_site import HANON, Document, fixture, quietly
 
-from engrave import EngraveError, engrave
+from engrave import EngraveError, engrave, pack_all
 
 # "check" finds a problem in a score that says BROKEN; "export" writes a file that is not a score.
 STAND_IN = """
@@ -66,6 +66,19 @@ class Engraving(unittest.TestCase):
         links = Document(self.root / "site" / "piece" / f"{HANON}02.html").links
         for name in (f"{HANON}02.pdf", f"{HANON}02.zip"):
             self.assertIn(f"../{self.folder}/02/{name}", links)
+
+    def test_the_zips_can_be_made_again_from_the_pdfs(self):
+        self.engrave()
+        packed = self.files / self.folder / "02" / f"{HANON}02.zip"
+        with zipfile.ZipFile(packed) as archive:
+            before = {name: archive.read(name) for name in archive.namelist()}
+        packed.unlink()
+        self.assertEqual(pack_all(self.data, self.files), 22)
+        with zipfile.ZipFile(packed) as archive:
+            self.assertEqual({name: archive.read(name) for name in archive.namelist()}, before)
+        (self.files / self.folder / "03" / f"{HANON}03.pdf").unlink()
+        with self.assertRaisesRegex(EngraveError, f"{HANON}03"):
+            pack_all(self.data, self.files)
 
     def test_a_score_with_a_problem_is_named_and_keeps_no_old_pdf(self):
         self.engrave()

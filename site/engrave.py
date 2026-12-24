@@ -2,6 +2,7 @@
 
     python site/engrave.py                               # into build/files/, with euterpes-cli on the PATH
     python site/engrave.py --euterpes path/to/euterpes-cli
+    python site/engrave.py --pack                        # only the zips, of PDFs that are there already
     python site/build_site.py --files build/files        # the site, with the PDFs and zips
 
 Each piece gets ``<path>/<id>.pdf``, Euterpes' own export of its score, ``<path>/<id>-optimized.pdf``,
@@ -92,6 +93,20 @@ def bind(library: Library, piece: dict, out: Path, command: Sequence[str]) -> No
         raise EngraveError(str(error)) from error
 
 
+def pack(library: Library, piece: dict, out: Path) -> None:
+    """Write the zip of one piece, from its two PDFs in ``out`` and its files in the library."""
+    score, book = library.file(piece, ".ly"), out / piece["path"] / piece["id"]
+    pdf, optimized = Path(f"{book}.pdf"), Path(f"{book}-optimized.pdf")
+    if score is None or not pdf.is_file() or not optimized.is_file():
+        raise EngraveError("its score or a PDF of it is missing")
+    parts = [library.file(library.pieces[part], ".ly") for part in contained(piece)]
+    pictures = sorted(score.parent.glob("*.png"))  # the score names them, so it needs them
+    with zipfile.ZipFile(f"{book}.zip", "w", zipfile.ZIP_DEFLATED) as archive:
+        for path in (score, *parts, *pictures, pdf, optimized, library.file(piece, "")):
+            if path is not None:
+                archive.write(path, path.name)
+
+
 def engrave_piece(library: Library, piece: dict, out: Path, command: Sequence[str]) -> None:
     """Write the two PDFs and the zip of one piece."""
     score = library.file(piece, ".ly")
@@ -105,19 +120,14 @@ def engrave_piece(library: Library, piece: dict, out: Path, command: Sequence[st
         raise EngraveError("its .ly is not in its folder")
     run(command, "check", str(score))
     folder.mkdir(parents=True, exist_ok=True)
-    parts = [library.file(library.pieces[part], ".ly") for part in contained(piece)]
-    if parts:
+    if contained(piece):
         bind(library, piece, out, command)
     else:
         run(command, "export", str(score), "-o", str(pdf))
         engrave_optimized(score, optimized, command)
     if not pdf.is_file() or not optimized.is_file():
         raise EngraveError("Euterpes wrote no PDF")
-    with zipfile.ZipFile(packed, "w", zipfile.ZIP_DEFLATED) as archive:
-        pictures = sorted(score.parent.glob("*.png"))  # the score names them, so it needs them
-        for path in (score, *parts, *pictures, pdf, optimized, library.file(piece, "")):
-            if path is not None:
-                archive.write(path, path.name)
+    pack(library, piece, out)
     print(f"engraved {piece['id']}", flush=True)
 
 
@@ -141,19 +151,34 @@ def engrave(data: Path, out: Path, command: Sequence[str], jobs: int = 1) -> int
     return len(library.ordered)
 
 
+def pack_all(data: Path, out: Path) -> int:
+    """Write the zip of every piece whose PDFs are in ``out`` already; returns how many pieces."""
+    library = load(data)
+    for piece in library.ordered:
+        try:
+            pack(library, piece, out)
+        except EngraveError as error:
+            raise EngraveError(f"{piece['id']}: {error}") from error
+    return len(library.ordered)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Engrave the library's PDFs with Euterpes.")
     parser.add_argument("--data", type=Path, default=REPO, help="folder with library/ and vocabulary/")
     parser.add_argument("--out", type=Path, default=REPO / "build" / "files", help="default: build/files")
     parser.add_argument("--euterpes", default="euterpes-cli", help="Euterpes' command-line program")
     parser.add_argument("--jobs", type=int, default=1, help="how many pieces to engrave at a time (default: 1)")
+    parser.add_argument("--pack", action="store_true", help="only write the zips: the PDFs are in --out already")
     args = parser.parse_args(argv)
     program = shutil.which(args.euterpes)
-    if program is None:
+    if program is None and not args.pack:
         print(f"error: {args.euterpes} was not found: install Euterpes or give --euterpes", file=sys.stderr)
         return 1
     try:
-        count = engrave(args.data, args.out, [program], max(args.jobs, 1))
+        if args.pack:
+            count = pack_all(args.data, args.out)
+        else:
+            count = engrave(args.data, args.out, [program], max(args.jobs, 1))
     except (EngraveError, LibraryError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1

@@ -3,6 +3,8 @@
 Public-domain sheet music, transcribed from scans into editable LilyPond, so that no piece is lost to
 a scan that is hard to find or hard to read.
 
+**Search and download: https://dutrairs.github.io/Kallimacheia/**
+
 Each piece comes as a LilyPond score, a `metadata.json` that says where it comes from, and two PDFs
 engraved by [Euterpes](https://github.com/DutraIRS/Euterpes): one that follows the print page by
 page, and one laid out for A4. Anyone can play from a PDF, open the score in Euterpes, or compile it
@@ -67,8 +69,7 @@ Transcribed so far:
 - Taffanel and Gaubert, *Méthode complète de flûte*: Part 1 (Leduc, 1923)
 
 The scores were transcribed with the help of AI, and no person has proofread them in full: expect some
-errors, and please report them. The [search website](site/README.md) is not deployed yet, and the
-vocabularies are drafts until reviewed.
+errors, and please report them. The vocabularies are drafts until reviewed.
 
 The PDFs are under [Releases](https://github.com/DutraIRS/Kallimacheia/releases). Known differences
 from the print, all from the engraver: in Taffanel and Gaubert's duets the second flute's staff is

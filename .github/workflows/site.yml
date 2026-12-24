@@ -1,0 +1,48 @@
+name: Website
+
+# The pages come from main; the scores and PDFs come from the latest release, so that they match.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "vocabulary/**", ".github/workflows/site.yml"]
+  workflow_dispatch:  # by hand, from the Actions tab: after publishing a release
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Site
+        run: pip install rational==0.7.0a1 pypdf==6.19.0 pypdfium2
+      - name: Library rules and pages
+        run: python -m unittest discover -s site/tests
+      - name: The latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --pattern "kallimacheia-*.zip" --output release.zip
+          rm -r library
+          unzip -q release.zip "library/*"
+          python site/engrave.py --pack --out .
+      - name: Pages
+        run: python site/build_site.py --base-path /Kallimacheia --repo-url "https://github.com/${{ github.repository }}"
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/site
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -28,6 +28,11 @@ test library instead (every page is labelled as test data):
 `--euterpes` if it is not on the PATH). The links of a contents page need `pypdf` 6.19 and
 `pypdfium2`.
 
+[The workflow](../.github/workflows/site.yml) publishes the site at
+https://dutrairs.github.io/Kallimacheia/ with GitHub Pages: the pages from `main`, the scores and PDFs
+from the zip of the latest release. It runs when the site changes. After publishing a release, start it
+by hand.
+
 - `--base-path`: the URL prefix of the published site. Only `404.html` needs it; every other link is
   relative.
 - `--files DIR`: where the built PDFs and zips are, as `DIR/<path>/<id>.pdf` and `<id>.zip`. By

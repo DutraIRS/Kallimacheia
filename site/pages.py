@@ -474,6 +474,8 @@ class About(SitePage):
             h2("Checking"),
             para("A transcription is meant to be compared with its scan by someone other than its transcriber. "
                    "Each piece’s page says whether that has happened."),  # fmt: skip
+            para("The scores published so far were transcribed with the help of AI, and no person has proofread "
+                   "them in full: expect some errors, and please report them."),  # fmt: skip
             h2("The name"),
             para("“Callimachus’s [library]”. Callimachus of Cyrene, a scholar at the Library of Alexandria, wrote "
                    "the ", h("em", "Pinakes"), ", a catalogue of Greek writers and their works."),  # fmt: skip
