@@ -1467,14 +1467,14 @@ rightXXXI = \relative c {
   \noBreak
   \stemUp e'^5[ e, f^2 \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 g^3 e a^4 \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 b'^5 e, c'^5 e,] |  % 23
   \pageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 6.45) (alignment-distances . (10.41)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 6.29) (alignment-distances . (10.41)))
   d'^5[ d, e \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 f d g \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 a'^5 d, b'^5 d,] |  % 24
   \noBreak
   c'^5[ c, d \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 e c f \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 g'^5 c, a'^5 c,] |  % 25
   \noBreak
   b'^5[ b, c \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 d b e \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 f'^5 b, g'^5 b,] |  % 26
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 34.17) (alignment-distances . (10.04)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 34.01) (alignment-distances . (10.04)))
   a'^5[ a, b \set stemRightBeamCount = 1 a \set stemLeftBeamCount = 1 c a d \set stemRightBeamCount = 1 a \set stemLeftBeamCount = 1 e'^5 a, f'^5 a,] |  % 27
   \noBreak
   g'^5[ \change Staff = "lower" g, a \set stemRightBeamCount = 1 g \set stemLeftBeamCount = 1 b g c \set stemRightBeamCount = 1 g \set stemLeftBeamCount = 1 d'^5 g, e'^5 g,] |  % 28
@@ -1548,7 +1548,7 @@ leftXXXI = \relative c, {
 \noPageBreak
 
 rightXXXII = \relative c {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 69.08) (alignment-distances . (11.31)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 68.92) (alignment-distances . (11.31)))
   \repeat volta 2 {
     \change Staff = "lower" \stemUp c16^1[ d^2 c^1 b^2 c^1 \set stemRightBeamCount = 1 d^2 \set stemLeftBeamCount = 1 c^1 b^2 c^1 d^2 c^1 b^2] |  % 1
   }
@@ -1560,7 +1560,7 @@ rightXXXII = \relative c {
   \noBreak
     \change Staff = "upper" d^1[ e^2 f^1 g^2 f^1 \set stemRightBeamCount = 1 e^2 \set stemLeftBeamCount = 1 f^1 g a^1 b a^1 g] |  % 4
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 97.56) (alignment-distances . (10.82)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 100.27) (alignment-distances . (10.82)))
     \stemDown a^1[ b c^1 d c^1 \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 c^1 d e^1 f e^1 d] |  % 5
   \noBreak
     \stemUp e^1[ f g^1 a g^1 \set stemRightBeamCount = 1 f \set stemLeftBeamCount = 1 g^1 a b^1 c b^1 a] |  % 6
@@ -1569,7 +1569,7 @@ rightXXXII = \relative c {
   \noBreak
     d^1[ c d^1 e d^1 \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 b^1 a b^1 c b^1 a] \ottava #0 |  % 8
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 128.14) (alignment-distances . (10.32)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 127.98) (alignment-distances . (10.32)))
     g^1[ f g^1 a g^1 \set stemRightBeamCount = 1 f \set stemLeftBeamCount = 1 e^1 d e^1 f e^1 d] |  % 9
   \noBreak
     c^1[ b c^1 d c^1 \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 a^1 g a^1 b a^1 g] |  % 10
@@ -1633,7 +1633,7 @@ leftXXXII = \relative c, {
 \noPageBreak
 
 rightXXXIII = \relative c {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 10.00) (alignment-distances . (10.09)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 9.84) (alignment-distances . (10.09)))
   \repeat volta 2 {
     \change Staff = "lower" \stemUp c16^1[ d^2 e^3 f^1 e^3 \set stemRightBeamCount = 1 d^2 \set stemLeftBeamCount = 1 c^1 d^2 e^3 f^1 e^3 d^2] |  % 1
   }
@@ -1654,7 +1654,7 @@ rightXXXIII = \relative c {
   \noBreak
     \stemDown a^1[ b c d^1 c^3 \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 b^1 c d e^1 d^3 c] |  % 8
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 54.31) (alignment-distances . (10.22)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.90) (alignment-distances . (10.22)))
     \stemUp c^1[ d e f^1 e^3 \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 d^1 e f g^1 f^3 e] |  % 9
   \noBreak
     e^1[ f g a^1 g^3 \set stemRightBeamCount = 1 f \set stemLeftBeamCount = 1 f^1 g a b^1 a^3 g] |  % 10
@@ -1663,7 +1663,7 @@ rightXXXIII = \relative c {
   \noBreak
     \ottava #1 \set Staff.ottavation = "8" b^1[ c d e^1 d^3 \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 c^1 d e f^1 e^3 d] \ottava #0 |  % 12
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 77.72) (alignment-distances . (10.36)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.59) (alignment-distances . (10.36)))
     \ottava #1 \set Staff.ottavation = "8" d^1[ e f g^1 f^3 \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 e^1 f g a^1 g^3 f^2] |  % 13
   \noBreak
     f^1[ e^3 d^2 c^1 d^2 \set stemRightBeamCount = 1 e^3 \set stemLeftBeamCount = 1 e^1 d^3 c b^1 c^2 d^3] \ottava #0 |  % 14
@@ -1681,7 +1681,7 @@ rightXXXIII = \relative c {
   \noBreak
     a^1[ g^3 f e f \set stemRightBeamCount = 1 g \set stemLeftBeamCount = 1 g^1 f^3 e d e f] |  % 20
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.63) (alignment-distances . (10.27)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.47) (alignment-distances . (10.27)))
     f^1[ e^3 d c d \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 e^1 d^3 c b c d] |  % 21
   \noBreak
     \change Staff = "lower" d^1[ c^3 b a b \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 c^1 b^3 a g a b] |  % 22
@@ -2029,7 +2029,7 @@ leftXXXV = \relative c, {
 \noPageBreak
 
 rightXXXVI = \relative c {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 10.29) (alignment-distances . (10.70)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 10.13) (alignment-distances . (10.70)))
   \repeat volta 2 {
     \change Staff = "lower" \stemUp c16^1[ d^4 c^3 \set stemRightBeamCount = 1 b^2 \set stemLeftBeamCount = 1 c^1 e^4 d^3 c^2] |  % 1
   \noBreak
@@ -2039,7 +2039,7 @@ rightXXXVI = \relative c {
   \noBreak
     a^1[ c^4 b \set stemRightBeamCount = 1 a \set stemLeftBeamCount = 1 b^1 d^4 c b] |  % 4
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 35.97) (alignment-distances . (10.19)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 35.65) (alignment-distances . (10.19)))
     \change Staff = "upper" c_1[ e_4 d \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 d_1 f_4 e d] |  % 5
   \noBreak
     e_1[ g_4 f \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 f_1 a_4 g f] |  % 6
@@ -2048,7 +2048,7 @@ rightXXXVI = \relative c {
   \noBreak
     \stemDown b^1[ d^4 c \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 c^1 e^4 d c] |  % 8
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 59.35) (alignment-distances . (10.61)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 58.39) (alignment-distances . (10.61)))
     d^1[ f^4 e \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 c^1 d^4 c^3 b^2] |  % 9
   \noBreak
     \stemUp c_1[ a_2 b_3 \set stemRightBeamCount = 1 c_4 \set stemLeftBeamCount = 1 b_1 g_2 a_3 b_4] |  % 10
@@ -2057,7 +2057,7 @@ rightXXXVI = \relative c {
   \noBreak
     f_1[ d_2 e \set stemRightBeamCount = 1 f \set stemLeftBeamCount = 1 e_1 c_2 d e] |  % 12
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.75) (alignment-distances . (10.54)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.32) (alignment-distances . (10.54)))
     d_1[ b_2 c \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 c_1 a_2 b c] |  % 13
   \noBreak
     \change Staff = "lower" b^1[ g^2 a \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 a^1 f^2 g a] |  % 14
@@ -2123,7 +2123,7 @@ leftXXXVI = \relative c, {
 \noPageBreak
 
 rightXXXVII = \relative c {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 112.50) (alignment-distances . (9.48)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 111.07) (alignment-distances . (9.48)))
   \euterpes-bars "24.3 41.3 61.1 80.5 104.3"
   \repeat volta 2 {
     \stemDown \set fingeringOrientations = #'(left) \grace <d''\harmonic-2 f\harmonic-4 a\harmonic-5>1 c4^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.1 . 4.3) \fontsize #-1 "(1)"^1 e^1 c^1 e^1 |  % 1
@@ -2145,7 +2145,7 @@ rightXXXVII = \relative c {
     c8[ c e e] c[ c e e] |  % 5
   }
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.20) (alignment-distances . (9.23)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.76) (alignment-distances . (9.23)))
   \euterpes-bars "25.6 44.9 64.2 79.6 93.0 103.7 111.3"
   \repeat volta 2 {
     g8[ g e e] g[ g e e] |  % 6
@@ -2256,7 +2256,7 @@ rightXXXVIII = \relative c {
   \noBreak
     g,^1[ a b \set stemRightBeamCount = 1 c^1 \change Staff = "upper" \set stemLeftBeamCount = 1 d e f g] |  % 5
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 37.55) (alignment-distances . (10.49)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 36.76) (alignment-distances . (10.49)))
     \change Staff = "lower" a,^1[ b c \change Staff = "upper" \set stemRightBeamCount = 1 d^1 \set stemLeftBeamCount = 1 e f g a] |  % 6
   \noBreak
     b,^1[ c d \set stemRightBeamCount = 1 e^1 \set stemLeftBeamCount = 1 f g a b] |  % 7
@@ -2267,7 +2267,7 @@ rightXXXVIII = \relative c {
   \noBreak
     e,_1[ f g \set stemRightBeamCount = 1 a_1 \set stemLeftBeamCount = 1 b c d e] |  % 10
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 63.49) (alignment-distances . (10.58)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 59.35) (alignment-distances . (10.58)))
     f,_1[ g a \set stemRightBeamCount = 1 b_1 \set stemLeftBeamCount = 1 c d e f] |  % 11
   \noBreak
     g,^1[ a b \set stemRightBeamCount = 1 c^1 \set stemLeftBeamCount = 1 d e f g] |  % 12
@@ -2281,7 +2281,7 @@ rightXXXVIII = \relative c {
     c,2^1 |  % 16
   \bar "||"
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 89.37) (alignment-distances . (10.21)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 83.79) (alignment-distances . (10.21)))
     c'16^5[ b^4 a^3 \set stemRightBeamCount = 1 g^2 \set stemLeftBeamCount = 1 f^1 e^3 d^2 c^1] |  % 17
   \noBreak
     b'^5[ a g \set stemRightBeamCount = 1 f \set stemLeftBeamCount = 1 e d^3 c b] |  % 18
@@ -2292,7 +2292,7 @@ rightXXXVIII = \relative c {
   \noBreak
     f'^5[ e d \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 b a^3 g f] |  % 21
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 111.50) (alignment-distances . (9.83)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 108.79) (alignment-distances . (9.83)))
     e'^5[ d c \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 a g^3 f e] |  % 22
   \noBreak
     d'^5[ c b \set stemRightBeamCount = 1 a \set stemLeftBeamCount = 1 g f^3 e d] |  % 23
@@ -2303,7 +2303,7 @@ rightXXXVIII = \relative c {
   \noBreak
     a'^5[ g f \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 d c^3 b a] |  % 26
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.40) (alignment-distances . (9.78)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.24) (alignment-distances . (9.78)))
     g'^5[ f e \set stemRightBeamCount = 1 d \change Staff = "lower" \set stemLeftBeamCount = 1 c b^3 a g] |  % 27
   \noBreak
     \change Staff = "upper" f'^5[ e d \change Staff = "lower" \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 b a^3 g f] |  % 28
@@ -2317,7 +2317,7 @@ rightXXXVIII = \relative c {
     \set fingeringOrientations = #'(left) \grace { s32 } <c'-5>2 |  % 32
   }
   \pageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 8.27) (alignment-distances . (9.25)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 7.00) (alignment-distances . (9.25)))
   \repeat volta 2 {
     \change Staff = "upper" c16_1[ d e \set stemRightBeamCount = 1 f_1 \set stemLeftBeamCount = 1 g a b c] |  % 33
   \noBreak
@@ -2329,7 +2329,7 @@ rightXXXVIII = \relative c {
   \noBreak
     \stemDown g,^1[ a b \set stemRightBeamCount = 1 c^1 \set stemLeftBeamCount = 1 d e f g] |  % 37
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 32.30) (alignment-distances . (9.96)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.23) (alignment-distances . (9.96)))
     a,^1[ b c \set stemRightBeamCount = 1 d^1 \set stemLeftBeamCount = 1 e f g a] |  % 38
   \noBreak
     b,^1[ c d \set stemRightBeamCount = 1 e^1 \set stemLeftBeamCount = 1 f g a b] |  % 39
@@ -2340,7 +2340,7 @@ rightXXXVIII = \relative c {
   \noBreak
     e,^1[ f g \set stemRightBeamCount = 1 a^1 \set stemLeftBeamCount = 1 b c d e] |  % 42
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 57.94) (alignment-distances . (11.33)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.96) (alignment-distances . (11.33)))
     f,^1[ g a \set stemRightBeamCount = 1 b^1 \set stemLeftBeamCount = 1 c d e f] |  % 43
   \noBreak
     g,^1[ a b \set stemRightBeamCount = 1 c^1 \set stemLeftBeamCount = 1 d e f g] |  % 44
@@ -2354,7 +2354,7 @@ rightXXXVIII = \relative c {
     \grace { s32 } <c,-1>2 \ottava #0 |  % 48
   \bar "||"
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 84.92) (alignment-distances . (10.94)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.14) (alignment-distances . (10.94)))
     \ottava #1 \set Staff.ottavation = "8" c'16^5[ b a \set stemRightBeamCount = 1 g \set stemLeftBeamCount = 1 f e^3 d c] |  % 49
   \noBreak
     b'^5[ a g \set stemRightBeamCount = 1 f \set stemLeftBeamCount = 1 e d^3 c b] |  % 50
@@ -2365,7 +2365,7 @@ rightXXXVIII = \relative c {
   \noBreak
     f'^5[ e d \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 b a^3 g f] \ottava #0 |  % 53
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 109.18) (alignment-distances . (9.61)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.08) (alignment-distances . (9.61)))
     \stemUp \ottava #1 \set Staff.ottavation = "8" e'^5[ d c \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 a g_3 f e] \ottava #0 |  % 54
   \noBreak
     \stemDown d'^5[ c b \set stemRightBeamCount = 1 a \set stemLeftBeamCount = 1 g f^3 e d] |  % 55
@@ -2376,7 +2376,7 @@ rightXXXVIII = \relative c {
   \noBreak
     a'^5[ g f \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 d c^3 b a] |  % 58
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.48) (alignment-distances . (10.30)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.25) (alignment-distances . (10.30)))
     g'^5[ f e \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 c b^3 a g] |  % 59
   \noBreak
     f'^5[ e d \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 b a^3 g f] |  % 60
@@ -2746,7 +2746,7 @@ scaleAAminTwoSpace = { s16*24 \ottava #1 \set Staff.ottavation = "8" s16*8 \otta
 
 % ----- Ex. 39: Fmaj -----
 scaleAFmajRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 3.20) (alignment-distances . (8.91)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 1.76) (alignment-distances . (8.91)))
   \euterpes-bars "34.1 60.7 86.0 111.3"
   \change Staff = "lower" \stemUp f16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "F" "major." }[ g^2 a^3 \set stemRightBeamCount = 1 bes^4 \set stemLeftBeamCount = 1 c'^1 \change Staff = "upper" d'^2 e'^3 f'^1] |
   \noBreak
@@ -2756,7 +2756,7 @@ scaleAFmajRight = {
   \noBreak
   bes'''16[ c''''^1 d'''' \set stemRightBeamCount = 1 e'''' \set stemLeftBeamCount = 1 f''''^4 e'''' d'''' c''''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.85) (alignment-distances . (8.77)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 28.41) (alignment-distances . (8.77)))
   \euterpes-bars "31.5 55.3 78.3 91.2 103.4 111.3"
   bes'''16^4[ a''' g''' \set stemRightBeamCount = 1 f''' \set stemLeftBeamCount = 1 e'''^3 d''' c''' bes''^4] |
   \noBreak
@@ -2823,7 +2823,7 @@ scaleAFmajSpace = { s16*20 \ottava #1 \set Staff.ottavation = "8" s16*16 \ottava
 
 % ----- Ex. 39: Dmin1 -----
 scaleADminOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.20) (alignment-distances . (8.69)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.76) (alignment-distances . (8.69)))
   \euterpes-bars "33.9 60.4 85.9 111.3"
   \change Staff = "lower" \stemUp d16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "1." "D" "minor." }[ e^2 f^3 \set stemRightBeamCount = 1 g^1 \set stemLeftBeamCount = 1 a^2 bes^3 cis'^4 d'^1] |
   \noBreak
@@ -2833,7 +2833,7 @@ scaleADminOneRight = {
   \noBreak
   g'''16^1[ a''' bes''' \set stemRightBeamCount = 1 cis'''' \set stemLeftBeamCount = 1 d''''^5 cis'''' bes''' a'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.60) (alignment-distances . (8.89)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 78.76) (alignment-distances . (8.89)))
   \euterpes-bars "31.4 55.2 78.1 91.4 103.6 111.3"
   g'''16[ f'''^3 e''' \set stemRightBeamCount = 1 d''' \set stemLeftBeamCount = 1 cis'''^4 bes'' a'' g''] |
   \noBreak
@@ -2900,7 +2900,7 @@ scaleADminOneSpace = { s16*22 \ottava #1 \set Staff.ottavation = "8" s16*14 \ott
 
 % ----- Ex. 39: Dmin2 -----
 scaleADminTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.46) (alignment-distances . (8.81)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 103.62) (alignment-distances . (8.81)))
   \euterpes-bars "34.0 60.5 86.2 111.3"
   \change Staff = "lower" \stemUp d16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "2." "D" "minor." }[ e^2 f^3 \set stemRightBeamCount = 1 g^1 \set stemLeftBeamCount = 1 a^2 b^3 cis'^4 d'^1] |
   \noBreak
@@ -2910,7 +2910,7 @@ scaleADminTwoRight = {
   \noBreak
   g'''16^1[ a''' b''' \set stemRightBeamCount = 1 cis'''' \set stemLeftBeamCount = 1 d''''^5 c'''' bes''' a'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.03) (alignment-distances . (8.83)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 128.71) (alignment-distances . (8.83)))
   \euterpes-bars "30.8 54.8 78.0 91.2 103.5 111.3"
   g'''16[ f'''^3 e''' \set stemRightBeamCount = 1 d''' \set stemLeftBeamCount = 1 c'''^4 bes'' a'' g''] |
   \noBreak
@@ -2987,7 +2987,7 @@ scaleABbmajRight = {
   \noBreak
   ees'''16[ f'''^1 g''' \set stemRightBeamCount = 1 a''' \set stemLeftBeamCount = 1 bes'''^4 a''' g''' f'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.73) (alignment-distances . (8.60)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 27.79) (alignment-distances . (8.60)))
   \euterpes-bars "32.1 56.9 80.3 92.9 103.5 111.3"
   ees'''16^3[ d''' c''' \set stemRightBeamCount = 1 bes''^4 \set stemLeftBeamCount = 1 a'' g'' f'' ees''^3] |
   \noBreak
@@ -3054,7 +3054,7 @@ scaleABbmajSpace = { s16*24 \ottava #1 \set Staff.ottavation = "8" s16*8 \ottava
 
 % ----- Ex. 39: Gmin1 -----
 scaleAGminOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.94) (alignment-distances . (8.77)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.77) (alignment-distances . (8.77)))
   \euterpes-bars "34.6 60.1 85.6 111.3"
   \change Staff = "lower" \stemUp g16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "1." "G" "minor." }[ a^2 bes^3 \set stemRightBeamCount = 1 c'^1 \set stemLeftBeamCount = 1 \change Staff = "upper" d'^2 ees'^3 fis'^4 g'^1] |
   \noBreak
@@ -3064,7 +3064,7 @@ scaleAGminOneRight = {
   \noBreak
   c''''16^1[ d'''' ees'''' \set stemRightBeamCount = 1 fis'''' \set stemLeftBeamCount = 1 g''''^5 fis'''' ees'''' d''''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.30) (alignment-distances . (8.74)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 79.76) (alignment-distances . (8.74)))
   \euterpes-bars "32.1 57.0 80.4 92.9 103.5 111.3"
   c''''16[ bes'''^3 a''' \set stemRightBeamCount = 1 g''' \set stemLeftBeamCount = 1 fis'''^4 ees''' d''' c'''] |
   \noBreak
@@ -3131,7 +3131,7 @@ scaleAGminOneSpace = { s16*20 \ottava #1 \set Staff.ottavation = "8" s16*16 \ott
 
 % ----- Ex. 39: Gmin2 -----
 scaleAGminTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 106.98) (alignment-distances . (8.94)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.44) (alignment-distances . (8.94)))
   \euterpes-bars "34.6 60.2 85.7 111.3"
   \change Staff = "lower" \stemUp g16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "2." "G" "minor." }[ a^2 bes^3 \set stemRightBeamCount = 1 c'^1 \set stemLeftBeamCount = 1 \change Staff = "upper" d'^2 e'^3 fis'^4 g'^1] |
   \noBreak
@@ -3141,7 +3141,7 @@ scaleAGminTwoRight = {
   \noBreak
   c''''16^1[ d'''' e'''' \set stemRightBeamCount = 1 fis'''' \set stemLeftBeamCount = 1 g''''^5 f'''' ees'''' d''''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.56) (alignment-distances . (8.86)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 130.62) (alignment-distances . (8.86)))
   \euterpes-bars "29.8 55.4 79.9 92.8 103.7 111.3"
   c''''16[ bes'''^3 a''' \set stemRightBeamCount = 1 g''' \set stemLeftBeamCount = 1 f'''^4 ees''' d''' c'''] |
   \noBreak
@@ -3208,7 +3208,7 @@ scaleAGminTwoSpace = { s16*20 \ottava #1 \set Staff.ottavation = "8" s16*16 \ott
 
 % ----- Ex. 39: Ebmaj -----
 scaleAEbmajRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 3.90) (alignment-distances . (8.71)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 2.46) (alignment-distances . (8.71)))
   \euterpes-bars "34.0 59.5 85.8 111.3"
   \change Staff = "lower" \stemUp ees16^2^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "E♭" "major." }[ f^1 g^2 \set stemRightBeamCount = 1 aes^3 \set stemLeftBeamCount = 1 bes^4 c'^1 \change Staff = "upper" d'^2 ees'^3] |
   \noBreak
@@ -3218,7 +3218,7 @@ scaleAEbmajRight = {
   \noBreak
   aes'''16[ bes''' c''''^1 \set stemRightBeamCount = 1 d'''' \set stemLeftBeamCount = 1 ees''''^3 d'''' c'''' bes'''^4] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 31.30) (alignment-distances . (8.74)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.63) (alignment-distances . (8.74)))
   \euterpes-bars "32.5 56.5 80.2 92.1 103.7 111.3"
   aes'''16[ g''' f''' \set stemRightBeamCount = 1 ees'''^3 \set stemLeftBeamCount = 1 d''' c''' bes''^4 aes''] |
   \noBreak
@@ -3285,7 +3285,7 @@ scaleAEbmajSpace = { s16*20 \ottava #1 \set Staff.ottavation = "8" s16*16 \ottav
 
 % ----- Ex. 39: Cmin1 -----
 scaleACminOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.61) (alignment-distances . (8.39)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.54) (alignment-distances . (8.39)))
   \euterpes-bars "34.2 59.5 85.9 111.3"
   \change Staff = "lower" \stemUp c16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "1." "C" "minor." }[ d^2 ees^3 \set stemRightBeamCount = 1 f^1 \set stemLeftBeamCount = 1 g^2 aes^3 b^4 c'^1] |
   \noBreak
@@ -3295,7 +3295,7 @@ scaleACminOneRight = {
   \noBreak
   f'''16^1[ g''' aes''' \set stemRightBeamCount = 1 b''' \set stemLeftBeamCount = 1 c''''^5 b''' aes''' g'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.60) (alignment-distances . (8.73)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.42) (alignment-distances . (8.73)))
   \euterpes-bars "32.4 56.6 80.3 92.1 103.9 111.3"
   f'''16[ ees'''^3 d''' \set stemRightBeamCount = 1 c''' \set stemLeftBeamCount = 1 b''^4 aes'' g'' f''] |
   \noBreak
@@ -3362,7 +3362,7 @@ scaleACminOneSpace = { s16*24 \ottava #1 \set Staff.ottavation = "8" s16*12 \ott
 
 % ----- Ex. 39: Cmin2 -----
 scaleACminTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 106.69) (alignment-distances . (8.74)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.33) (alignment-distances . (8.74)))
   \euterpes-bars "34.0 59.6 85.6 111.3"
   \change Staff = "lower" \stemUp c16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "2." "C" "minor." }[ d^2 ees^3 \set stemRightBeamCount = 1 f^1 \set stemLeftBeamCount = 1 g^2 a^3 b^4 c'^1] |
   \noBreak
@@ -3372,7 +3372,7 @@ scaleACminTwoRight = {
   \noBreak
   f'''16^1[ g''' a''' \set stemRightBeamCount = 1 b''' \set stemLeftBeamCount = 1 c'''' bes''' aes''' g'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.97) (alignment-distances . (8.32)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.50) (alignment-distances . (8.32)))
   \euterpes-bars "32.4 56.5 80.2 92.0 103.9 111.3"
   f'''16[ ees'''^3 d''' \set stemRightBeamCount = 1 c''' \set stemLeftBeamCount = 1 bes''^4 aes'' g'' f''] |
   \noBreak
@@ -3747,7 +3747,7 @@ scaleADbmajSpace = { s16*22 \ottava #1 \set Staff.ottavation = "8" s16*14 \ottav
 
 % ----- Ex. 39: Bbmin1 -----
 scaleABbminOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.54) (alignment-distances . (8.49)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 54.72) (alignment-distances . (8.49)))
   \euterpes-bars "36.8 61.4 85.0 111.3"
   \change Staff = "lower" \stemUp bes,16^2^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "1." "B♭" "minor." }[ c^1 des^2 \set stemRightBeamCount = 1 ees^3 \set stemLeftBeamCount = 1 f^1 ges^2 a^3 bes^4] |
   \noBreak
@@ -3757,7 +3757,7 @@ scaleABbminOneRight = {
   \noBreak
   ees'''16[ f'''^1 ges''' \set stemRightBeamCount = 1 a''' \set stemLeftBeamCount = 1 bes'''^4 a''' ges''' f'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.55) (alignment-distances . (8.71)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.21) (alignment-distances . (8.71)))
   \euterpes-bars "35.0 58.7 81.5 93.9 104.9 111.3"
   ees'''16^3[ des''' c''' \set stemRightBeamCount = 1 bes''^4 \set stemLeftBeamCount = 1 a'' ges'' f'' ees''^3] |
   \noBreak
@@ -3824,7 +3824,7 @@ scaleABbminOneSpace = { s16*24 \ottava #1 \set Staff.ottavation = "8" s16*8 \ott
 
 % ----- Ex. 39: Bbmin2 -----
 scaleABbminTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.37) (alignment-distances . (8.57)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.66) (alignment-distances . (8.57)))
   \euterpes-bars "36.6 61.4 85.1 111.3"
   \change Staff = "lower" \stemUp bes,16^2^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.30) \fontsize #1 \line { "2." "B♭" "minor." }[ c^1 des^2 \set stemRightBeamCount = 1 ees^3 \set stemLeftBeamCount = 1 f^1 g^2 a^3 bes^4] |
   \noBreak
@@ -3834,7 +3834,7 @@ scaleABbminTwoRight = {
   \noBreak
   ees'''16[ f'''^1 g''' \set stemRightBeamCount = 1 a''' \set stemLeftBeamCount = 1 bes'''^4 aes''' ges''' f'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.45) (alignment-distances . (8.75)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 129.62) (alignment-distances . (8.75)))
   \euterpes-bars "32.8 57.1 80.6 93.3 104.7 111.3"
   ees'''16^3[ des''' c''' \set stemRightBeamCount = 1 bes''^4 \set stemLeftBeamCount = 1 aes'' ges'' f'' ees''^3] |
   \noBreak
@@ -3904,7 +3904,7 @@ scaleABbminTwoSpace = { s16*24 \ottava #1 \set Staff.ottavation = "8" s16*8 \ott
 
 % ----- G♭ major. -----
 scaleBGbRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 1.48) (alignment-distances . (8.56)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 1.32) (alignment-distances . (8.56)))
   \euterpes-bars "37.0 61.6 86.7 111.3"
   \stemUp \change Staff = "lower" ges16^2[ aes^3 bes^4 \set stemRightBeamCount = 1 ces'^1 \change Staff = "upper" \set stemLeftBeamCount = 1 des'^2 ees'^3 f'^1 ges'^2] |
   \noBreak
@@ -3914,7 +3914,7 @@ scaleBGbRight = {
   \noBreak
   ces''''^1[ des'''' ees'''' \set stemRightBeamCount = 1 f''''^1 \set stemLeftBeamCount = 1 ges''''^3 f''''^1 ees''''^3 des''''^2] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.22) (alignment-distances . (8.54)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 28.69) (alignment-distances . (8.54)))
   \euterpes-bars "35.8 60.5 85.1 95.0 104.9 111.3"
   ces''''[ bes'''^4 aes''' \set stemRightBeamCount = 1 ges''' \set stemLeftBeamCount = 1 f''' ees'''^3 des''' ces'''] |
   \noBreak
@@ -3975,7 +3975,7 @@ scaleBGbSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'
 
 % ----- 1. E♭ minor. -----
 scaleBEbmOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 54.33) (alignment-distances . (8.66)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 51.71) (alignment-distances . (8.66)))
   \euterpes-bars "37.1 61.5 86.7 111.3"
   \stemUp \change Staff = "lower" ees16^2[ f^1 ges^2 \set stemRightBeamCount = 1 aes^3 \set stemLeftBeamCount = 1 bes^4 ces'^1 \change Staff = "upper" d' ees'] |
   \noBreak
@@ -3985,7 +3985,7 @@ scaleBEbmOneRight = {
   \noBreak
   aes'''[ bes''' ces''''^1 \set stemRightBeamCount = 1 d'''' \set stemLeftBeamCount = 1 ees''''^3 d'''' ces'''' bes'''^4] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.40) (alignment-distances . (8.66)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 78.78) (alignment-distances . (8.66)))
   \euterpes-bars "35.9 60.4 85.2 95.2 105.1 111.3"
   aes'''[ ges''' f''' \set stemRightBeamCount = 1 ees'''^3 \set stemLeftBeamCount = 1 d''' ces''' bes''^4 aes''] |
   \noBreak
@@ -4046,7 +4046,7 @@ scaleBEbmOneSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translat
 
 % ----- 2. E♭ minor. -----
 scaleBEbmTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.52) (alignment-distances . (8.66)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 102.90) (alignment-distances . (8.66)))
   \euterpes-bars "37.3 61.8 86.8 111.3"
   \stemUp \change Staff = "lower" ees16^2[ f^1 ges^2 \set stemRightBeamCount = 1 aes^3 \set stemLeftBeamCount = 1 bes^4 c'^1 \change Staff = "upper" d'^2 ees'^3] |
   \noBreak
@@ -4056,7 +4056,7 @@ scaleBEbmTwoRight = {
   \noBreak
   aes'''[ bes''' c''''^1 \set stemRightBeamCount = 1 d'''' \set stemLeftBeamCount = 1 ees''''^3 des'''' ces''''^1 bes'''^4] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 132.64) (alignment-distances . (8.79)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 129.97) (alignment-distances . (8.79)))
   \euterpes-bars "35.7 60.2 84.8 95.2 104.9 111.3"
   aes'''[ ges''' f''' \set stemRightBeamCount = 1 ees'''^3 \set stemLeftBeamCount = 1 des''' ces''' bes''^4 aes''] |
   \noBreak
@@ -4127,7 +4127,7 @@ scaleBBRight = {
   \noBreak
   e'''^1[ fis''' gis''' \set stemRightBeamCount = 1 ais''' \set stemLeftBeamCount = 1 b'''^5 ais''' gis''' fis'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.76) (alignment-distances . (8.50)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.30) (alignment-distances . (8.50)))
   \euterpes-bars "34.2 58.7 83.1 92.9 103.8 111.3"
   e'''[ dis'''^3 cis''' \set stemRightBeamCount = 1 b'' \set stemLeftBeamCount = 1 ais''^4 gis'' fis'' e''] |
   \noBreak
@@ -4188,7 +4188,7 @@ scaleBBSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(
 
 % ----- 1. G♯ minor. -----
 scaleBGsmOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.91) (alignment-distances . (8.56)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.45) (alignment-distances . (8.56)))
   \euterpes-bars "34.8 59.6 85.2 111.3"
   \stemUp \change Staff = "lower" gis16^2[ ais^3 b^1 \set stemRightBeamCount = 1 cis'^2 \change Staff = "upper" \set stemLeftBeamCount = 1 dis'^3 e'^1 fisis'^2 gis'^3] |
   \noBreak
@@ -4198,7 +4198,7 @@ scaleBGsmOneRight = {
   \noBreak
   cis''''[ dis'''' e''''^1 \set stemRightBeamCount = 1 fisis'''' \set stemLeftBeamCount = 1 gis''''^3 fisis'''' e'''' dis''''^3] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.73) (alignment-distances . (8.58)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.27) (alignment-distances . (8.58)))
   \euterpes-bars "33.9 58.3 82.8 92.3 103.3 111.3"
   cis''''[ b''' ais'''^4 \set stemRightBeamCount = 1 gis''' \set stemLeftBeamCount = 1 fisis''' e''' dis'''^3 cis'''] |
   \noBreak
@@ -4259,7 +4259,7 @@ scaleBGsmOneSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translat
 
 % ----- 2. G♯ minor. -----
 scaleBGsmTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.52) (alignment-distances . (8.54)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.06) (alignment-distances . (8.54)))
   \euterpes-bars "33.9 59.5 85.1 111.3"
   \stemUp \change Staff = "lower" gis16^2[ ais^3 b^1 \set stemRightBeamCount = 1 cis'^2 \change Staff = "upper" \set stemLeftBeamCount = 1 dis'^3 eis'^1 fisis'^2 gis'^3] |
   \noBreak
@@ -4269,7 +4269,7 @@ scaleBGsmTwoRight = {
   \noBreak
   cis''''[ dis'''' eis''''^1 \set stemRightBeamCount = 1 fisis'''' \set stemLeftBeamCount = 1 gis''''^3 fis''''^2 e''''^1 dis''''^3] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 132.27) (alignment-distances . (8.69)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.81) (alignment-distances . (8.69)))
   \euterpes-bars "33.5 58.3 82.5 92.6 103.7 111.3"
   cis''''[ b'''^1 ais'''^4 \set stemRightBeamCount = 1 gis''' \set stemLeftBeamCount = 1 fis''' e''' dis'''^3 cis'''] |
   \noBreak
@@ -4340,7 +4340,7 @@ scaleBERight = {
   \noBreak
   a'''^1[ b''' cis'''' \set stemRightBeamCount = 1 dis'''' \set stemLeftBeamCount = 1 e''''^5 dis'''' cis'''' b'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.26) (alignment-distances . (8.62)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.49) (alignment-distances . (8.62)))
   \euterpes-bars "34.2 59.1 83.8 93.8 104.2 111.3"
   a'''[ gis'''^3 fis''' \set stemRightBeamCount = 1 e''' \set stemLeftBeamCount = 1 dis'''^4 cis''' b'' a''] |
   \noBreak
@@ -4401,7 +4401,7 @@ scaleBESpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(
 
 % ----- 1. C♯ minor. -----
 scaleBCsmOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.58) (alignment-distances . (8.69)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.21) (alignment-distances . (8.69)))
   \euterpes-bars "36.9 61.6 86.1 111.3"
   \stemUp \change Staff = "lower" cis16^2[ dis^3 e^1 \set stemRightBeamCount = 1 fis^2 \set stemLeftBeamCount = 1 gis^3 a^1 bis^2 cis'^3] |
   \noBreak
@@ -4411,7 +4411,7 @@ scaleBCsmOneRight = {
   \noBreak
   fis'''[ gis''' a'''^1 \set stemRightBeamCount = 1 bis''' \set stemLeftBeamCount = 1 cis''''^3 bis''' a''' gis'''^3] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.70) (alignment-distances . (8.73)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.33) (alignment-distances . (8.73)))
   \euterpes-bars "34.6 59.1 83.7 93.9 104.6 111.3"
   fis'''[ e''' dis'''^4 \set stemRightBeamCount = 1 cis''' \set stemLeftBeamCount = 1 bis'' a'' gis''^3 fis''] |
   \noBreak
@@ -4472,7 +4472,7 @@ scaleBCsmOneSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translat
 
 % ----- 2. C♯ minor. -----
 scaleBCsmTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.02) (alignment-distances . (8.54)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.24) (alignment-distances . (8.54)))
   \euterpes-bars "36.8 61.5 86.2 111.3"
   \stemUp \change Staff = "lower" cis16^2[ dis^3 e^1 \set stemRightBeamCount = 1 fis^2 \set stemLeftBeamCount = 1 gis^3 ais^4 bis^1 cis'] |
   \noBreak
@@ -4482,7 +4482,7 @@ scaleBCsmTwoRight = {
   \noBreak
   fis'''[ gis''' ais''' \set stemRightBeamCount = 1 bis'''^1 \set stemLeftBeamCount = 1 cis''''^3 b'''^2 a'''^1 gis'''^3] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 134.07) (alignment-distances . (8.60)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.11) (alignment-distances . (8.60)))
   \euterpes-bars "34.3 58.9 83.7 93.9 104.2 111.3"
   fis'''[ e''' dis'''^4 \set stemRightBeamCount = 1 cis''' \set stemLeftBeamCount = 1 b'' a'' gis''^3 fis''] |
   \noBreak
@@ -4553,7 +4553,7 @@ scaleBARight = {
   \noBreak
   d'''^1[ e''' fis''' \set stemRightBeamCount = 1 gis''' \set stemLeftBeamCount = 1 a'''^5 gis''' fis''' e'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.69) (alignment-distances . (8.69)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.27) (alignment-distances . (8.69)))
   \euterpes-bars "33.0 57.4 82.3 92.1 103.1 111.3"
   d'''[ cis'''^3 b'' \set stemRightBeamCount = 1 a'' \set stemLeftBeamCount = 1 gis''^4 fis'' e'' d''] |
   \noBreak
@@ -4614,7 +4614,7 @@ scaleBASpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(
 
 % ----- 1. F♯ minor. -----
 scaleBFsmOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 54.98) (alignment-distances . (8.71)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 54.56) (alignment-distances . (8.71)))
   \euterpes-bars "34.3 59.5 84.9 111.3"
   \stemUp \change Staff = "lower" fis16^2[ gis^3 a^1 \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 cis' \change Staff = "upper" d'^1 eis' fis'] |
   \noBreak
@@ -4624,7 +4624,7 @@ scaleBFsmOneRight = {
   \noBreak
   b'''[ cis'''' d''''^1 \set stemRightBeamCount = 1 eis'''' \set stemLeftBeamCount = 1 fis''''^3 eis'''' d'''' cis''''^3] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.17) (alignment-distances . (8.54)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.75) (alignment-distances . (8.54)))
   \euterpes-bars "32.9 57.4 81.8 92.1 102.9 111.3"
   b'''[ a''' gis'''^4 \set stemRightBeamCount = 1 fis''' \set stemLeftBeamCount = 1 eis''' d''' cis'''^3 b''] |
   \noBreak
@@ -4685,7 +4685,7 @@ scaleBFsmOneSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translat
 
 % ----- 2. F♯ minor. -----
 scaleBFsmTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.15) (alignment-distances . (8.66)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 106.73) (alignment-distances . (8.66)))
   \euterpes-bars "34.0 58.9 85.0 111.3"
   \stemUp \change Staff = "lower" fis16^2[ gis^3 a^1 \set stemRightBeamCount = 1 b^2 \set stemLeftBeamCount = 1 cis'^3 \change Staff = "upper" dis'^4 eis'^1 fis'] |
   \noBreak
@@ -4695,7 +4695,7 @@ scaleBFsmTwoRight = {
   \noBreak
   b'''[ cis'''' dis'''' \set stemRightBeamCount = 1 eis''''^1 \set stemLeftBeamCount = 1 fis''''^3 e''''^2 d''''^1 cis''''^3] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.32) (alignment-distances . (8.52)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 132.90) (alignment-distances . (8.52)))
   \euterpes-bars "32.3 56.7 81.9 92.0 102.9 111.3"
   b'''[ a''' gis'''^4 \set stemRightBeamCount = 1 fis''' \set stemLeftBeamCount = 1 e''' d''' cis'''^3 b''] |
   \noBreak
@@ -4756,7 +4756,7 @@ scaleBFsmTwoSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translat
 
 % ----- D major. -----
 scaleBDRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 2.92) (alignment-distances . (8.58)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 2.76) (alignment-distances . (8.58)))
   \euterpes-bars "34.0 59.4 85.5 111.3"
   \stemUp \change Staff = "lower" d16^1[ e^2 fis^3 \set stemRightBeamCount = 1 g^1 \set stemLeftBeamCount = 1 a^2 b^3 cis'^4 d'^1] |
   \noBreak
@@ -4766,7 +4766,7 @@ scaleBDRight = {
   \noBreak
   g'''^1[ a''' b''' \set stemRightBeamCount = 1 cis'''' \set stemLeftBeamCount = 1 d''''^5 cis'''' b''' a'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.37) (alignment-distances . (8.52)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.14) (alignment-distances . (8.52)))
   \euterpes-bars "31.6 56.1 80.6 93.0 104.9 111.3"
   g'''[ fis'''^3 e''' \set stemRightBeamCount = 1 d''' \set stemLeftBeamCount = 1 cis'''^4 b'' a'' g''] |
   \noBreak
@@ -4827,7 +4827,7 @@ scaleBDSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(
 
 % ----- 1. B minor. -----
 scaleBBmOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.19) (alignment-distances . (8.56)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 54.28) (alignment-distances . (8.56)))
   \euterpes-bars "34.3 59.6 84.9 111.3"
   \stemUp \change Staff = "lower" b,16^1[ cis^2 d^3 \set stemRightBeamCount = 1 e^1 \set stemLeftBeamCount = 1 fis^2 g^3 ais^4 b^1] |
   \noBreak
@@ -4837,7 +4837,7 @@ scaleBBmOneRight = {
   \noBreak
   e'''^1[ fis''' g''' \set stemRightBeamCount = 1 ais''' \set stemLeftBeamCount = 1 b'''^5 ais''' g''' fis'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.22) (alignment-distances . (8.52)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 79.67) (alignment-distances . (8.52)))
   \euterpes-bars "31.5 55.2 79.3 91.4 103.2 111.3"
   e'''[ d'''^3 cis''' \set stemRightBeamCount = 1 b'' \set stemLeftBeamCount = 1 ais''^4 g'' fis'' e''] |
   \noBreak
@@ -4898,7 +4898,7 @@ scaleBBmOneSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate
 
 % ----- 2. B minor. -----
 scaleBBmTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.73) (alignment-distances . (8.46)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.02) (alignment-distances . (8.46)))
   \euterpes-bars "34.5 60.0 85.2 111.3"
   \stemUp \change Staff = "lower" b,16^1[ cis^2 d^3 \set stemRightBeamCount = 1 e^1 \set stemLeftBeamCount = 1 fis^2 gis^3 ais^4 b^1] |
   \noBreak
@@ -4908,7 +4908,7 @@ scaleBBmTwoRight = {
   \noBreak
   e'''^1[ fis''' gis''' \set stemRightBeamCount = 1 ais''' \set stemLeftBeamCount = 1 b'''^5 a''' g''' fis'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.93) (alignment-distances . (8.66)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 130.27) (alignment-distances . (8.66)))
   \euterpes-bars "31.6 55.7 80.8 93.2 105.3 111.3"
   e'''^1[ d'''^3 cis''' \set stemRightBeamCount = 1 b'' \set stemLeftBeamCount = 1 a''^4 g'' fis'' e''] |
   \noBreak
@@ -4969,7 +4969,7 @@ scaleBBmTwoSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate
 
 % ----- G major. -----
 scaleBGRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 3.48) (alignment-distances . (7.81)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 3.32) (alignment-distances . (7.81)))
   \euterpes-bars "33.9 60.2 86.1 111.3"
   \stemUp \change Staff = "lower" g16^1[ a^2 b^3 \set stemRightBeamCount = 1 c'^1 \change Staff = "upper" \set stemLeftBeamCount = 1 d'^2 e'^3 fis'^4 g'^1] |
   \noBreak
@@ -4979,7 +4979,7 @@ scaleBGRight = {
   \noBreak
   c''''^1[ d'''' e'''' \set stemRightBeamCount = 1 fis'''' \set stemLeftBeamCount = 1 g''''^5 fis'''' e'''' d''''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 31.41) (alignment-distances . (9.23)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.90) (alignment-distances . (9.23)))
   \euterpes-bars "31.2 55.7 80.2 92.5 103.9 111.3"
   c''''[ b'''^3 a''' \set stemRightBeamCount = 1 g''' \set stemLeftBeamCount = 1 fis'''^4 e''' d''' c'''] |
   \noBreak
@@ -5040,7 +5040,7 @@ scaleBGSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(
 
 % ----- 1. E minor. -----
 scaleBEmOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.96) (alignment-distances . (8.31)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.51) (alignment-distances . (8.31)))
   \euterpes-bars "33.2 59.3 85.4 111.3"
   \stemUp \change Staff = "lower" e16^1[ fis^2 g^3 \set stemRightBeamCount = 1 a^1 \set stemLeftBeamCount = 1 b^2 c'^3 \change Staff = "upper" dis'^4 e'^1] |
   \noBreak
@@ -5050,7 +5050,7 @@ scaleBEmOneRight = {
   \noBreak
   a'''^1[ b''' c'''' \set stemRightBeamCount = 1 dis'''' \set stemLeftBeamCount = 1 e''''^5 dis'''' c'''' b'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.70) (alignment-distances . (8.56)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.25) (alignment-distances . (8.56)))
   \euterpes-bars "30.5 55.1 80.4 92.1 104.5 111.3"
   a'''[ g'''^3 fis''' \set stemRightBeamCount = 1 e''' \set stemLeftBeamCount = 1 dis'''^4 c''' b'' a''] |
   \noBreak
@@ -5111,7 +5111,7 @@ scaleBEmOneSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate
 
 % ----- 2. E minor. -----
 scaleBEmTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 106.54) (alignment-distances . (7.75)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.09) (alignment-distances . (7.75)))
   \euterpes-bars "34.4 60.3 85.3 111.3"
   \stemUp \change Staff = "lower" e16^1[ fis^2 g^3 \set stemRightBeamCount = 1 a^1 \set stemLeftBeamCount = 1 b^2 cis'^3 \change Staff = "upper" dis'^4 e'^1] |
   \noBreak
@@ -5121,7 +5121,7 @@ scaleBEmTwoRight = {
   \noBreak
   a'''^1[ b''' cis'''' \set stemRightBeamCount = 1 dis'''' \set stemLeftBeamCount = 1 e''''^5 d'''' c'''' b'''] |
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 132.77) (alignment-distances . (8.33)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 130.28) (alignment-distances . (8.33)))
   \euterpes-bars "30.0 53.4 77.3 90.2 102.6 111.3"
   a'''^1[ g'''^3 fis''' \set stemRightBeamCount = 1 e''' \set stemLeftBeamCount = 1 d'''^4 c''' b'' a''] |
   \noBreak
@@ -5182,7 +5182,7 @@ scaleBEmTwoSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate
 
 \pageBreak
 chromOctaveR = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.96) (alignment-distances . (9.02)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 14.80) (alignment-distances . (9.02)))
   \euterpes-bars "38.6 72.9 105.5"
   \repeat volta 2 {
   \change Staff = "lower" \stemUp c16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(28.93 . 21.79) \fontsize #2.45 \line { "Chromatic" "Scales." }^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-3.70 . 15.05) \fontsize #-1.3 \line { "M.M." "60" "to" "120." }^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.00 . 12.55) \fontsize #0 \line { "At" "an" "octave." }[ cis^3 d^1 \set stemRightBeamCount = 1 dis^3 \set stemLeftBeamCount = 1 e^1 f^2 fis^3 g^1 gis^3 a^1 ais^3 b^1] |  % 1
@@ -5191,7 +5191,7 @@ chromOctaveR = {
   \noBreak
   \stemDown c''16^2[ cis''^3 d''^1 \set stemRightBeamCount = 1 dis''^3 \set stemLeftBeamCount = 1 e''^1 f''^2 fis''^3 g''^1 gis''^3 a''^1 ais''^3 b''^1] |  % 3
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 38.6) (alignment-distances . (8.79)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 37.92) (alignment-distances . (8.79)))
   \euterpes-bars "42.4 76.8 111.3"
   \stemDown \ottava #1 \set Staff.ottavation = "8" c'''16^2[ cis'''^3 d'''^1 \set stemRightBeamCount = 1 dis'''^3 \set stemLeftBeamCount = 1 e'''^1 f'''^2 fis'''^3 g'''^1 gis'''^3 a'''^1 ais'''^3 b'''^4] |  % 4
   \noBreak
@@ -5199,7 +5199,7 @@ chromOctaveR = {
   \noBreak
   c'''16^2[ b''^1 bes''^3 \set stemRightBeamCount = 1 a''^1 \set stemLeftBeamCount = 1 aes''^3 g''^1 ges''^3 f''^2 e''^1 ees''^3 d''^1 des''^3] |  % 6
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 62.8) (alignment-distances . (9.50)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 60.73) (alignment-distances . (9.50)))
   \euterpes-bars "52.1 98.9 111.3"
   \stemUp c''16_2[ b'_1 bes'_3 \set stemRightBeamCount = 1 a'_1 \set stemLeftBeamCount = 1 aes'_3 g'_1 ges'_3 f'_2 e'_1 ees'_3 d'_1 des'_3] |  % 7
   \noBreak
@@ -5253,7 +5253,7 @@ chromOctaveL = {
 
 \noPageBreak
 chromMinThirdR = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 86.9) (alignment-distances . (8.75)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 85.31) (alignment-distances . (8.75)))
   \euterpes-bars "40.9 77.6 111.3"
   \repeat volta 2 {
   \change Staff = "lower" \stemUp ees,16^3^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-5.30 . 12.10) \fontsize #0 \line { "At" "a" "minor" "third." }[ e,^1 f,^2 \set stemRightBeamCount = 1 fis,^3 \set stemLeftBeamCount = 1 g,^1 gis,^3 a,^1 bes,^3 b,^1 c^2 cis^3 d^1] |  % 1
@@ -5262,7 +5262,7 @@ chromMinThirdR = {
   \noBreak
   \change Staff = "upper" ees'16^3[ e'^1 f'^2 \set stemRightBeamCount = 1 fis'^3 \set stemLeftBeamCount = 1 g'^1 gis'^3 a'^1 bes'^3 b'^1 c''^2 cis''^3 d''^1] |  % 3
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 110.1) (alignment-distances . (8.87)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.07) (alignment-distances . (8.87)))
   \euterpes-bars "39.7 75.5 111.3"
   ees''16^3[ e''^1 f''^2 \set stemRightBeamCount = 1 fis''^3 \set stemLeftBeamCount = 1 g''^1 gis''^3 a''^1 bes''^3 b''^1 c'''^2 cis'''^3 d'''^1] |  % 4
   \noBreak
@@ -5270,7 +5270,7 @@ chromMinThirdR = {
   \noBreak
   ees''16^3[ d''^1 des''^3 \set stemRightBeamCount = 1 c''^2 \set stemLeftBeamCount = 1 b'^1 bes'^3 a'^1 aes'^3 g'^1 ges'^3 f'^2 e'^1] |  % 6
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.6) (alignment-distances . (9.23)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.21) (alignment-distances . (9.23)))
   \euterpes-bars "49.4 96.9 111.3"
   \change Staff = "lower" ees'16^3[ d'^1 des'^3 \set stemRightBeamCount = 1 c'^2 \set stemLeftBeamCount = 1 b^1 bes^3 a^1 aes^3 g^1 ges^3 f^2 e^1] |  % 7
   \noBreak
@@ -5340,7 +5340,7 @@ chromMinThirdSpace = {  % silent: it only makes room for the accidentals of both
 \noPageBreak
 \pageBreak
 chromMajSixthR = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 5.0) (alignment-distances . (9.16)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 6.06) (alignment-distances . (9.16)))
   \euterpes-bars "42.7 76.5 111.3"
   \repeat volta 2 {
   \change Staff = "lower" \stemUp c16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-5.80 . 12.50) \fontsize #0 \line { "At" "a" "major" "sixth." }[ cis^3 d^1 \set stemRightBeamCount = 1 dis^3 \set stemLeftBeamCount = 1 e^1 f^2 fis^3 g^1 gis^3 a^1 ais^3 b^1] |  % 1
@@ -5349,7 +5349,7 @@ chromMajSixthR = {
   \noBreak
   c''16^2[ cis''^3 d''^1 \set stemRightBeamCount = 1 dis''^3 \set stemLeftBeamCount = 1 e''^1 f''^2 fis''^3 g''^1 gis''^3 a''^1 ais''^3 b''^1] |  % 3
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.3) (alignment-distances . (9.63)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.36) (alignment-distances . (9.63)))
   \euterpes-bars "40.2 75.2 111.3"
   \ottava #1 \set Staff.ottavation = "8" c'''16^2[ cis'''^3 d'''^1 \set stemRightBeamCount = 1 dis'''^3 \set stemLeftBeamCount = 1 e'''^1 f'''^2 fis'''^3 g'''^1 gis'''^3 a'''^1 ais'''^3 b'''^4] |  % 4
   \noBreak
@@ -5357,7 +5357,7 @@ chromMajSixthR = {
   \noBreak
   \grace { s32 } c'''!16^2[ b''^1 bes''^3 \set stemRightBeamCount = 1 a''^1 \set stemLeftBeamCount = 1 aes''^3 g''^1 fis''^3 f''^2 e''^1 ees''^3 d''^1 cis''^3] |  % 6
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.8) (alignment-distances . (9.44)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.96) (alignment-distances . (9.44)))
   \euterpes-bars "50.1 98.5 111.3"
   c''!16^2[ b'^1 bes'^3 \set stemRightBeamCount = 1 a'^1 \set stemLeftBeamCount = 1 aes'^3 g'^1 fis'^3 f'^2 e'^1 ees'^3 d'^1 cis'^3] |  % 7
   \noBreak
@@ -5426,7 +5426,7 @@ chromMajSixthSpace = {  % silent: it only makes room for the accidentals of both
 
 \noPageBreak
 chromMinSixthR = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.7) (alignment-distances . (9.69)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.06) (alignment-distances . (9.69)))
   \euterpes-bars "43.9 76.8 111.3"
   \repeat volta 2 {
   \change Staff = "lower" \stemUp c16^1^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(-4.50 . 13.00) \fontsize #0 \line { "At" "a" "minor" "sixth." }[ cis^3 d^1 \set stemRightBeamCount = 1 ees^3 \set stemLeftBeamCount = 1 e^1 f^2 ges^3 g^1 aes^3 a^1 bes^3 b^1] |  % 1
@@ -5435,7 +5435,7 @@ chromMinSixthR = {
   \noBreak
   c''16^2[ cis''^3 d''^1 \set stemRightBeamCount = 1 ees''^3 \set stemLeftBeamCount = 1 e''^1 f''^2 ges''^3 g''^1 aes''^3 a''^1 bes''^3 b''^1] |  % 3
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.6) (alignment-distances . (9.36)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 106.96) (alignment-distances . (9.36)))
   \euterpes-bars "40.4 76.4 111.3"
   \ottava #1 \set Staff.ottavation = "8" c'''16^2[ cis'''^3 d'''^1 \set stemRightBeamCount = 1 ees'''^3 \set stemLeftBeamCount = 1 e'''^1 f'''^2 ges'''^3 g'''^1 aes'''^3 a'''^1 bes'''^3 b'''^4] |  % 4
   \noBreak
@@ -5443,7 +5443,7 @@ chromMinSixthR = {
   \noBreak
   c'''16^2[ b''^1 bes''^3 \set stemRightBeamCount = 1 a''^1 \set stemLeftBeamCount = 1 aes''^3 g''^1 ges''^3 f''^2 e''^1 ees''^3 d''^1 des''^3] |  % 6
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.8) (alignment-distances . (9.36)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 132.84) (alignment-distances . (9.36)))
   \euterpes-bars "48.0 98.8 111.3"
   c''16^2[ b'^1 bes'^3 \set stemRightBeamCount = 1 a'^1 \set stemLeftBeamCount = 1 aes'^3 g'^1 ges'^3 f'^2 e'^1 ees'^3 d'^1 des'^3] |  % 7
   \noBreak
@@ -6705,7 +6705,7 @@ arpEminSpace = { s16^\markup \with-dimensions #'(0 . 0) #'(0 . 0) \translate #'(
 % ----- printed p.69: DimOne -----
 
 sevDimOneRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 11.39) (alignment-distances . (9.71)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 11.23) (alignment-distances . (9.71)))
   \euterpes-bars "29.29 56.96 79.83 103.66"
   \stemUp
     \change Staff = "lower" c16^1[ ees16^2 fis16^3 \set stemRightBeamCount = 1 a16^4 \set stemLeftBeamCount = 1 c'16^5 a16^4 fis16^3 ees16^2] \bar ":|.|:"
@@ -6757,7 +6757,7 @@ sevDimOneSpace = {
 % ----- printed p.69: DimTwo -----
 
 sevDimTwoRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 36.05) (alignment-distances . (9.96)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 35.89) (alignment-distances . (9.96)))
   \euterpes-bars "31.17 60.87 85.75 111.16"
   \stemUp \bar ".|:"
     \change Staff = "lower" d16^1[ f16^2 aes16^3 \set stemRightBeamCount = 1 b16^4 \set stemLeftBeamCount = 1 d'16^5 b16 aes16 f16] \bar ":|.|:"
@@ -6861,7 +6861,7 @@ sevDimThreeSpace = {
 % ----- printed p.69: DimFour -----
 
 sevDimFourRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.60) (alignment-distances . (9.54)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 83.87) (alignment-distances . (9.54)))
   \euterpes-bars "32.18 61.63 86.75 112.16"
   \stemUp \bar ".|:"
     \change Staff = "lower" f16^1[ aes16^2 b16^3 \set stemRightBeamCount = 1 d'16^4 \set stemLeftBeamCount = 1 f'16^5 d'16 b16 aes16] \bar ":|.|:"
@@ -6913,7 +6913,7 @@ sevDimFourSpace = {
 % ----- printed p.69: DimFive -----
 
 sevDimFiveRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 106.60) (alignment-distances . (7.83)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.24) (alignment-distances . (7.83)))
   \euterpes-bars "32.95 63.09 87.35 112.70"
   \stemUp \bar ".|:"
     \change Staff = "lower" g16^1[ bes16^2 cis'16^3 \change Staff = "upper" \set stemRightBeamCount = 1 e'16^4 \set stemLeftBeamCount = 1 g'16^5 e'16 \change Staff = "lower" cis'16 bes16] \bar ":|.|:"
@@ -6965,7 +6965,7 @@ sevDimFiveSpace = {
 % ----- printed p.69: DimSix -----
 
 sevDimSixRight = {
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.40) (alignment-distances . (8.12)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 129.60) (alignment-distances . (8.12)))
   \euterpes-bars "31.58 62.27 85.71 111.87"
   \stemUp \bar ".|:"
     \change Staff = "lower" a16^1[ c'16^2 \change Staff = "upper" ees'16^3 \set stemRightBeamCount = 1 fis'16^4 \set stemLeftBeamCount = 1 a'16^5 fis'16 ees'16 c'16] \bar ":|.|:"

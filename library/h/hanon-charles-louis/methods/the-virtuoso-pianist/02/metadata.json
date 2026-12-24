@@ -36,7 +36,7 @@
   "edition": "C. L. Hanon, The Virtuoso Pianist in Sixty Exercises for the Piano (Schirmer's Library of Musical Classics, Vol. 925)",
   "publisher": "G. Schirmer, Inc.",
   "place": "New York",
-  "published": 1928,
+  "published": 1911,
   "plate": "15538",
   "copyright_notice": "Copyright, 1900, by G. Schirmer, Inc. Copyright renewal assigned, 1928, to G. Schirmer, Inc. Copyright renewed, 1939, by G. Schirmer, Inc.",
   "pages": "22-71"
@@ -55,5 +55,5 @@
   "reviewed_by": [],
   "lilypond": "2.24.0"
  },
- "notes": "Exercises 21 to 43 (the last five are the scales, chromatic scales and arpeggios) and the end of Part II, as one score (printed pp. 22-71). Page size, margins, line breaks, fingerings and the printed text follow the scan. On 2026-12-23 all pages were read against the scan by an AI agent, bar by bar and in both hands, at about three times the size of the page (doubtful places at up to fifteen times), and corrected: among others the octave of a few chords in the scales on pp. 50, 54 and 59, the spelling of the left hand in the chromatic sixths on p. 63, two missing clefs on pp. 69 and 70, and many fingerings, stems, rests and staff changes. Kept as printed although they look like misprints: p. 46, exercise 35, bar 6, a 5 in the left hand; p. 57, B major, no bar line between two bars; the second scale of C minor, bar 4, no fingering 5 in the right hand. In exercise 33, bar 1, a fingering of the left hand is printed over another and was read as 3; on p. 69 a broken figure was read as 1. In exercises 32 and 33, the scales and the arpeggios one octave sign above the staff stands for both hands, where the print gives each hand its own. The beams that join the two staves lie level in the print and are drawn slanted here. No second reader has reviewed the score yet."
+ "notes": "Exercises 21 to 43 (the last five are the scales, chromatic scales and arpeggios) and the end of Part II, as one score (printed pp. 22-71). Page size, margins, line breaks, fingerings and the printed text follow the scan. Kept as printed although they look like misprints: p. 46, exercise 35, bar 6, a 5 in the left hand; p. 57, B major, no bar line between two bars; the second scale of C minor, bar 4, no fingering 5 in the right hand. In exercise 33, bar 1, a fingering of the left hand is printed over another and was read as 3; on p. 69 a broken figure was read as 1. In exercises 32 and 33, the scales and the arpeggios one octave sign above the staff stands for both hands, where the print gives each hand its own. The beams that join the two staves lie level in the print and are drawn slanted here. The copy scanned is a later printing of the edition copyrighted in 1900 and 1911: its pages also print the renewals of 1928 and 1939, and its cover a later price."
 }

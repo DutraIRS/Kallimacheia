@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Site
-        run: pip install rational==0.6.2a1 pypdf==6.19.0 pypdfium2
+        run: pip install rational==0.7.0a1 pypdf==6.19.0 pypdfium2
       - name: Library rules and pages
         run: python -m unittest discover -s site/tests -v
       - name: The library itself builds
@@ -42,7 +42,7 @@ jobs:
           python-version: "3.14"
       - name: The site and, of Euterpes, what engraving needs
         run: |
-          pip install rational==0.6.2a1 PySide6-Essentials numpy pypdf==6.19.0 pypdfium2
+          pip install rational==0.7.0a1 PySide6-Essentials numpy pypdf==6.19.0 pypdfium2
           pip install --no-deps "git+https://github.com/DutraIRS/Euterpes@${{ env.EUTERPES }}"
       - name: Engrave and pack every piece
         run: python site/engrave.py

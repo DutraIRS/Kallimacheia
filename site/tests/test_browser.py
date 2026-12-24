@@ -49,6 +49,10 @@ class Pages(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
 
+class Server(ThreadingHTTPServer):
+    request_queue_size = 128  # with the usual 5, a busy machine refuses some of a page's files
+
+
 def launch(playwright):
     for channel in ("chrome", "msedge", None):
         try:
@@ -68,7 +72,7 @@ class InABrowser(unittest.TestCase):
         root = Path(cls.temp.name).resolve()
         data = fixture.write(root / "data")
         quietly(data, root / "web" / "Library", base_path="/Library", year=2026)
-        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Pages, directory=str(root / "web")))
+        cls.server = Server(("127.0.0.1", 0), functools.partial(Pages, directory=str(root / "web")))
         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
         cls.root = f"http://127.0.0.1:{cls.server.server_port}/Library/"
         cls.playwright = sync_playwright().start()

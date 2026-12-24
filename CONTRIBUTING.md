@@ -5,10 +5,11 @@ checked against that scan by someone other than its transcriber.
 
 ## Steps
 
-1. **Find the edition.** It must have been published 96 or more years ago (in 2026: 1930 or
-   earlier). The scan must come from a source on the list in `vocabulary/sources.json` — the
-   Internet Archive, the Library of Congress, IMSLP, Mutopia. A scan from anywhere else is refused
-   until the source itself is verified and added to that list.
+1. **Find the edition.** It must have been first published 96 or more years ago (in 2026: 1930 or
+   earlier); a later printing of it is fine if it adds no music or words of its own. The scan must
+   come from a source on the list in `vocabulary/sources.json` — the Internet Archive, the Library of
+   Congress, IMSLP, Mutopia. A scan from anywhere else is refused until the source itself is verified
+   and added to that list.
 2. **Record the evidence** in `metadata.json`: the title page, publisher, place, year, plate number
    and copyright line, as printed, and the pages used.
 3. **Record the scan:** the source it comes from (its id in `vocabulary/sources.json`), the page

@@ -1,7 +1,7 @@
 # The website
 
 A static site made with [Rational Web](https://pypi.org/project/rational/) from the pieces of
-`library/`, their `metadata.json` and `vocabulary/`. Python 3.11 or later and `rational` 0.6, the
+`library/`, their `metadata.json` and `vocabulary/`. Python 3.11 or later and `rational` 0.7, the
 version it was written and tested with.
 
 All commands run from the repository root.

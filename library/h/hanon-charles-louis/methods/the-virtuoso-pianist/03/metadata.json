@@ -35,7 +35,7 @@
   "edition": "C. L. Hanon, The Virtuoso Pianist in Sixty Exercises for the Piano (Schirmer's Library of Musical Classics, Vol. 925)",
   "publisher": "G. Schirmer, Inc.",
   "place": "New York",
-  "published": 1928,
+  "published": 1911,
   "plate": "15538",
   "copyright_notice": "Copyright, 1900, by G. Schirmer, Inc. Copyright renewal assigned, 1928, to G. Schirmer, Inc. Copyright renewed, 1939, by G. Schirmer, Inc.",
   "pages": "72-115"
@@ -54,5 +54,5 @@
   "reviewed_by": [],
   "lilypond": "2.24.0"
  },
- "notes": "Exercises 44 to 60 and the Concluding Remarks (printed pp. 72-115), as one score. Page size, margins, line breaks, fingerings and the printed text follow the scan. On 2026-12-23 all pages were read against the scan by an AI agent, bar by bar and in both hands, at about three times the size of the page (doubtful places at four to eight times), and corrected: among others the order of the trill notes in bars 32 to 61 of exercise 46, one chord on p. 85, and many fingerings, clefs, octave signs, beams and slurs. Apparent misprints are kept as printed: p. 83 \"chrormatic\"; p. 93 \"G major.\" over the scale in G flat major; p. 99 \"Thoughout\"; p. 103, E minor, bar 2 to the middle of bar 3, the left hand stands at the same pitch as the right; p. 107, system 2, bar 3, the 8va starts one beat late; p. 108 \"5th,fingers\"; p. 114, bar 1, a chord of the left hand is fingered 5 over 3. The beams that join the two staves lie level in the print and are drawn slanted here. No second reader has reviewed the score yet."
+ "notes": "Exercises 44 to 60 and the Concluding Remarks (printed pp. 72-115), as one score. Page size, margins, line breaks, fingerings and the printed text follow the scan. Apparent misprints are kept as printed: p. 83 \"chrormatic\"; p. 93 \"G major.\" over the scale in G flat major; p. 99 \"Thoughout\"; p. 103, E minor, bar 2 to the middle of bar 3, the left hand stands at the same pitch as the right; p. 107, system 2, bar 3, the 8va starts one beat late; p. 108 \"5th,fingers\"; p. 114, bar 1, a chord of the left hand is fingered 5 over 3. The beams that join the two staves lie level in the print and are drawn slanted here. The copy scanned is a later printing of the edition copyrighted in 1900 and 1911: its pages also print the renewals of 1928 and 1939, and its cover a later price."
 }

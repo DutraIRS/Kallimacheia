@@ -48,7 +48,7 @@
         "edition": {"description": "The title page, as printed.", "type": "string", "minLength": 1},
         "publisher": {"type": "string", "minLength": 1},
         "place": {"type": "string", "minLength": 1},
-        "published": {"description": "The year this edition was published: the latest year printed in it.", "type": "integer", "minimum": 1450, "maximum": 2100},
+        "published": {"description": "The year this edition was first published: the latest year its music or words were copyrighted. Renewals and later printings do not count; say in the notes if the copy scanned is one.", "type": "integer", "minimum": 1450, "maximum": 2100},
         "plate": {"description": "The plate number.", "type": "string", "minLength": 1},
         "copyright_notice": {"description": "The copyright line, as printed.", "type": "string", "minLength": 1},
         "pages": {"description": "The scan's pages used, as printed on them: 2-21.", "type": "string", "minLength": 1}

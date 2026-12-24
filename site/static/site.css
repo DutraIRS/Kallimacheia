@@ -1,4 +1,5 @@
-/* What styles.py cannot say: a rule for the page itself, not for one element of it. */
+/* What styles.py cannot say: a rule for the page itself, not for one element of it. Rational has no way
+   to write it yet (github.com/DutraIRS/Rational-Web/issues/54). */
 
 /* The scrollbar is always there, so a centred page does not move sideways when a search makes it too
    short to scroll. */

@@ -461,7 +461,7 @@ class About(SitePage):
               style=UL),  # fmt: skip
             h2("The rules"),
             h("ol",
-              h("li", h("strong", "Public domain in the United States. "), "The edition transcribed was published "
+              h("li", h("strong", "Public domain in the United States. "), "The edition transcribed was first published "
                 "96 or more years ago (in 2026: 1930 or earlier)."),
               h("li", h("strong", "Public-domain scans. "), "Scans come only from sources that say they may be "
                 "reused. Each piece links to its scan and records the file’s SHA-256; the scans are not stored "

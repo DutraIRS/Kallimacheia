@@ -33,7 +33,7 @@
   "edition": "C. L. Hanon, The Virtuoso Pianist in Sixty Exercises for the Piano (Schirmer's Library of Musical Classics, Vol. 925)",
   "publisher": "G. Schirmer, Inc.",
   "place": "New York",
-  "published": 1928,
+  "published": 1911,
   "plate": "15538",
   "copyright_notice": "Copyright, 1900, by G. Schirmer, Inc. Copyright, 1911, by G. Schirmer, Inc. Copyright renewal assigned, 1928, to G. Schirmer, Inc.",
   "pages": "2-21"
@@ -52,5 +52,5 @@
   "reviewed_by": [],
   "lilypond": "2.24.0"
  },
- "notes": "The cover, the title page and the preface (two unnumbered pages before page 2) of the book and the whole of Part I, exercises 1 to 20, as one score. On the cover and the title page every line of text stands where the scan has it; the ornamental borders are plain rules, the letters are not the print's sans serif, and the publisher's emblem and a music shop's stamp are left out. The optimized edition has one title page without the price and the publisher's lines. Page size, margins, line breaks, fingerings and the notes printed under the exercises follow the scan. On 2026-12-23 exercises 2 to 20 were read a second time against the scan by an AI agent, bar by bar and in both hands, at three times the size of the page: no wrong note was found; one missing fingering (exercise 4, bar 6, left hand, 5) was added and some fingerings and signs were moved to where the print has them. The text of the preface was compared word by word. No second reader has reviewed the score yet. The beams that join the two staves lie level in the print and are drawn slanted here. The small leaf in the heading of the preface is replaced by a triangle."
+ "notes": "The cover, the title page and the preface (two unnumbered pages before page 2) of the book and the whole of Part I, exercises 1 to 20, as one score. On the cover and the title page every line of text stands where the scan has it; the ornamental borders are plain rules, the letters are not the print's sans serif, and the publisher's emblem and a music shop's stamp are left out. The optimized edition has one title page without the price and the publisher's lines. Page size, margins, line breaks, fingerings and the notes printed under the exercises follow the scan. The beams that join the two staves lie level in the print and are drawn slanted here. The small leaf in the heading of the preface is replaced by a triangle. The copy scanned is a later printing of the edition copyrighted in 1900 and 1911: its pages also print the renewals of 1928 and 1939, and its cover a later price."
 }

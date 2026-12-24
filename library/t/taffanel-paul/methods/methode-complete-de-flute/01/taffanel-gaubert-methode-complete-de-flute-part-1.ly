@@ -2488,7 +2488,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "24" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 11.32))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 11.49))
     \euterpes-bars "23.09 37.90 52.79 67.84 82.64 97.77 113.08"
     c''4 g' c'' | e'' c'' c''' | c''' b'' a'' | g'' e'' g'' | f'' d'' f'' | e'' c'' e'' | d'' g'' g' |
   \break
@@ -2502,7 +2502,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "25" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 36.16))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 34.96))
     \euterpes-bars "24.78 42.72 60.19 77.89 95.52 113.08"
     e'4 -\tweak extra-offset #'(-6.5 . 1.3) ^\markup \sans \fontsize #-4 "TIERCES" g' f' a' | g' b' a' c'' | b' d'' c'' e'' | d'' f'' e'' g'' | f'' a'' g'' b'' | a'' c''' b'' g'' |
   \break
@@ -2516,7 +2516,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "26" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 60.93))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 59.56))
     \euterpes-bars "28.63 49.80 70.48 91.48 113.08"
     e'4 -\tweak extra-offset #'(-6.5 . 1.3) ^\markup \sans \fontsize #-4 "QUARTES" a' f' b' | g' c'' a' d'' | b' e'' c'' f'' | d'' g'' e'' a'' | f'' b'' g'' c''' |
   \break
@@ -2530,11 +2530,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "27" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 85.85))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 84.65))
     \euterpes-bars "28.28 49.52 70.54 91.70 113.08"
     c''4 -\tweak extra-offset #'(-6.5 . 1.3) ^\markup \sans \fontsize #-4 "QUINTES" g'' d'' a'' | e'' b'' f'' c''' | g'' c'' f'' b' | e'' a' d'' g' | c'' f' b' e' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 97.16))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 97.33))
     \euterpes-bars "21.66 38.72 56.01 73.31 90.45 107.66 121.44"
     f'4 a' g' c'' | g'' c''' g'' g' | d'' g' f'' b' | a'' g'' f'' e'' | d'' g' c'' e' | f' c'' g' b' | c''1 \bar "|."
   }
@@ -2544,11 +2544,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "28" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 110.62))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 109.42))
     \euterpes-bars "24.77 42.27 60.00 77.73 95.06 113.08"
     g'4 -\tweak extra-offset #'(-6.5 . 1.3) ^\markup \sans \fontsize #-4 "SIXTES ET SEPTIÈMES" e'' a' | f'' b' g'' | c'' a'' d'' | b'' e'' c''' | d'' b'' c'' | a'' b' g'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 122.68))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 122.85))
     \euterpes-bars "19.25 34.21 49.18 64.62 79.42 94.55 109.58 121.44"
     a'4 f'' g' | e'' f' d'' | e' g' c'' | a' d'' b' | c'' e' c'' | d'' f' d'' | g'' a' b' | c''2. \bar "|."
   }
@@ -2558,11 +2558,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "29" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 135.56))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 135.73))
     \euterpes-bars "20.26 33.52 46.61 60.02 73.11 86.45 99.70 113.08"
     g'4 c'' b' | c'' g' d'' | e'' c'' f'' | g'' e'' c'' | c''' a'' f'' | g'' e'' c'' | f'' e'' f'' | e'' d'' g'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.51))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.68))
     \euterpes-bars "21.20 36.33 49.20 64.33 79.14 94.28 109.33 121.44"
     a''4 e'' g'' | f'' d'' b' | e'' d'' b' | d'' c'' a' | g' e' f' | d' a' f'' | e'' d'' e'' | c''2. \bar "|."
   }
@@ -2572,7 +2572,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "30" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 160.29))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 160.46))
     \euterpes-bars "21.69 35.46 48.98 62.50 76.27 89.79 103.32 113.08"
     a'4 e'' f'' e'' | \noBreak e'' d'' b' f'' | \noBreak e'' d'' c'' b' | \noBreak c'' b' a' c''' | \noBreak b'' e'' f'' a'' | \noBreak g'' b' c'' f'' | \noBreak e'' a' c'' b' | \noBreak a'1 \bar "|."
   }
@@ -2923,7 +2923,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "39" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 17.20))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 18.05))
     \euterpes-bars "25.09 39.32 57.57 71.88 90.04 107.98 122.88"
     c''4( d'' e'' f'') | g''2( a'') | b''4( c''' b'' a'') | g''2( e'') | f''4( g'' e'' f'') | d''( e'' c'' e'') | d''2( g') |
   \break
@@ -2937,11 +2937,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "40" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 39.83))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 40.52))
     \euterpes-bars "18.01 28.54 39.40 46.47 57.24 67.85 78.63 89.32 103.07 111.91 122.88"
     c''4( g' c'') | d''( g' d'') | e''( f'' g'') | d''2. | g''4( a'' b'' | c''' g'' c''') | e''( f'' g'' | a'' e'' a'') | g''( f''8[ g'' e'' f'']) | d''2( c''4) | d''( g'' d'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 50.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 51.65))
     \euterpes-bars "13.97 25.92 32.82 43.32 55.44 66.10 79.66 90.25 100.51 111.02 121.21 129.60"
     c''4( g'' c'') | b'8( c'') d''4( d') | g'2. | a'4^( b' c'') | d''( e''8[ f''] g''4) | c''( d'' e'') | f''8[( g'' a'' b'']) c'''4-- | b''( f'' b'') | a''( e'' a'') | g''( d'' g'') | c'''( g'' e'') | c''2.-- \bar "|."
   }
@@ -2951,11 +2951,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "41" } {
   \time 6/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 65.64))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 65.13))
     \euterpes-bars "30.01 52.78 76.77 101.31 123.74"
     c''8[( g'' c'']) d''4( g'8) | d''[( g'' d'']) e''4( c''8) | f''[( c''' f'']) e''[( c''' e'']) | d''[( a'' d'']) g''[( d'' g']) | \stemUp a'_([ b' c'']) \stemNeutral f'4( e'8) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 74.86))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 76.74))
     \euterpes-bars "27.36 53.19 79.17 104.60 129.60"
     f'8[( g' a']) d'4( c'8) | d'[( a' g']) d''[( c'' f'']) | e''[( g'' c''']) f''[( b'' e'']) | d''[( a'' c'']) b'[( f'' e'']) | d''16[( e'' c''8 b']) c''4. \bar "|."
   }
@@ -2965,15 +2965,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "42" } {
   \time 9/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 87.88))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.73))
     \euterpes-bars "39.18 66.88 96.86 123.74"
     c''4.^~^( c''8[ d'' e''] f''[ g'' a'']) | b'4( g''8) f''4.( e''4) r8 | c'''4( e''8) c'''4( d''8) b''4( a''8) | g''4.( b') g''4( f''8) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 98.99))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 100.70))
     \euterpes-bars "26.47 49.72 76.83 103.87 129.60"
     e''4( g'8) e''4.( d''4) r8 | d''4( f'8) d''4.( c''4) r8 | b'8[( c'' a']) g'4^( e''8) d''4 r8 | d''8[( e'' c'']) b'4( g''8) f''4 r8 | e''4( c'''8) e''4( c'''8) d''4( b''8) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 109.44))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 110.81))
     \euterpes-bars "32.89 68.76 100.75 129.60"
     c''4( a''8) c''4( a''8) b'4( g''8) | a'8[( f'' a']) g'[( c'' e'']) d''[( f'' b'']) | c''4.^~^( c''8[ a'' g'']) c'''[( g'' e'']) | c''4. r4 r8 r4 r8 \bar "|."
   }
@@ -2983,15 +2983,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "43" } {
   \time 12/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 121.38))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 122.75))
     \euterpes-bars "34.15 61.16 90.37 123.74"
     c'''2.( b''4 a''8 g''4 f''8) | e''4.( c''' d'') r4 r8 | b''4.( c''4 b''8) a''4.( b'4 a''8) | g''4( a'8) g''[( g' f'']) e''4. r4 r8 |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.24))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 134.44))
     \euterpes-bars "35.01 67.67 96.68 129.60"
     d''8[( e'' f''] g''[ a'' b'']) c''4( b''8 a''4 g''8) | a'[( b' c''] d''[ e'' f'']) g'4^( f''8) e''4( d''8) | e''4( g''8 a'4 g''8) a'4^( f''8 g'4 f''8) | g'4^( e''8) f'[( d'' c'']) b'4( a''8 g''[ a'' b'']) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 143.56))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 144.59))
     \euterpes-bars "37.68 69.09 102.62 129.60"
     c'''4( e''8 f''4 a''8) g''4( a'8 b'4 g''8) | f''4.( e'' d''4) f'8^( c''4 b'8) | c'2._~^( c'8[ e' g'] c''[ e'' g'']) | c'''2.^~ c'''4. r4 r8 \bar "|."
   }
@@ -3001,11 +3001,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "44" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 157.35))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 158.72))
     \euterpes-bars "22.12 38.09 52.43 68.31 86.07 104.00 123.74"
     c'''2 c''4..( b'16) | a'4-- a''-- g''-- r | a''2 a'4..( g'16) | f'4-- f''-- d''-- r | b'4..( b''16) a''4( g''8) r | a''4..( g''16) f''4( e''8) r | d''4 g''8.[( d''16]) c''4 g''8.[( c''16]) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 167.81))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 168.66))
     \euterpes-bars "22.21 41.81 61.49 81.34 100.85 116.64 129.60"
     b'8.[( a'16) g'8.( g''16]) a'8.[( a''16) b'8.( b''16]) | c''8.[( e''16] a''8.[ g''16]) f''8.[( a''16]) d''8.[( c'''16]) | b'8.[( b''16) a'8.( a''16]) g'8.[( g''16) f'8.( f''16]) | e'8.[( f'16 g'8. a'16]) d'8.[( f'16 c''8. b'16]) | c'8.[( c''16) d'8.( d''16]) \stemUp e'8.[_( e''16) f'8._( f''16]) \stemNeutral | g'8.[( g''16) a'8.( a''16]) b'4..( b''16) | c''4-- c'''-- c''-- r \bar "|."
   }
@@ -3032,15 +3032,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "45" } {
   \time 2/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.03))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.20))
     \euterpes-bars "24.25 41.86 59.31 79.08 94.67 112.73"
     c''4\f g''8 g'' | e''4 a''8 f'' | g''4 d''8 b' | g'8[( a') g'-. f'-.] | e'4 e'' | d''4( e''8 c'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 42.50))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 43.01))
     \euterpes-bars "21.93 39.30 53.13 71.00 84.90 102.84 121.48"
     b'8[ d'' c'' a']) | g'8-.[ b'-. d''-. g''-.] | g'4 r | f''8[( g'') e''-. f''-.] | d''4( g') | e''8[( f'') d''-. e''-.] | c''8[( b' a' g']) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.81))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 54.32))
     \euterpes-bars "19.13 36.21 49.58 66.49 79.79 90.41 107.41 121.48"
     a'4^( c''8 f'') | a''8[( g'' a'' b'']) | c'''4( e'') | f''8[( d'') e''-. f''-.] | g''4( a') | b'2 | c''8-.[ e''-. g''-. c'''-.] | c''4-- r \bar "|."
   }
@@ -3050,15 +3050,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "46" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 68.21))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 68.55))
     \euterpes-bars "23.87 40.80 59.41 74.49 91.34 112.73"
     g''4\p( e'' c'') | \stemUp b'4._( a'8 b'4)\< \stemNeutral | c''8[( e'']) g''4( c''')\! | c'''2--( b''4) | c'''4.\f( g''8 e''4) | f''8[( g'' f'' g''] a''4) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 82.78))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 83.12))
     \euterpes-bars "19.81 39.89 56.26 72.39 88.76 105.05 121.48"
     g''4.( e''8 c''4) | d''8[(\> c'' b' a'] g'4) | e'4.\p( g'8) c''4-. | f'4.( a'8) d''4-. | g'4.^( b'8) e''4-. | a'4.^( c''8) f''4-. | a''4( g'') f''-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 94.74))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 95.08))
     \euterpes-bars "21.21 38.41 59.48 74.58 91.94 109.14 121.48"
     e''8[( g'']) c'''4.( b''8) | a''8[_\markup \italic "cresc."( f'']) d''4.( a''8) | c''8[( b') a'-. c''-. b'( a']) | g'4 e'4.^( c''8) | a'4 f'( e'8[\< d']) | g'8^([ a'] b'4. c''8)\! | c''2.\f \bar "|."
   }
@@ -3071,23 +3071,23 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "47" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 109.92))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 110.26))
     \euterpes-bars "34.31 57.98 86.57 112.73"
     e''8\f[( d'') e'' f''] g''4( c''') | c'''4( b'') a''4.( g''8) | f''8[( g'') f''-. e''-.] d''4( e'') | d''8[( c'' b' a']) g'2 |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 121.84))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 122.69))
     \euterpes-bars "25.84 47.75 71.36 95.38 121.48"
     c''4( b') a'8[( b']) g'4 | e''4(\> d'' c''8[ d''] b'4) | a''4\p( g''8[ f''] e''[ g''] c'''4) | g''4( f''8[ e''] d''[ f''] a''4) | d''8[( c'') b'-. a'-.] \stemDown g'8-.[\< c''-.] \stemNeutral e''4-- |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 136.24))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 136.41))
     \euterpes-bars "25.14 49.03 72.34 99.70 121.48"
     f'8[( e']) d'4 c'2\f \breathe | b'4( e'' d''8[ b'] c''4) | a'4^( c'' b'8[ g'] a'4) | g'8[( a') b'-. c''-.] d''[( g''] c''4) | b'8[( d'']) b'4( a'2 |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.41))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.26))
     \euterpes-bars "33.08 65.38 94.84 121.48"
     g'4) g''4( f''8[\> g'' e'' f''] | d''[ c'' b' a'] g'4)\! g''8[(\< f'']) | e''8[(\f d'') e''-. f''-.] g''4( c''') | c'''4( b'' a''4. g''8) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 161.22))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 162.59))
     \euterpes-bars "33.89 62.06 92.50 121.48"
     f''8[( g'') f'' e''] d''4( e'') | d''8[( c'' b' a'] b'2 | c''8[) f''( a'' c''']) c'''4( a'') | c''8[( e'') g''-. c'''-.] c''2-- \bar "|."
   }
@@ -3108,7 +3108,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "48" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 18.69))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 18.86))
     \euterpes-bars "34.01 60.92 87.99 112.26"
     c'''8[( b'' c''' g''] a''[ c''' b'' c''']) | g''[( e'' f'' g''] f''[ e'' d'' c'']) | b'[( a' b' g'] c''[ g' e' f']) | g'[( b' d'' g'']) g'4 r |
   \break
@@ -3129,7 +3129,7 @@ euterpes-space =
     \euterpes-bars "25.31 43.76 69.46 91.52 112.26"
     \tuplet 3/2 { c'''8[( b'' c''']) } g''4 a'' | \tuplet 3/2 { e''8[( d'' e'']) } f''4 g'' | \tuplet 3/2 { f''8[( e'' d'']) } \tuplet 3/2 { c''[( b' a']) } \tuplet 3/2 { g'[( a' f']) } | \tuplet 3/2 { e'[( g' c'']) } e''8[ g'' c''' b''] | a''[ c''' f'' a'' d'' f''] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 65.84))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 66.53))
     \euterpes-bars "20.83 37.63 59.42 81.05 102.37 121.21"
     b'8[( c''] d''4. e''8) | c''[( d''] e''4. f''8) | \tuplet 3/2 { g''8[( a'' b'']) } c'''[( g'' a'' e'']) | \tuplet 3/2 { d''[( e'' f'']) } g''[ a' c'' b'] | \tuplet 3/2 { c''[( e'' g'']) } c'''4^~^( \tuplet 3/2 { c'''8[ g'' e'']) } | \tuplet 3/2 { c''[( g' e']) } c''4 r \bar "|."
   }
@@ -3142,15 +3142,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "50" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 83.41))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 84.61))
     \euterpes-bars "23.57 40.07 56.64 75.14 93.56 112.26"
     c'''4( b'' a'') | g''4.( a''8 g''4) | a''4( g'' f'' | e'' g''8[ e''] d''4) | c''8[( d''] e''4 c'') | f''8[( a''] c'''4 d''') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 97.05))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 98.59))
     \euterpes-bars "15.79 35.17 54.39 71.67 89.19 104.85 121.21"
     c'''2( b''4) | c'''8[( b'' a'' g'' f'' e''] | f''[ e'' d'' c'' b' a']) | g'4 a'8--[ b'-- c''-- d''--] | e''--[ f''--] g''4( f''8[ e'']) | a''4. g''8-.[ f''-. e''-.] | d''4. c''8-.[ b'-. a'-.] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 113.49))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 113.66))
     \euterpes-bars "24.16 42.68 62.99 78.37 93.58 108.87 121.21"
     g'8[( a' g' f' e' d']) | c'4 d'8-.[ e'-. f'-. g'-.] | a'-.[ b'-. c''-. d''-. e''-. f''-.] | g''4 g' a' | \stemUp b'4._( a'8 b'4) \stemNeutral | c''-- e''-- g''-- | c'''2. \bar "|."
   }
@@ -3163,15 +3163,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "51" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.28))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 132.31))
     \euterpes-bars "33.16 59.13 85.27 112.26"
     c'''8[ c''( b'') c''(] a''[) c''( g'') c''(] | f''[) c''( e'') c''(] d''[) c''( b') c''(] | a'8[) c''( g') c''(] f'[) c''( e') c''(] | d'8[) c''( c') e'] g'[( c'') e''-. g''-.] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 146.28))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 146.79))
     \euterpes-bars "28.04 48.30 72.69 96.83 121.21"
     c'''8[( b'') a''-. g''-.] f''[( e'') d''-. c''-.] | g''[( d'' b'') d''-.] g'4 r | a'8[( c'') f''-. c'''-.] b''[( a'') g''-. f''-.] | e''[( d'' e'') c''-.] f''-.[ g''( a'' b'']) | c'''[ g''( a'') e''(] f''[) d''( g'') g'-.] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 159.83))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 161.20))
     \euterpes-bars "29.77 55.58 81.39 107.43 121.21"
     c''8[( c''' b'') a''-.] g''[( f'' e'') d''-.] | c''-.[ b'( a') b'-.] g'[( a') f'-. g'-.] | e'[( f') d'-. e'-.] c'[( e' g' c'']) | e''[( g'' c''') g''-.] \stemDown e''[( c'') g'-. e'-.] \stemNeutral | c'1 \bar "|."
   }
@@ -3204,11 +3204,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "52" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 32.04))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 32.38))
     \euterpes-bars "33.45 59.56 85.50 113.97"
     c''8->\p e''4-- c''8 d''-> f''4-- d''8 | e'' g''4( a''8) g''4( g'8) r | f''8-- a''4-- f''8-- e''-- g''4-- e''8-- | d'' g''4( c''8) b'8[( c'' d'') g'-.] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 43.88))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 44.05))
     \euterpes-bars "34.58 64.94 95.38 122.95"
     c''8-> e''4-- c''8 d''-> f''4-- d''8 | e''-> a''4( g''8) c'''4( d''8) r | c'''8-> b''4( a''8) g''-> e''4( c''8) | f''-> d''4( b'8) c''2-- \bar "|."
   }
@@ -3221,15 +3221,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "53" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 60.79))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 60.96))
     \euterpes-bars "28.02 46.73 63.75 79.16 96.34 113.97"
     a'8\p[( b' c'' d'' e'' f''] | e'') a''4-- e''8[( d'' c'']) | b'8[( c''] d''4 a') | f''4( e'') r | c'''8 b''4 a''8 b''4-- | a''8 g''4 f''8 g''4-- |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 73.45))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 73.62))
     \euterpes-bars "23.70 41.50 57.69 73.79 90.06 106.17 122.95"
     e''8[( f'' g'' e'' d'' c'']) | b'[( c'']) d''4( g'8) r | c''4.( e''8[) e''( d'']) | e''[( g'']) g''4( f'') | g''8 a''4 b''4 c'''8[\cresc~ | c'''] d''4 e''4 f''8[~ | f''] g''4 a'4 b'8[]\!~ |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 85.42))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 86.11))
     \euterpes-bars "20.64 37.48 57.15 75.29 93.75 110.27 122.95"
     b'8[] c''4 d''4 e''8[\>~ | e''] d''4 c''4 b'8\! | a'8[\p( b' c'' d'' e'' f''] | e'') a''4( e''8[ d'' c'']) | b'8 f''4 \stemDown d''8^([ e'' e']) \stemNeutral | b'8-- a'4-- c''4-- e''8-- | a''2.\fermata \bar "|."
   }
@@ -3243,15 +3243,15 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "54" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 6/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 101.49) (alignment-distances . (9.91)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 99.78) (alignment-distances . (9.91)))
     \euterpes-bars "41.17 77.30 111.87"
     c''16\p[-\tweak extra-offset #'(-18.2 . -8.5) ^\markup \bold \fontsize #3 "54" c''8 c'' c''16] d''[ d''8 d'' d''16] | e''8.[( f''16 g'' a'']) g''4.~( | g''16[ a'' b'' c''' g'' e'']) f''8-- f''4--~( |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 125.63) (alignment-distances . (9.98)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 125.46) (alignment-distances . (9.98)))
     \euterpes-bars "43.08 81.45 122.95"
     f''16[\cresc g'' a'' b'' f'' d'']) e''8-- e''4\!~( | e''16[ f'' g'' a'' e'' c'']) d''8--\> d''4 | c''16\p[ c''8 c'' c''16] e''[ e''8 e'' e''16] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 149.97) (alignment-distances . (11.04)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 150.31) (alignment-distances . (11.04)))
     \euterpes-bars "40.71 77.19 106.80 122.95"
     g''16[ g''8 g'' g''16] c'''[ c'''8 c''' c'''16]~ | c'''[ c'''8 b''_\markup \italic "cresc." a''16]~ a''[ g''8 f'' e''16] | d''4 g''8 c''[ e'' g''] | c''2.-\tweak extra-offset #'(0.6 . 1.2) \f\fermata \bar "|."
   }
@@ -3283,15 +3283,15 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "I" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 34.53) (alignment-distances . (11.04)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 34.87) (alignment-distances . (11.04)))
     \euterpes-bars "29.73 58.42 87.75 110.12"
     c''2\p-\tweak extra-offset #'(-18 . -8.5) ^\markup \bold \fontsize #1 "I"( d'') | f''4( e''8 f'' d''4 e''8 f'') | << { g''2( a'') | g''1 } { s1\< | s2. s4\! } >> |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 59.95) (alignment-distances . (11.06)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 60.46) (alignment-distances . (11.06)))
     \euterpes-bars "29.29 52.57 75.86 99.14 120.86"
     c'''4\f( b'' a'' g'') | f''4 r8 e'' d''4( c'') | b'4^( a' b' c'') | d''1\> | c''2\p( d'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 87.99) (alignment-distances . (11.22)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.33) (alignment-distances . (11.22)))
     \euterpes-bars "30.30 58.20 85.94 106.08 120.86"
     << { f''4( e''8 f'' d''4 e''8 f'') | g''2( a'') } { s4 s2.\< | s4 s2.\! } >> | g''8\f[( f'') e''-. d''-.] c''2~ | c''4 b'8[(\> a']) b'2 | c''1\!\p \bar "|."
   }
@@ -3309,11 +3309,11 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "II" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 118.52) (alignment-distances . (11.19)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 119.72) (alignment-distances . (11.19)))
     \euterpes-bars "40.54 76.07 110.12"
     c''8\f-\tweak extra-offset #'(-18.2 . -8.5) ^\markup \bold \fontsize #1 "II"[( c''') b''-. a''-.] g''4 r8 e'' | a''8[( g'') f''-. e''-.] d''4( e''8[ c'']) | d''1 \breathe |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 144.43) (alignment-distances . (11.20)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 145.63) (alignment-distances . (11.20)))
     \euterpes-bars "38.07 71.77 104.99 120.86"
     g''8[( a'' b'' c''']) f''2~( | f''8[ e'' f'' d'']) e''[( d'']) c''4~ | c''8[ \breathe d''( b' a'] b'2 | c''1) \bar "|."
   }
@@ -3341,11 +3341,11 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "III" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 10.12) (alignment-distances . (10.57)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 10.63) (alignment-distances . (10.57)))
     \euterpes-bars "37.59 76.64 111.64"
     c''4\p-\tweak extra-offset #'(-18.2 . -8.5) ^\markup \bold \fontsize #1 "III"( e'' d'' f'' | e''8 g'' f'' a'' g''2) \breathe | c'''4( a''8[ c'''] b''[ a''] g''4) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 38.61) (alignment-distances . (10.49)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 38.78) (alignment-distances . (10.49)))
     \euterpes-bars "34.97 63.80 96.74 122.57"
     f''2( g''8[ a'' f'' g''] | e''[ d''] c''4) d''8[( c''] b'4) | c''8[(\< e'') d''-. f''-.] e''[( g'') f''-. a''-.]\! | g''8[( a'']) b''4-- c'''2--\f \bar "|."
   }
@@ -3368,19 +3368,19 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "IV" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 67.34) (alignment-distances . (10.61)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 67.51) (alignment-distances . (10.61)))
     \euterpes-bars "33.27 58.13 80.26 111.64"
     e''4\p-\tweak extra-offset #'(-18.2 . -8.5) ^\markup \bold \fontsize #1 "IV"( f''8[ e''] d''4) | e''8[( g'') f''-. e''-.] d''4 | e''4( c'' g'') | g''4.( f''8 g''4) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.05) (alignment-distances . (10.66)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 93.25) (alignment-distances . (10.66)))
     \euterpes-bars "33.19 60.57 85.84 122.57"
     c'''4( d'''8_\markup \italic "cresc."[ b''] a''4 | g''4 f''8[ e''] d''4) | << { e''4( d''8[ e''] c''4) | d''2. } { s2 s4\> | s2 s8\! s8 } >> |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 120.19) (alignment-distances . (10.47)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 120.88) (alignment-distances . (10.47)))
     \euterpes-bars "34.37 61.37 92.10 122.57"
     e''4\p( f''8[ e''] d''4) | e''8[( g'') f''-. e''-.] d''4-- | << { e''4( c'' g''4) | g''4.( f''8) g''4 } { s2 s4\< | s2 s8\! s8 } >> |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 144.99) (alignment-distances . (10.65)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 146.87) (alignment-distances . (10.65)))
     \euterpes-bars "39.05 71.13 101.26 122.57"
     c'''8\f[( b'' a'' g'' f'' e''] | d''[ e'' d'' c'' b' a']) | g'8^([ a'] b'8) c''4( b'8) | c''2.\fermata \bar "|."
   }
@@ -3601,7 +3601,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 3/2
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 26.27))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 28.49))
     \euterpes-bars "39.03 45.39 74.21 80.24 120.31"
     b''8 c''' d''' e''' f''' e''' d''' e''' f''' e''' d''' c''' \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4 b''8 f''' e''' f''' d''' f''' c''' f''' \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 3/2 f''8 f''' d''' b'' f'' b'' d''' f''' f'' f''' f'' f''' \bar ":|."
   }
@@ -3617,14 +3617,14 @@ euterpes-space =
 \score {
   \new Staff {
   \time 3/2
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 39.68))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 40.71))
     \euterpes-bars "41.69 52.01 81.36 105.23 120.31"
     b''8 d''' c''' e''' d''' f''' e''' f''' d''' f''' c''' f''' \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4 f''4 g''8 a'' b'' c''' d''' e''' | \noBreak f'''4 e'''8 d''' c''' b'' a'' g'' \bar ":|." \noBreak f''1 \bar "|."
   }
   \layout { indent = 9.70\mm \context { \Score \omit BarNumber } }
 }
 \noPageBreak
-\euterpes-space "4.23"
+\euterpes-space "3.30"
 \markup \line { \hspace #8.40 \sans \fontsize #-3 \override #'(line-width . 16.65) \justify-line { "EXERCICE" "SUR" "LE" "SOL³" } }
 \noPageBreak
 \euterpes-space "3.83"
@@ -3636,7 +3636,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "58" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 57.72))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 57.38))
     \euterpes-bars "28.07 50.48 60.72 90.22 113.36"
     f'''4 g''' f''' g''' | \noBreak e''' g''' e''' g''' \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4 \set Timing.timeSignatureFraction = #'(4 . 4) d''' g''' d''' g''' | \noBreak c''' g''' c''' g''' \bar ":|."
   }
@@ -3655,7 +3655,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 3/2
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 68.14))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 70.36))
     \euterpes-bars "39.08 44.41 74.20 80.66 120.31"
     c'''8 d''' e''' f''' g''' f''' e''' f''' g''' f''' e''' d''' \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4 c'''8 g''' f''' g''' e''' g''' d''' g''' \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 3/2 g''8 g''' e''' c''' g'' c''' e''' g''' g'' g''' g'' g''' \bar ":|."
   }
@@ -3671,14 +3671,14 @@ euterpes-space =
 \score {
   \new Staff {
   \time 3/2
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.16))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 83.38))
     \euterpes-bars "41.34 52.00 81.47 105.37 120.31"
     c'''8 e''' d''' f''' e''' g''' f''' g''' e''' g''' d''' g''' \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4 g''4 a''8 b'' c''' d''' e''' f''' | \noBreak g'''4 f'''8 e''' d''' c''' b'' a'' \bar ":|." \noBreak g''1 \bar "|."
   }
   \layout { indent = 9.70\mm \context { \Score \omit BarNumber } }
 }
 \noPageBreak
-\euterpes-space "4.91"
+\euterpes-space "2.75"
 \markup \line { \hspace #8.25 \sans \fontsize #-3 \override #'(line-width . 15.88) \justify-line { "EXERCICE" "SUR" "LE" "LA³" } }
 \noPageBreak
 \euterpes-space "2.82"
@@ -3690,7 +3690,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "59" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 99.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 99.11))
     \euterpes-bars "28.43 50.83 61.22 90.63 113.36"
      \ottava #1 \set Staff.ottavation = "8" g'''4 a''' g''' a''' | \noBreak f''' a''' f''' a''' \ottava #0  \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4 \set Timing.timeSignatureFraction = #'(4 . 4) \ottava #1 \set Staff.ottavation = "8" e''' a''' e''' a''' | \noBreak d''' a''' d''' a''' \ottava #0  \bar ":|."
   }
@@ -3709,7 +3709,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 3/2
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 111.13))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 111.47))
     \euterpes-bars "38.98 45.76 74.59 80.49 120.31"
      \ottava #1 \set Staff.ottavation = "8" d'''8 e''' f''' g''' a''' g''' f''' g''' a''' g''' f''' e''' \ottava #0  \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4  \ottava #1 \set Staff.ottavation = "8" d'''8 a''' g''' a''' f''' a''' e''' a''' \ottava #0  \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 3/4 \partial 1.  \ottava #1 \set Staff.ottavation = "8" a''8[ a''' f''' d'''] a''[ d''' f''' a'''] a''[ a''' a'' a'''] \ottava #0  \bar ":|."
   }
@@ -3725,7 +3725,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 3/2
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 122.20))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 122.37))
     \euterpes-bars "41.41 52.33 81.46 105.32 120.31"
      \ottava #1 \set Staff.ottavation = "8" d'''8 f''' e''' g''' f''' a''' g''' a''' f''' a''' e''' a''' \ottava #0  \bar ":|." \noBreak \cadenzaOn \stopStaff s4 \bar "" \noBreak \startStaff \cadenzaOff \set Staff.forceClef = ##t \clef treble \time 4/4  \ottava #1 \set Staff.ottavation = "8" a''4 b''8 c''' d''' e''' f''' g''' | \noBreak a'''4 g'''8 f''' e''' d''' c''' b'' \bar ":|." \noBreak a''1 \ottava #0  \bar "|."
   }
@@ -3741,15 +3741,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "60" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 143.45))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 144.65))
     \euterpes-bars "21.76 35.80 46.61 60.49 74.44 84.93 99.21 113.36"
     c''4( e'' d'' f'' | e'' g'' f'' a'') | g''2( c'''2) | b''4( d''' c''' b'') | a''( c''' b'' a'') | g''2( e'') | f''4( e'' d'' c'' | b' c'' d'' e'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 154.08))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 154.59))
     \euterpes-bars "14.65 28.66 42.99 53.49 67.98 82.23 92.82 107.15 122.50"
     f''2( a'') | g''4( a'' f'' g'' | e'' f'' d'' e'') | c''2( g') | a'4^( c'' b' d'') | c''( e'' g'' c''') | b''2( a'') | d'''4( e''' f''' d''') | e'''( c''' g'' e'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 165.64))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 166.84))
     \euterpes-bars "17.55 31.92 45.80 59.34 73.39 87.51 98.11 112.49 122.50"
     f''4( g'' a'' b'') | c'''( g'' e'' c'') | a'^( c'' f'' e'') | d''( e'' f'' a'') | g''( e'' c'' g') | a'^( b' c'' f'' | e''2 d'') | c''4( e'' g'' c''') | c''1 \bar "|."
   }
@@ -3773,11 +3773,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "61" } {
   \time 6/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 16.98))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 16.47))
     \euterpes-bars "26.67 45.84 61.81 81.31 96.47 111.79"
     c''8^( f'' e'') d''^( g'' f'') | e''^( a'' g'') f''^( b'' a'') | g''4^( c'''8 g''4 e''8) | f''^( d'' f'') e''^( c'' e'') | d''4^( g''8) g'4. | a'4^( d''8) c''4^( b'8) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 27.41))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 28.10))
     \euterpes-bars "21.73 39.23 60.28 81.25 104.24 120.77"
     c''4^( f''8) e''4^( d''8) | e''4^( a''8) g''4^( f''8) | e''8 c'''^( b'' a'') d'''^( c''' | b'') c'''^( f''') e'''^( d''' c''') | g'''8 g''^( a''16 b'') c'''8^( g'' e'') | c''4. r4 r8 \bar "|."
   }
@@ -3790,15 +3790,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "62" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 40.82))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 41.33))
     \euterpes-bars "23.65 36.70 53.13 66.10 80.53 95.26 111.79"
     g''4^( a'' b''8 c''') | d'''2^( g''4) | c'''4^( d''' e'''8 f''') | g'''2^( c'''4) | f'''4^( e''' a'') | e'''4^( d''' g'') | d'''4^( c''' e''8 f'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 52.48))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.17))
     \euterpes-bars "16.79 31.56 46.41 61.27 76.12 90.89 105.66 120.77"
     d''2^( g'4) | c''4^( d'' e'') | a'4^( d'' e'') | d''4^( e'' f'') | b'4^( e'' f'') | e''4^( a'' g'') | d'''4^( c''' f''') | e'''4^( d''' g'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 64.93))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 65.10))
     \euterpes-bars "15.74 29.28 42.44 55.99 67.53 81.23 94.95 108.83 120.77"
     d'''2^( c'''4) | f''4^( b'' e'') | a''4^( d'' g'') | c''4^( f'' b') | d''2^( c''4) | \stemUp f'4_( b' e') \stemNeutral | a'4_( d' g') | c'4_( g') g'4-- | c''2.-- \bar "|."
   }
@@ -3811,11 +3811,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "63" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 75.79))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 77.50))
     \euterpes-bars "23.21 35.55 51.69 64.02 79.92 95.80 111.79"
     c''4^( a'' g'' e'') | d''2^( c'') | a''4^( c''' b'' a'' | g''2 e'') | f''4^( d''' e'' c''') | d''4^( b'' c'' a'') | g''4^( b'' d''' g''') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.15))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.32))
     \euterpes-bars "17.30 34.32 52.94 69.72 90.28 106.89 120.77"
     g''2^( g') | e''4^( c'' f'' d'') | g''4^( e''' d''' c'''8 b'') | a''4^( f''' g'' e''') | f''8^( g'' a'' b'') c'''4^( e'') | d''4^( a'') g''^( b') | d''2^( c'') \bar "|."
   }
@@ -3828,15 +3828,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "64" } {
   \time 9/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 100.44))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 101.29))
     \euterpes-bars "28.66 48.37 70.27 90.14 111.79"
     c''4.^( c'''4. b''4 a''8) | b'4.^( a''4. g''4.) | a''4.^( f'''4. e'''4 d'''8) | e''4.^( d'''4. c'''4.) | b''4^( g'''8) a''4.^( f'''4.) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 113.40))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 114.60))
     \euterpes-bars "21.04 41.96 62.95 82.01 101.14 120.77"
     g''4^( e'''8) f''4.^( d'''4.) | e''4^( c'''8) d''4^( b''8) c''4^( a''8) | b'8^( d'' g'') \stemUp g'4._( a'4 b'8) \stemNeutral | c''4^( c'''8) b''4.~^\( b''4 a''8\) | b'4^( b''8) a''4.~^\( a''4 g''8\) | a'4^( a''8) g''4.~^\( g''4 f''8\) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 126.12))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 127.15))
     \euterpes-bars "23.88 48.85 74.22 90.14 106.06 120.77"
     g'4^( g''8) f''4.~^\( f''4 e''8\) | d''8^( f'' a'') b'4^( g''8) a'^( c'' f'') | g'4^( e''8) f'8_( a' d'') e'_( g' c'') | \stemUp d'4._( f'4. b'4.) \stemNeutral | c'4._( e'4. g'4.) | d''2.^( c''4.) \bar "|."
   }
@@ -3849,15 +3849,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "65" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 137.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 137.97))
     \euterpes-bars "23.92 42.35 60.78 81.15 96.27 111.79"
     c'''4 c''8-. c'''-. b''4^( a'') | g''8-. b''-. d'''-. g'''-. f'''4^( e''') | f'''4 f''8-. f'''-. e'''4 e''8-. e'''-. | d'''-. c'''-. b''-. a''-. g''4^( g'8) r | a'4^( a'') b'^( b'') | c''4^( c''') d''^( d''') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.87))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 150.24))
     \euterpes-bars "22.66 40.21 61.08 77.74 100.06 120.77"
     e'''4^( f'''8 e''') d'''4^( e'''8 d''') | c'''4^( d'''8 c''') b''4^( a'') | a'8^( a'') g''-. f''-. e''4^( d'') | e'8_( e'') d''-. c''-. \stemUp b'4_( a') \stemNeutral | g'8^( g'') a'^( a'') b'^( b'') c''^( c''') | d''^( f'') e''-. d''-. g''4^( g'''8-.) f'''-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 161.90))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 163.10))
     \euterpes-bars "19.34 38.03 60.84 79.68 93.43 107.98 120.77"
     e'''4^( e'') d'''^( d'') | c'''8^( g'') e''-. c''-. a''4^( a') | \stemDown b'8^( g') c''^( a') \stemNeutral d''^( f'') e''-. c''-. | g''^( g''') e'''-. c'''-. g''^( e'') c''-. g'-. | a'4^( a'') b'2 | c''4^( c''') g''-. e''-. | c''2-- c'2-- \bar "|."
   }
@@ -3881,15 +3881,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "66" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 15.95))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 16.98))
     \euterpes-bars "33.21 59.52 86.01 112.26"
     g''8^( a'' b'' c''') d'''^( e''' f''' g''') | f'''^( e''' d''' c''') b''^( a'' g'' f'') | e''^( f'' g'' a'') b''^( c''' d''' e''') | d'''^( c''' b'' a'') g''^( f'' e'' d'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.51))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 31.22))
     \euterpes-bars "32.92 62.48 91.79 121.28"
     c''8^( d'' e'' f'') g''^( a'' b'' c''') | b''^( a'' g'' f'') e''^( d'' c'' b') | a'^( b' c'' d'') e''^( f'' g'' a'') | g''^( f'' e'' d'') c''_( b' a' g') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 41.57))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 41.74))
     \euterpes-bars "27.94 51.56 75.74 92.58 109.58 121.28"
     f'8_( g' a' b') c''^( d'' e'' f'') | e''^( d'' c'' b') a'_( g' f' e') | d'_( e' f' g') a'^( b' c'' d'') | c''4-- e''-- g''-- c'''-- | e'''-- c'''-- g''-- e''-- | c''1-- \bar "|."
   }
@@ -3902,23 +3902,23 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "67" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.56))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.07))
     \euterpes-bars "24.52 42.04 59.55 76.90 94.58 112.26"
     c'''8^(_\markup \sans \bold \fontsize #-4 "TIERCES" e''' d''' e''' c''' d''') | b''^( c''' a'' b'' g'' a'') | f''^( g'' e'' f'' d'' e'') | c''^( d'' b' c'' a' b') | g'^( b' a' c'' b' d'') | c''^( e'' d'' f'' e'' g'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 67.25))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 68.28))
     \euterpes-bars "15.81 31.56 47.22 63.05 78.88 91.31 105.12 121.28"
     f''8^( a'') g''4-- r | c'''8^(_\markup \sans \bold \fontsize #-4 "QUARTES" a'' d''' b'' e''' c''' | f''' e''' d''' c''' b'' a'' | g'') c'''^( f'' b'' e'' a'') | d''^( g'' c'' f'' b' e'') | a'^( d'') c''4-- b'-- | c'' r8 c''^( b' a') | g'^(_\markup \sans \bold \fontsize #-4 "QUINTES" d'' a' e'' b' f'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.37))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 79.49))
     \euterpes-bars "18.98 36.28 53.51 69.11 86.41 103.39 121.28"
     e''8^( c'') g''4^( f''8 e'') | d''^( a'' e'' b'' f'' c''' | g'' d''' a'' e''' b'' g'') | c'''4-- b''8^( a'' g'' f'') | e''^(_\markup \sans \bold \fontsize #-4 "SIXTES" c''' d'' b'' c'' a'') | b'^( g'' a' f'' g' e'') | f'_( d'' e' c'' d' b') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 94.36))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 95.39))
     \euterpes-bars "19.34 36.82 54.63 70.33 86.20 103.60 121.28"
     c''4^( b'8 d'' c'' b') | a'^(_\markup \sans \bold \fontsize #-4 "SEPTIEMES" g'') b'^( a'') c''^( b'') | d''^( c''') e''^( d''') f''^( e''') | g''^( f''') a''^( g''') b''4 | a''8^( b'' g''4 f''8 g'') | e''^(_\markup \sans \bold \fontsize #-4 "OCTAVES" e''') d''^( d''') c''^( c''') | b'^( b'') a'^( a'') g'^( g'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.35))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.86))
     \euterpes-bars "19.85 36.46 52.59 69.20 83.39 96.77 111.59 121.28"
     f'8_( f'') e'_( e'') d'_( d'') | c'_( e' g' b' a' b') | c''^( e'' g'' b'' a'' b'') | c'''^( e''' g'' c''' e'' g'') | c''_( e'' g' c'' e' g') | c'4. e'8-. g'-. c''-. | e''-. g''-. c'''4-- e'''-- | c''2.-- \bar "|."
   }
@@ -3935,11 +3935,11 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.25) (alignment-distances . (8.38)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 131.42) (alignment-distances . (8.38)))
     \euterpes-bars "16.88 31.15 41.70 55.89 67.82 82.01 96.28 111.01"
     c''4-- e''-- g''-- | c'''8^( d''' b'' c''') d'''4-- | f'''-- d'''-- g'''-- | e'''8^( f''' e''' d''') c'''4 | a'' b'' c'''8 g'' | f'' g'' f'' g'' a''4 | e''8 f'' g''4 f''8 e'' | d'' e'' d'' b' g'4 |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 153.22) (alignment-distances . (10.42)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 154.42) (alignment-distances . (10.42)))
     \euterpes-bars "14.20 29.36 41.44 56.76 71.77 83.85 98.11 109.79 121.28"
     c''4 e'' g'' | c'''8 d''' b'' c''' d''' e''' | f'''4. e'''8 d'''4 | e'''8 f''' e''' d''' c''' b'' | c''' b'' a'' g'' f'' e'' | f''4 d'' g'' | c'''8 e''' c''' g'' e'' c'' | g' g'' e'' c'' g' e' | c'2.\fermata \bar "|."
   }
@@ -4172,7 +4172,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "71" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 41.41))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 41.92))
     \euterpes-bars "21.19 35.16 49.05 62.61 76.18 89.82 103.63 113.62"
     c'4 d' e' f' | \noBreak g' a' b' c'' | \noBreak d'' e'' f'' g'' | \noBreak a'' b'' c''' b'' | \noBreak a'' g'' f'' e'' | \noBreak d'' c'' b' a' | \noBreak g' f' e' d' | \noBreak c'1 \bar "|."
   }
@@ -4182,7 +4182,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "72" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 49.65))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 50.85))
     \euterpes-bars "30.88 54.46 78.28 101.93 113.62"
     c'4( d'8 e' f' g' a' b') | \noBreak c''4( d''8 e'' f'' g'' a'' b'') | \noBreak c'''4( b''8 a'' g'' f'' e'' d'') | \noBreak c''4( b'8 a' g' f' e' d') | \noBreak c'1 \bar "|."
   }
@@ -4192,7 +4192,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "73" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 63.12))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 63.63))
     \euterpes-bars "29.42 51.31 73.43 95.47 113.62"
     c'4 e' g' | \noBreak c'' e'' g'' | \noBreak c''' g'' e'' | \noBreak c'' g' e' | \noBreak c'2. \bar "|."
   }
@@ -4202,11 +4202,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "74" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 72.19))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 72.88))
     \euterpes-bars "37.18 67.05 97.25 113.62"
     c'8( e' g' c'') e''( c'' g' e') | g'( c'' e'' g'') c'''( g'' e'' c'') | g'( c'' e'' g'') e''( c'' g' e') | c'1 |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.95))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.64))
     \euterpes-bars "37.63 70.66 103.76 122.41"
     c'''8( g'' e'' c'' g' c'' e'' g'') | e''( c'' g' e' c' g' e' c'') | g'( e'' c'' g'' e'' c''') g''-. e''-. | c''1 \bar "|."
   }
@@ -4216,7 +4216,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "75" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 93.49))
     \euterpes-bars "30.31 53.65 76.90 100.24 113.62"
     c''8( e'') g''-. c'''-. e'''( c''') g''-. e''-. | \noBreak g''( c''') e'''-. g'''-. e'''( c''') g''-. e''-. | \noBreak c''( e'') g''-. c'''-. g''( e'') c''-. g'-. | \noBreak e'( g') c''-. e''-. c''( g') e'-. g'-. | \noBreak c'1 \bar "|."
   }
@@ -4226,11 +4226,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "76" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.21))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.38))
     \euterpes-bars "32.09 57.20 84.74 113.62"
     c'4 d'8 e' f' g' a' b' | c''4 d''8 e'' f'' g'' a'' b'' | c''' d''' e''' f''' g''' f''' e''' d''' | c''' b'' a'' g'' f'' e'' d'' c'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 116.24))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 116.75))
     \euterpes-bars "38.09 70.88 104.00 121.79"
     b'8 a' g' f' e' f' d' g' | c' e' g' c'' e'' g'' c''' e''' | g''' e''' c''' g'' e'' c'' g' e' | c'1 \bar "|."
   }
@@ -4244,11 +4244,11 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "77" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.83) (alignment-distances . (8.53)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 134.68) (alignment-distances . (8.53)))
     \euterpes-bars "20.83 34.16 47.57 57.66 70.99 84.48 97.88 111.40"
     c''8(\p-\tweak extra-offset #'(-18.6 . -8.2) ^\markup \bold \fontsize #3 "77" d'' e'' d'' c'' e'' | g''2.) | f''8( g'' f'' e''-\tweak extra-offset #'(0.6 . 1.8) _\markup \italic "cresc." d'' f'') | a''4( b'' c''') | b''8( c''' a'' b'' g''4) | a''8(\f b'' g'' a'' f''4) | << { e''8( f'' d'' e'' c'' e'') | d''2. } { s4 s2\> | s2 s4\! } >> |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 154.18) (alignment-distances . (8.50)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 155.21) (alignment-distances . (8.50)))
     \euterpes-bars "20.15 35.57 50.83 66.09 81.19 96.69 108.48 121.95"
     c''8(\p d'' e'' d'' c'' e'') | g''2. | f''8( g'' f'' e'' d'' f'') | a''4( b''8 c''' d'''4) | e'''8( d''' c''' b'' a'' g'') | c'''( b'' a'' g'' f'' e'') | d''( e'') c''4-- b'-- | c''2.\fermata \bar "|."
   }
@@ -4278,11 +4278,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "78" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.17))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.86))
     \euterpes-bars "39.50 59.69 90.67 112.14"
     c''16(\mf d'') e''-. f''-. g''( a'') b''-. c'''-. b''( a'') g''-. f''-. | e''( g'') f''-. a''-. g''4 r | f'''16( e''') d'''-. c'''-. b''( c''') d'''-. c'''-. b''( a'') g''-. f''-. | e''( f'') e''-. d''-. e''4( c'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 25.74))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 26.77))
     \euterpes-bars "35.97 67.53 99.00 120.81"
     a'16( c'') f''-. c''-. c''' c''( b'') c''( a'') c''( f'') a''-. | g'( c'') e''-. g''-. c''' c''( b'') c''( a'') c''( g'') c''( | f''\< e'') f''-. g''-. a''( g'') f''-. e''-.\! d''( c'') b'-. a'-. | g'8-.\f a'(\> b' c'' d'' g'')\! |
   \break
@@ -4290,7 +4290,7 @@ euterpes-space =
     \euterpes-bars "32.72 54.56 83.17 101.47 120.81"
     c''16(-\tweak extra-offset #'(-2.3 . 0.6) \mf d'') e''-. f''-. g''( a'') b''-. c'''-. d''( e'') fis''-. g''-. | a''( b'') c'''-. d'''-. b''8 d'''( g''' b'') | a''16-. c'''( e''') d'''-. c'''( b'') a''( g'') fis''( e'' fis'' d'') | g''8 b''( a'' b'' g'' a'') | f'' a''( g'' a'' f'' g'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 46.05))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 46.74))
     \euterpes-bars "31.54 55.19 83.11 100.96 120.81"
     e''16( d'') e''-. f''-. g''8 g'16-. a'-. bes'8( c''16 bes') | a'( c'') f''-. a''-. c'''8( b'' c''' d''') | e'''16( c''') g''-. e''-. a''( g'') e''-. c''-. g'8--\< a'-- | b'-- d''-- g''4( b')\! | c''8(\f g') e'-. g'-. c'4\fermata \bar "|."
   }
@@ -4336,7 +4336,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 102.56))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 103.25))
     \euterpes-bars "39.59 71.62 103.00 120.81"
     a'8( c'') e''-. a''-. c'''(\> a'') e''-. c''-.\! | \noBreak e''( a'') c'''-. e'''-. a'''( e''') c'''-. a''-. | \noBreak e''( a'') c'''-. e'''-. c'''( a'') e''-. c''-. | \noBreak a'1 \bar "|."
   }
@@ -4349,15 +4349,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "82" } {
   \time 6/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 115.37))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 115.03))
     \euterpes-bars "24.24 40.34 60.24 76.51 92.53 112.14"
     a'8(-\tweak extra-offset #'(-2.6 . 1.6) \p c'' b' d'' c'' e'') | d''( fis'' e'' gis'' fis'' a'') | << { gis''( b'' e''' d''' c''' b'') | c'''-. a''( d''' b'') g''?( c''' | a'') f''( b'' gis'' e'') d''' } { s4. s4.-\tweak extra-offset #'(0 . 1.3) _\markup \italic "cresc." | s4-\tweak extra-offset #'(0 . 1.3) _"-" s4-\tweak extra-offset #'(0 . 1.3) _"-" s4-\tweak extra-offset #'(0 . 1.3) _"-" | s4-\tweak extra-offset #'(0 . 1.3) _"-" s2-\tweak extra-offset #'(0 . 1.3) _"-" } >> | c'''8-\tweak extra-offset #'(-1.8 . 1.0) \mf f'''16( e''' d''' c''' b''8) e'''16( d''' c''' b'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 128.11))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 127.26))
     \euterpes-bars "23.74 40.23 58.27 79.94 98.06 111.32 120.81"
     a''8) d'''16( c''' b'' a'' g''8 e'') c'''(\> | d'') b''( c'') a''( b')\! g''( | a'16\p b') b'8( c''16 d'') e''8-- c''4-- | b'16( c'') c''8( d''16 e'') f''8-- d''4-- | d''16(\< e'') e''8( f''16 g'') a''8-- d'''4--\! | e''8-. c'''4-- d''8-.\> b''4-- | c''8-. a''4-- b'8-. gis''4--\! |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 139.02))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 138.17))
     \euterpes-bars "19.55 34.70 49.92 68.14 83.28 98.26 113.17 120.81"
     a'8(\p c'' b' d'' c'' e'') | d''( fis''\< e'' gis'' fis'' a'') | gis''( b'' e'''\! d''' c''' b'') | c'''16( a'' e'' c'' a'8) b'( e') d'' | c''16(\> b' c''8) a' b' gis'4\! | a'8-.\p c''-.\> e''-. a''-. c'''-. e'''-.\! | a'''-.\pp e'''-. c'''-. a''-. e''-. c''-. | a'2.-- \bar "|."
   }
@@ -4370,11 +4370,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "83" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 153.66))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 152.81))
     \euterpes-bars "23.02 37.91 52.80 67.44 81.93 96.98 112.14"
     a'8(\mf c'' e'' c''' b'' a'') | gis''( b'') d''-. f''-. e''-. d''-. | c''( e'' a' c'' e' a') | f'( e' d' f' e' d') | c'( d' e' fis' gis' a') | \stemUp fis'_( gis' a' b' c'' e'') \stemNeutral | d''( b'') c''-. a''-. b'-. g''?-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 163.64))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 162.44))
     \euterpes-bars "19.31 34.70 49.76 64.98 79.71 94.77 110.41 120.81"
     a'( f'') gis'-. e''-. d''( b') | c''( a') e''-. c''-. a''( e'') | f''( d'') b''-. f''-. d'''( b'') | e'''( c''') a''-. e''-. f''( d'') | e''( c'') a'-. e'-. f'( d') | e'^( fis' gis'\> a' b' c'' | d'' dis'' e'' eis''\! fis'' gis'' | a''4)\p r r \bar "|."
   }
@@ -4399,27 +4399,27 @@ euterpes-space =
   \new PianoStaff \with { instrumentName = \markup \bold "" } <<
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \time 6/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 23.38) (alignment-distances . (10.13)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 23.89) (alignment-distances . (10.13)))
     \euterpes-bars "58.45 110.93"
     a'8(\p e'' f'' d''16 e'' f'' a'' gis''8\<) | a''16( b'' c'''8)\! c''' c'''8[( b'') r16 a''] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 46.95) (alignment-distances . (10.16)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 47.46) (alignment-distances . (10.16)))
     \euterpes-bars "43.80 83.54 122.02"
     a''8( gis'') d''16( e'' f'' d'' b' c'' d'' f'') | e''( d'' c'' b' c'' e'' d'' e'' f''\> a'' g'' f''\! | e''8)\p e'''( d'''16 c''') c'''( b'' d''' b'' g''8~ |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 71.22) (alignment-distances . (11.15)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 73.10) (alignment-distances . (11.15)))
     \euterpes-bars "44.78 81.03 122.02"
     g''16) bes''( a'' g'' f''8~ f''16 a'' g'' f'' e'' d'') | c''8( f'' b' e'' a' b') | c''16( d''\< dis'' e'' f'' a'' gis'' a'' b''\! e''' a'' d''') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 98.36) (alignment-distances . (10.06)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 99.56) (alignment-distances . (10.06)))
     \euterpes-bars "43.32 82.57 122.02"
     gis''16( c'''\> fis'' b'' e'' a'' d'' f''! e'' d'' c'' b'\! | a'8)\p e''( f'' d''16 e'' f'' a'' gis''8) | a''16-- b''-- c'''8 c''' c'''8--[( b'') r16 a''] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 123.75) (alignment-distances . (10.18)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 124.44) (alignment-distances . (10.18)))
     \euterpes-bars "44.73 85.28 122.02"
     a''8--[( gis''16) r d''-- e''--] f''( d'' b' c'' d'' f'') | e''( d'' c'' b' c'' e'') a'( d''8 c''16 b' a') | a'(\< b' c'' d'' e'' fis'') gis''4.\! |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.72) (alignment-distances . (10.16)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.89) (alignment-distances . (10.16)))
     \euterpes-bars "51.17 87.01 122.02"
     \tuplet 3/2 { a''16( e'' dis'' } \tuplet 3/2 { e'' c'' b' } \tuplet 3/2 { c'' a' gis' } \tuplet 3/2 { a' e' dis' } e'4)~ | << { e'16 f'( fis' g') gis'8~ gis'4. } { s4 s8\> s4 s8\! } >> | a'16(\p^\markup \bold \italic "Poco rit." b' c'' d'' e'' a'') c'''4.\fermata \bar "|."
   }
@@ -4453,7 +4453,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "84  A" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 21.91))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 21.74))
     \euterpes-bars "24.25 38.60 52.96 67.31 81.66 95.86 110.29 121.17"
     \key g \major g'4 a' b' c'' | \noBreak d'' e'' fis'' g'' | \noBreak a'' b'' c''' d''' | \noBreak e''' fis''' g''' fis''' | \noBreak e''' d''' c''' b'' | \noBreak a'' g'' fis'' e'' | \noBreak d'' c'' b' a' | \noBreak g'1 \bar "|."
   }
@@ -4463,7 +4463,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "B" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 32.53))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 32.36))
     \euterpes-bars "24.25 38.60 52.96 67.31 81.50 95.86 110.21 121.17"
     \key g \major e'4 fis' g' a' | \noBreak b' cis'' dis'' e'' | \noBreak fis'' g'' a'' b'' | \noBreak cis''' dis''' e''' d'''! | \noBreak c'''! b'' a'' g'' | \noBreak fis'' e'' d'' c'' | \noBreak b' a' g' fis' | \noBreak e'1 \bar "|."
   }
@@ -4473,7 +4473,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "85  A" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 44.35))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 44.01))
     \euterpes-bars "32.55 57.84 78.95 101.67 121.17"
     \key g \major g'4 b' d'' | \noBreak g'' b'' d''' | \noBreak g''' d''' b'' | \noBreak g'' d'' b' | \noBreak g'2. \bar "|."
   }
@@ -4483,7 +4483,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "B" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.37))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 55.20))
     \euterpes-bars "32.55 55.35 78.56 101.59 121.17"
     \key g \major e'4 g' b' | \noBreak e'' g'' b'' | \noBreak e''' b'' g'' | \noBreak e'' b' g' | \noBreak e'2. \bar "|."
   }
@@ -4503,7 +4503,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "B" } {
   \time 2/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 77.81))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 77.98))
     \euterpes-bars "24.57 41.54 58.36 75.49 92.95 109.28 121.17"
     \key g \major e'4 g'8 b' | \noBreak e''4 g''8 b'' | \noBreak e'''4 b''8 g'' | \noBreak e''4 b'8 g' | \noBreak \stemUp e'[ g' b' e''] \stemDown | \noBreak g''[ e'' b' g'] \stemNeutral | \noBreak e'2 \bar "|."
   }
@@ -4513,7 +4513,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "87  A" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.31))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.65))
     \euterpes-bars "33.63 58.01 82.40 106.86 121.17"
     \key g \major g'4 a'8( b') c''-. d''( e'' fis'') | \noBreak g''4 a''8( b'') c'''-. d'''( e''' fis''') | \noBreak g'''4 fis'''8( e''') d'''-. c'''( b'' a'') | \noBreak g''4 fis''8( e'') d''-. c''( b' a') | \noBreak g'1 \bar "|."
   }
@@ -4533,7 +4533,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "88  A" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 110.47))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 110.98))
     \euterpes-bars "38.28 66.90 95.53 121.17"
     \key g \major g'''8( d''') b''-. g''-. d''( g'') b''-. d'''-. | \noBreak b''( g'') d''-. b'-. g'( b') d''-. g''-. | \noBreak d''( b') g'-. d'-. g'( b') d''-. g''-. | \noBreak b''( g'') d''-. b'-. g'2 \bar "|."
   }
@@ -4543,7 +4543,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "B" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 121.60))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 121.94))
     \euterpes-bars "38.12 66.82 95.45 121.17"
     \key g \major e'''8( b'') g''-. e''-. b'( e'') g''-. b''-. | \noBreak g''( e'') b'-. g'-. \stemDown e'^( g') b'-. e''-. \stemNeutral | \noBreak b'( g') e'-. g'-. b'( e'') g''-. b''-. | \noBreak e'''1 \bar "|."
   }
@@ -4556,11 +4556,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "89" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 144.60))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 144.77))
     \euterpes-bars "30.72 51.85 72.90 98.33 122.10"
     \key g \major \ottava #1 \set Staff.ottavation = "8" g''4.^( a''8 b''4 d''' | c''' b'' a'') r | a''4.^( g''8 fis''4 e'') | \stemUp fis''8^( a'' d''' e''' \stemNeutral d'''4) r | g''4.^( a''8 b''4 g'''8 fis''' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 154.56))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 155.93))
     \euterpes-bars "28.18 55.77 79.90 102.56 128.59"
     e'''8 d''' c''' b'' c'''4) e'' | fis''8^( g'' a'' b'' c''' d''' e''' fis''' | g''' d''' b'' d''' g''4) r | b''4( e'''8 g''' fis''' dis''' b''4) | b''8( dis''' fis''' a''' g''' \ottava #0 b'' e'''4) |
   \break
@@ -4585,15 +4585,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "90" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.76))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 11.54))
     \euterpes-bars "34.92 60.20 86.11 112.26"
     \key g \major g'8^( a' b' g' c'' e'' d'' c'' | b') d''( g'' b' a' c'' e'' g') | fis' d'^( e' fis' g' a' b' c'' | d'' e'' fis'' g'' a'' fis'' d'' a'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 22.72))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 23.06))
     \euterpes-bars "34.79 63.71 92.64 121.48"
     g''8( e'' c'' g'') fis''( a' b' c'') | b'( a' g' f'! e') g'( c'' e'') | e''( d'' c'' b') c''( e'' g'' c''') | c'''( b'' a'' g'' fis''!) d''( e'' fis'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 33.94))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 33.60))
     \euterpes-bars "30.20 54.13 78.29 101.89 121.48"
     g''( a'' b'' c''' d''') g''( a'' fis'' | g'' e'' fis'' d'' e'' c'' d'' b' | c'' b' a' g' \stemUp fis') e''_( d'' c'') \stemNeutral | b'( g'' a' fis'' g' e'' fis' d'') | c''( d'' e'' fis'') g'2 \bar "|."
   }
@@ -4603,15 +4603,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "91" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 50.26))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 49.41))
     \euterpes-bars "29.28 50.06 71.08 91.54 112.26"
     \key g \major g'8^( b' a' c'' b' d'' c'' e'') | d''( g'' b'' d''' c''' a'' g'' fis'' | g'') d''( e'' c'' d'' b' c'' a') | b'( g' a' fis' g' e' fis' dis') | e'( g' fis' a' g' b' a' c'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 61.72))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 58.47))
     \euterpes-bars "24.70 44.19 63.45 82.87 102.03 121.48"
     b'( e'' g'' b'' a'' g'' fis'' e'') | dis''( fis'' e'' fis'' dis'' fis'' e'' dis'') | e''( g'' fis'' g'' e'' g'' fis'' e'') | fis''( a'' d'''! c''' b'' g'' d'' b') | c''( e'' d'' c'') b'( g' d' b' | c'') g'( e' c'') e''( c'' fis' e'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 73.42))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 72.22))
     \euterpes-bars "23.87 41.31 60.21 76.68 93.88 111.88 121.48"
     dis''( b' fis' dis'') e''( c'' g' e'') | a''( fis'' g'' e'' fis'' dis'' b' fis') | g'^( a' b' c'' d''! e'' fis'' d'') | e''( fis'' g'' a'' b'' c''' d''' b'' | c''' a'' b'' g'' fis'' d'' c'' a') | g'( b' d'' g'') b'( d'' g'' b'') | g''1 \bar "|."
   }
@@ -4624,15 +4624,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "92" } {
   \time 2/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.36))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.70))
     \euterpes-bars "22.76 36.31 50.01 60.25 74.12 87.73 101.44 112.26"
     \key g \major g''8[(-\tweak extra-offset #'(-2.2 . 1.6) \p d'' b'' g'')] | fis''[( d'' a'' fis'')] | g''[( d'' b' g')] | e''4 r | c'''8[( b'') a''-. g''-.] | fis''[( g'') e''-. fis''-.] | d''[( e'') c''-. d''-.] | b'4 r |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 98.85))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 100.56))
     \euterpes-bars "22.14 36.11 50.24 64.61 78.10 92.31 106.84 121.48"
     dis''8-.[ fis''( b'') a''] | g''[ e''( b') g'] | cis''[ e''( a'') g''] | fis''[ d''( a') fis'] | g'[( a' b' g')] | \stemUp a'[_( b' cis'' a')] \stemNeutral | d''[(\< fis'' a'' d''')] | d''[( e'') fis''-. d''-.\!] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 109.96))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 110.65))
     \euterpes-bars "19.96 33.69 48.78 63.32 78.74 93.44 108.21 121.48"
     g''-.\f[ d''( b'') g''-.] | fis''-.[ d''( a'') fis''-.] | g''-.[ d''( b') g'-.] | e''[( d'' c'' b'] | a'[ c'' e'' a'')] | c'''[( b'' a'' g''] | fis''[ e'' d'' c''] | b')[ d'( b') d'(] |
   \break
@@ -4649,15 +4649,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "93" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 139.71))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 140.74))
     \euterpes-bars "32.21 49.24 72.58 91.47 112.26"
     \key g \major g''4~(\p g''16 fis'' e'' d'' \stemDown c'' b' a' g') \stemNeutral | a'8.[( b'16 a'8. g'16)] a'4 | e''4~( e''16 fis'' e'' d'' \stemDown c'' b' a' g') \stemNeutral | fis'8.[( e'16 fis'8. a'16)] d'4 | e'16( fis' e' d' e'8.[ c''16 a'8. g'16)] |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 151.07))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 150.73))
     \euterpes-bars "26.99 54.43 82.37 105.12 121.48"
     fis'16( g' fis' e' \stemUp fis'8.[ e''16 d''8. c''16)] \stemNeutral | b'( d'' g'' b' a' c'' e'' g' fis' a' c'' e') | d'^( e' d' e' fis' g' a' b' c'' d'' e'' fis'') | g''4~( g''16 fis'' e'' d'' \stemDown c'' b' a' g' \stemNeutral | a'8.[ b'16 a'8. g'16] a'4) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 163.11))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 162.26))
     \euterpes-bars "28.52 47.45 75.06 104.70 121.48"
     b'8( g'' a' e'' \tuplet 3/2 { g' b' c'') } | d'4_~^( d'16 e' fis' g' a' b' c'' d'') | e'( g' fis' a' fis' a' g' b' g' b' a' c'') | a'^( b' a' b' c'' d'' c'' d'' e'' fis'' e'' fis'') | fis''( g'' d'' b' g'4) r \bar "|."
   }
@@ -4681,35 +4681,35 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "94" } {
   \time 9/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 15.24))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 16.61))
     \euterpes-bars "41.77 76.27 110.86"
     \key g \major g'8^(-\tweak extra-offset #'(-2.4 . 0.8) \p b' a' c'' b' d'' c''\< e'' d'') | fis''( e'' g'' fis'' a'' g'' b'' a''\! c''') | b''( d''' c''') d'''( b'' g'') g''( d'' b') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 27.93))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 28.78))
     \euterpes-bars "34.28 62.66 90.98 119.77"
     e''( d'' c'' b' a' g' fis' g' e') | fis'^( a' b' c'' b' a' e'' d'' c'') | a'' fis''( g'' a'' b'' c''') c'''( b'' a'') | a''(\> g'' fis'' e'' d'' c'' b' c'' a')\! |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 41.16))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 41.33))
     \euterpes-bars "34.52 62.75 90.82 119.77"
     b'\p g'-. b'-. d''-. b'-. d''-. g''-. d''-. g''-. | e''-. c''-. e''-. g''-. e''-. g''-. c'''-. g''-. c'''-. | b''-. g''( d'') g''-. d''( b') d''-. b'( g') | b'-. g'( d') d'' fis'^( g' \stemUp a' b' c'' \stemNeutral |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 52.45))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.48))
     \euterpes-bars "31.86 62.75 87.99 119.77"
     d'' e'' fis'' g''4.) r4 r8 | b''(\mf a'') g''-. fis''( a'') g''-. fis''( g'') e''-. | dis''( e'') fis''-. b'4.~ b'4 r8 | g'( b') e''-. b''( a'') b''-. c'''( a'') g''-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 64.01))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 64.18))
     \euterpes-bars "31.42 61.94 92.78 119.77"
     g''( fis'') e''-. fis''4.( b'4) r8 | b'( cis'') dis''-. e''( fis'') g''-. a''( b'') c'''!-. | fis''( g'') a''-. b''( cis''') dis'''-. e'''( fis''') g'''-. | a''( b'') c'''-. f''!( g'') a''-. dis''4. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 75.95))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 76.98))
     \euterpes-bars "35.13 61.21 90.36 119.77"
     e''8( g'') b''-. e'''( b'') g''-. e''( b') g'-. | e'4. r8 e'-.\> fis'-. fis'( g' a')\! | g'^(\p b' a' c'' b' d'' c'' e'' d'') | fis''( e'' g'' fis'' a'' g'' b'' a'' c''') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 88.57))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 89.26))
     \euterpes-bars "34.50 62.87 91.07 119.77"
     b''( d''' c''') d'''( b'' g'') g''( d'' b') | e''( d'' c'' b' a' g' fis' g' e') | fis' a'^( b' \stemUp c'' b' a' \stemNeutral e'' d'' c'') | a'' fis''( g'' a'' b'' c''') c'''( b'' a'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 101.10))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 101.44))
     \euterpes-bars "37.30 68.51 99.71 119.77"
     b''(\< d''') b''-. g''( b'') g''-. d''( g'') b'-.\! | c''-.\f e''( c'') a'-. c''( a') fis'-. e'( d') | g'-. b'-. d''-. g''-. b''-. d'''-. g'''-. d'''-. b''-. | g''4-- r8 r2. \bar "|."
   }
@@ -4727,11 +4727,11 @@ euterpes-space =
   \new Staff \with { instrumentName = "1ʳᵉ FLÛTE" } {
   \key g \major
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 125.08) (alignment-distances . (9.90)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 125.59) (alignment-distances . (9.90)))
     \euterpes-bars "25.80 47.61 69.33 89.61 108.37"
     g''4(\p d''' b''8 c''' a''4) | g''4.( fis''8 g'' a'' b'' c''') | b''4~ b''8 r d''( e'' d'' g'') | fis''4.( e''8) a''4( d''') | c'''( fis''8 g'' a''2) |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.68) (alignment-distances . (9.82)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.88) (alignment-distances . (9.82)))
     \euterpes-bars "29.97 49.32 66.75 87.31 108.94 119.77"
     c''8( d'' c'' d'' e''4. fis''8 | g''4\< a'' b'') r8\! d''' | g'''4(\mf fis''' e''' d''' | c''' b''8 c''' a''4) d''8( e'' | fis'' g''\> a''4) d''8( e'' c'' d'')\! | b'1\fermata-\tweak extra-offset #'(-2.2 . 1.2) \p \bar "|."
   }
@@ -4864,7 +4864,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "97  A" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 72.76))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 73.10))
     \euterpes-bars "32.31 54.11 73.25 95.69 110.04"
     \key d \major d'4 fis'8-. a'-. d''( fis'') a''-. d'''-. | \noBreak fis'''4 d'''8( a'') fis''( d'') a'-. fis'-. | \noBreak a'4 d''8( fis'') a''4 d'''8( fis''') | \noBreak a'''( fis''') d'''-. a''-. fis''( d'') a'-. fis'-. | \noBreak d'1 \bar "|."
   }
@@ -4874,7 +4874,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "B" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 85.57))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 85.74))
     \euterpes-bars "28.35 45.71 63.24 80.76 98.20 110.04"
     \key d \major b'8( d'' fis'') b''-. d'''-. fis'''-. | \noBreak d'''( b'' fis'') d''-. b'-. fis'-. | \noBreak b'( d'' fis'') b''-. b'-. b''-. | \noBreak d''( fis'' b'') d'''-. d''-. d'''-. | \noBreak fis''( b'' d''') fis'''-. fis''-. fis'''-. | \noBreak b'2. \bar "|."
   }
@@ -4884,7 +4884,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "98  A" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 99.86))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 100.03))
     \euterpes-bars "32.31 55.08 77.93 99.17 110.04"
     \key d \major d'4 e'8-. fis'-. g'( a') b'-. cis''-. | \noBreak d''4 e''8-. fis''-. g''( a'') b''-. cis'''-. | \noBreak d'''4-. cis'''8-. b''-. a''( g'') fis''-. e''-. | \noBreak d''4 cis''8-. b'-. a'( g') fis'-. e'-. | \noBreak d'1 \bar "|."
   }
@@ -4913,15 +4913,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "99" } {
   \time 6/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 136.15))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.93))
     \euterpes-bars "28.11 45.65 61.65 77.72 94.77 111.05"
     \key d \major d''8(-\tweak extra-offset #'(-1.8 . 1.2) \p d''' cis''' b'' a'' g'' | fis'' e'' d'' cis'' b' a') | e''( fis'' g'') a''4( b''8) | b'( cis'' d'') e''4( fis''8) | a'( b' cis'' d'' e'' fis'') | g''( a'' b'' a''4 g''8 |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 146.21))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.41))
     \euterpes-bars "27.07 44.05 63.12 82.10 101.09 120.04"
     fis''8) d''( e'' fis'' g'' a'' | b'' cis''' d''' e'''4 fis'''8) | g'''( fis''' e''' d''' cis''' b'' | a'') d'''( cis''' b'' a'' g'' | fis'' e'' d'' cis'' b' a') | g'^( fis' e' fis' g' a' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 160.28))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 159.43))
     \euterpes-bars "27.64 46.38 65.45 84.51 103.51 120.04"
     b' cis'' d'' e'' fis'' g'' | a'' b'' cis''' d''' e''' fis''') | g''( a'' b'' cis''' d''' e''') | fis'' d''( e'' fis'' g'' a'') | b''( cis''' d''') d''( e'') cis''-. | d''( a') fis'-. d'4.\fermata \bar "|."
   }
@@ -4942,7 +4942,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "100" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 10.62))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 11.13))
     \euterpes-bars "36.19 61.64 86.59 112.14"
     \key d \major b'8-.\f b''-. fis''-. b''-. d''-. fis''-. | fis'-. ais'-. cis''-. fis''-. ais''-. fis''-. | b''-. d'''-. fis'''-. d'''-. b''-. fis''-. | g''-. b''-. d'''-. b''-. g''-. d''-. |
   \break
@@ -4959,15 +4959,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "101" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 38.13))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 39.16))
     \euterpes-bars "28.45 46.06 62.04 76.19 93.87 112.14"
     \key d \major d'8(-\tweak extra-offset #'(-1.6 . 1.6) \p fis' e' g' fis' a') | \stemUp g'_( b' a' cis'' b' d'') \stemNeutral | cis''( e'' a'' b'' a'' g'' | fis''4) r d'' | d'''8( cis''' b'' cis''' a'' b'') | gis''( fis'' e'' d'' cis'' b' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 50.48))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 51.68))
     \euterpes-bars "25.46 37.69 54.77 72.08 91.64 106.54 122.76"
     cis'') e''( a'' e'' cis'' e'') | \stemUp a'4_( b' g'!) | fis'8_( d'') g'_( e'') a'_( fis'') \stemNeutral | b'( g'') cis''( a'') a'( g'') | fis'' d'''( a'' d''' fis'' a'' | g'') b''( e'' g'' a' cis'' | d''4) e''8^( fis'' g'' a'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 62.55))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 63.75))
     \euterpes-bars "26.78 45.08 63.22 81.11 97.56 111.26 122.76"
     b'' cis''' d''' cis''' b'' a'' | g'' fis'' e'' d'' cis'' b') | a'( b' a' g' fis' e' | \stemUp d') fis'_( a' d'' fis'' a'') \stemNeutral | d'''4 fis'''8( d''' a'' fis'' | d''4) a'-- d''-- | d'2.\f \bar "|."
   }
@@ -4977,15 +4977,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "102" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.00))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.34))
     \euterpes-bars "31.42 51.20 71.31 91.49 112.14"
     \key d \major d'8( fis' e' g' fis' a' g' b') | a' a''( fis'' d'' g'' e'' cis'' a') | fis''( d'' a' fis' e' g' a' cis'') | d'' a'( b' fis' g' e' a' g') | fis'^( b' g' cis'' a' d'' b' e'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.89))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.55))
     \euterpes-bars "25.67 44.93 64.27 83.70 103.36 122.76"
     cis''( fis'' d'' g'') fis''4( e''8) r | fis''( a'' d''' fis'') e''( g'' cis''' e'') | d''( fis'' b'' d'') cis''( e'' a'' a') | b'( d'' g'' b'') a'( fis'' a'' d'') | g'( b' d'' g'') fis'( a' d'' a') | b'( g' e'' b') g''( e'' b'' d'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.87))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.70))
     \euterpes-bars "25.47 43.15 60.98 78.66 94.96 112.47 122.76"
     cis''( a' e'' cis'') a''( fis'' cis''' e'') | d''( b' g'' d'' b'' g'' d''' b'' | a'') d'''( b'' g'') fis''( a'') cis''( e'') | d''( a' b' g' fis' a' d'' cis'' | d''4) e''8-- fis''-- g''-- a''-- b''-- cis'''-- | d'''-- a''( fis'' d'') a'( g' fis' e') | d'1 \bar "|."
   }
@@ -4998,19 +4998,19 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "103" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 120.71))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 120.54))
     \euterpes-bars "36.65 57.21 83.45 112.14"
     \key d \major d'''8-.\f a''( fis'') a''( d'') fis''-. | a'16( b') cis''-. d''-. cis''8-- e''-- a''4-- | b''16( a'') g''-. fis''-. g''8 e''( b' cis'') | e''16( d'') cis''-. b'-. a'( b') g'-. a'-. fis'4-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 132.75))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 133.44))
     \euterpes-bars "34.82 61.83 96.64 122.76"
     fis'8-. a'( d'') a'-. a''-. fis''-. | g'-. a'( cis'') a'( a'') e''-. | fis'' a'' d'''16( cis''') b''-. a''-. gis''( fis'') e''-. dis''-. | e''8-. d''!( cis'') b'-. a'4-- |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 146.87))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.07))
     \euterpes-bars "45.67 84.42 122.76"
     a'16 cis''( e'') cis''( b'') cis''( a'') cis''( g'') cis''( b'') g''( | fis'') a'( d'') a'( a'') a'( g'') a'( fis'') a'( a'') fis'' | e''( fis'') g''-. a''-. g''( fis'') e''-. d''-. cis''( b' cis'' a') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 158.90))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 159.41))
     \euterpes-bars "41.52 65.01 88.65 103.17 122.76"
     d''16( cis'') d''-. e''-. fis''( d'') e''-. fis''-. g''( a'') b''-. cis'''-. | d'''8-. a''( fis'') a''( d'') fis''( | a') d''( fis') a'( a'') cis''-. | e''2.(\> | d''4)\p r r \bar "|."
   }
@@ -5064,7 +5064,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \line { \bold \fontsize #3 "106" \hspace #1.5 \fontsize #-4 "A" } } {
   \time 4/4 \key f \major
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 73.81) (alignment-distances . (10.27)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 73.98) (alignment-distances . (10.27)))
     \euterpes-bars "32.64 54.68 76.89 97.88 109.57"
     f'4 g'8-. a'-. bes'( c'') d''-. e''-. | \noBreak f''4 g''8-. a''-. bes''( c''') d'''-. e'''-. | \noBreak f'''4 e'''8-. d'''-. c'''( bes'') a''-. g''-. | \noBreak f''4 e''8-. d''-. c''( bes') a'-. g'-. | \noBreak f'1 \bar "|."
   }
@@ -5080,7 +5080,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \line { \bold \fontsize #3 "107" \hspace #1.5 \fontsize #-4 "A" } } {
   \time 4/4 \key f \major
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 97.76) (alignment-distances . (10.25)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 97.93) (alignment-distances . (10.25)))
     \euterpes-bars "38.52 66.67 94.73 109.57"
     \numericTimeSignature f'4 a'8-. c''-. f''-. a''-. c'''-. f'''-. | \noBreak a'4 c''8-. f''-. a''-. c'''-. f'''-. c'''-. | \noBreak a''-. f''-. c'''-. c''-. f''-. a'-. c''-. f''-. | \noBreak f'1 \bar "|."
   }
@@ -5096,7 +5096,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \line { \bold \fontsize #3 "108" \hspace #1.5 \fontsize #-4 "A" } } {
   \time 3/4 \key f \major
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 121.76) (alignment-distances . (11.25)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 122.45) (alignment-distances . (11.25)))
     \euterpes-bars "31.34 53.10 74.87 96.47 109.57"
     \stemUp f'8( a') c''-. f''-. a'( c'') \stemNeutral | \noBreak f''( a'') c''-. f''-. a''( c''') | \noBreak f'''( a''') f'''-. c'''-. a''( c''') | \noBreak a''( f'') c''-. f''-. a'( c'') | \noBreak f'2. \bar "|."
   }
@@ -5112,7 +5112,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \line { \bold \fontsize #3 "109" \hspace #1.5 \fontsize #-4 "A" } } {
   \time 3/4 \key f \major
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.70) (alignment-distances . (10.31)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.73) (alignment-distances . (10.31)))
     \euterpes-bars "31.38 53.12 74.79 96.37 109.57"
     f'''8( c''' a'') f''-. c''-. a'-. | \noBreak c'''( a'' f'') c''-. a'-. f'-. | \noBreak \stemUp a''( f'' c'') a'-. f'-. c'-. \stemNeutral | \noBreak f'( a' c'') f''-. a''-. c'''-. | \noBreak f'''2. \bar "|."
   }
@@ -5141,11 +5141,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "110" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 18.81))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 20.18))
     \euterpes-bars "35.43 61.29 87.55 112.03"
     \key f \major f'8(-\tweak extra-offset #'(-1.8 . 1.8) \p a' c'' f'' e'' d'' c'' d'') | bes'( c'' d'' bes' g' a' bes' g') | e'( f' g' a' c'' bes' a' g' | a'4) c''8-. f''-. a''( c''' f''') e''' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 30.66))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 31.00))
     \euterpes-bars "29.43 52.39 75.34 98.37 121.79"
     d'''( c''') bes''-. a''-. bes''( g'') e''-. d''-. | cis''( e'' bes'' a'') a''( g'' e'' cis'') | e''( d'' f'' e'' d'' c''! b'! a' | \stemDown g') a'-. b'!-. c''-. \stemNeutral d''-. e''-. f''-. g''-. | a''( g'') f''-. d''-. b'!( g') f'-. d'-. |
   \break
@@ -5153,7 +5153,7 @@ euterpes-space =
     \euterpes-bars "29.46 52.45 75.51 98.49 121.79"
     c'^( e' g' c'' e'' d'' c'' b'!) | c''( e'' g'' c''' e''' d''' c''' b''!) | d'''( c''' bes''!) g''-. e''-. d''( c'' bes') | a'4 \tuplet 3/2 { c''8( f'') c''-. } a''4 \tuplet 3/2 { c'''8( a'') c'''-. } | d''4 \tuplet 3/2 { fis''8( a'') fis''-. } bes''!4 \tuplet 3/2 { d'''8( bes'') d'''-. } |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 52.00))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 52.85))
     \euterpes-bars "30.37 54.37 83.41 107.25 121.79"
     e''4 \tuplet 3/2 { g''8( bes'') g''-. } g'''( f''' e''' d''' | c'''4) \tuplet 3/2 { c''8( b'! c'') } ees''!( des'' aes' f') | e'-. f'-. \tuplet 3/2 { fis'( g') a'-. } \tuplet 3/2 { bes'( b'!) c''-. } \tuplet 3/2 { cis''( d'') e''-. } | f''4-- \tuplet 3/2 { a''8( f'') c''-. } a'-. f'( c' f') | f''1 \bar "|."
   }
@@ -5166,15 +5166,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "111" } {
   \time 6/8
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 66.77))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 68.04))
     \euterpes-bars "38.24 74.95 112.03"
     \key f \major d''4---\tweak extra-offset #'(-1.6 . 1.6) \p e''8-- f''8.( g''16) f''8-- | e''16( f'' g'' bes'' a'' g'') << { f''8-- a''-- d'''-- } { s8-\tweak extra-offset #'(1.7 . 1.0) _\markup \italic "cresc." s8 s16-\tweak extra-offset #'(0 . 1.0) _\markup "-" s16-\tweak extra-offset #'(0 . 1.0) _\markup "-" } >> | << { cis'''16( d''' dis''' e''') g''-. a''-. } { s8-\tweak extra-offset #'(0 . 1.0) _\markup "-" s16-\tweak extra-offset #'(0 . 1.0) _\markup "-" s8-\tweak extra-offset #'(0 . 1.0) _\markup "-" s16-\tweak extra-offset #'(0 . 1.0) _\markup "-" } >> bes''8( a'') e''-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 78.90))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 79.29))
     \euterpes-bars "34.76 58.75 91.12 121.79"
     g''8( f''16 e'' d'' cis'' d''4 a'8) \breathe | a'8---\tweak extra-offset #'(-3.5 . 1.0) \mf bes'-- c''-- d'4( fis'8) | a'16( g' bes' cis'' d'' g'') bes''8.( a''16) g''8-. | a''8.( e''16 cis'' a') f''8.( d''16 a' f') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 89.97))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 90.36))
     \euterpes-bars "37.43 68.19 105.26 121.79"
     \stemUp bes'8( cis' e' d'16)[ \breathe f'( a' cis'' d'' f'')] \stemNeutral | bes''8( cis'' e'' d''16)[ \breathe f''( a'' cis''' d''' f''')] | e'''( d''' a'' f''\> d'' cis'') e''( d'' f'' d'' a' f') | d'2.\p \bar "|."
   }
@@ -5190,23 +5190,23 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "112" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 114.30))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 113.96))
     \euterpes-bars "28.71 49.56 70.49 91.03 112.03"
     c'8(-\tweak extra-offset #'(-1.8 . 1.8) \p e' d' f' e' g' f' a') | \stemDown g'( b' a' c'' b' d'' c'' e'') \stemNeutral | d''( f'' e'' g'' f'' a'' g'' b'') | a''( c''' b'' d''' c''' e''' b'' d''') | a''( c''' g'' b'' f'' a'' e'' g'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 124.98))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 125.67))
     \euterpes-bars "29.11 54.22 79.34 104.37 121.79"
     d''( f'' c'' e'' b' d'' a' c'') | g'( b' f' a' e' g' d' f') | c'^( e' g' c'' e'' g'' c''' e''') | g'''^( e''' c''' g'' e'' c'' g' e' | c'4) r r2^\markup "FIN" \bar "|." |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 139.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 139.46))
     \euterpes-bars "27.38 50.84 74.39 97.86 121.79"
     a'8( d'') b'-. e''-. c''( fis'') d''-. gis''-. | e''( a'') fis''-. b''-. gis''( c''') a''-. d'''-. | b''( e''') c'''-. fis'''-. d'''( b'') c'''-. a''-. | b''( gis'') a''-. fis''-. gis''( e'') fis''-. gis''-. | a''( a''') e'''-. c'''-. a''( e'') c''-. e''-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 152.58))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 151.55))
     \euterpes-bars "24.64 50.36 74.07 97.78 121.79"
     a'4.( \stemUp b'8 \stemNeutral c'' bes' a' g') \bar "||" \key f \major f'( c'' g' d'') a'( e'' bes' f'') | c''( g'' d'' a'') e''( bes'') a''-. f''-. | c'''( d''' g'' bes'') a''( c''' f'' a'') | g''( bes'' d'' f'' e'') c'''( bes'' g'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 163.00))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 162.15))
     \euterpes-bars "29.90 53.44 76.73 100.36 121.79"
     f''( a') e''-. d''-. c''( e') c''-. bes'-. | a'( c'') bes'-. g'-. d'( f' e' g') | f'( a' c'' f'' a'' c''' f''' a'') | d'''( g'') bes''( d'') g''( bes') d''-. e''-. | f''( f''') c'''-. a''-. f''4-. r_\markup "D.C." \bar "||" \key c \major
   }
@@ -5228,7 +5228,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \line { \bold \fontsize #3 "113" \hspace #1.5 \fontsize #-4 "A" } } {
   \time 4/4 \key bes \major
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 20.89) (alignment-distances . (10.74)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 21.06) (alignment-distances . (10.74)))
     \euterpes-bars "23.38 36.46 49.63 62.63 75.56 88.64 101.81 109.77"
     bes'4 c'' d'' ees'' | \noBreak f'' g'' a'' bes'' | \noBreak c''' d''' ees''' f''' | \noBreak g''' a''' bes''' a''' | \noBreak g''' f''' ees''' d''' | \noBreak c''' bes'' a'' g'' | \noBreak f'' ees'' d'' c'' | \noBreak bes'1 \bar "|."
   }
@@ -5276,7 +5276,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \line { \bold \fontsize #3 "116" \hspace #1.5 \fontsize #-4 "A" } } {
   \time 4/4 \key bes \major
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.94) (alignment-distances . (10.82)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 93.11) (alignment-distances . (10.82)))
     \euterpes-bars "34.75 61.27 87.88 109.77"
     bes'4 c''8-. d''-. ees''( f'') g''-. a''-. | \noBreak bes''( c''') d'''-. ees'''-. f'''4 ees'''8-. d'''-. | \noBreak c'''( bes'') a''-. g''-. f''( ees'') d''-. c''-. | \noBreak bes'( d'') f''-. bes''-. bes'2-- \bar "|."
   }
@@ -5294,11 +5294,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "117" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 123.16))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 125.56))
     \euterpes-bars "30.59 50.39 70.03 89.91 109.77"
     \key bes \major bes'8( c'' d'' ees'' f'' g'' | a'' bes'' c''' d''' ees''' f''') | d''( ees'' f'' g'' a'' bes'' | c''' d''' ees''' f''' g''' a''') | f''( bes'' a'' g'' f'' ees'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 136.19))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 137.22))
     \euterpes-bars "25.17 42.07 58.81 75.94 92.76 109.75 120.47"
     d'') g''( f'' ees'' d'' c'') | bes'( c'' d'' ees'' f'' g'') | a'( bes' c'' d'' ees'' f'') | g'( a' bes' c'' d'' ees'') | f'^( g' a' bes' c'' d'' | ees'' d'' ees'' f'' g'' a'') | bes''2. \bar "|."
   }
@@ -5308,11 +5308,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "118" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.22))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.73))
     \euterpes-bars "28.01 44.65 61.13 77.93 94.33 110.94"
     \key bes \major g''8-.-\tweak extra-offset #'(-1.7 . 1.2) \f d'''( bes'') g''-. d''-. bes''( | g'') d''-. bes'-. g''( d'') bes'-. | g'-. d''( bes') g'-. d''-. d'-. | g'( bes') d''-. g''-. bes''-. d'''-. | ees'''( c''') g''-. ees''-. c''-. g'-. | g'( bes' d'') g''-. bes''-. d'''-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 158.96))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 159.47))
     \euterpes-bars "25.29 41.68 58.24 74.79 91.18 107.81 120.47"
     g'( bes') ees''-. g''-. bes''-. ees'''-. | g'''( ees''') bes''-. g''-. ees''-. bes'-. | ees'''( bes'') g''-. ees''-. bes'-. g'-. | g'-. d''( bes') g'-. d''-. d'-. | g'-. g'''( d''') bes''-. g''-. d''-. | bes''( g'') d''-. bes'-. d''-. g''-. | g'2. \bar "|."
   }
@@ -5333,7 +5333,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "119" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.05))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.74))
     \euterpes-bars "26.83 43.72 60.77 77.58 94.56 111.87"
     \key bes \major bes'8(-\tweak extra-offset #'(-1.8 . 1.4) \f c'' d'' ees'' f'') bes''-. | f'( g' a' bes' c'') ees''-. | d''( bes') f''( d'') bes''( f'') | g''( ees'') bes''( g'') ees''( g'') | f'' bes''( d''') c'''( bes'') a''( | g'') f''( ees'') d''( c'') bes'( |
   \break
@@ -5341,7 +5341,7 @@ euterpes-space =
     \euterpes-bars "25.46 37.48 53.05 68.78 86.28 103.79 121.64"
     f'') e''!( f'') c''-. a'-. c''-. | f'4-- r r | g'8-. bes'( ees'') g''-. bes''4-- | bes''8-. f''( d'') bes'-. f'4-- | a'8 c''( f'') a''-. c'''-. ees'''-. | d''' a''( bes'') f''( d'') bes' | g'' ees''( c'') b'!( c'') g'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 39.11))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 39.45))
     \euterpes-bars "24.84 41.88 58.77 75.48 92.37 109.33 121.64"
     f'' d''( bes') a'( bes') f'' | ees''( d'') c''-. bes'-. c''( a') | bes'-. c''( d'') ees''( f'') bes''-. | d''-. ees''( f'') a''( bes'') d'''-. | f''-. a''( bes'') c'''( d''') f''' | d'''( bes'') f''-. bes''-. d''-. f''-. | bes'4-- r r \bar "|."
   }
@@ -5354,23 +5354,23 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "120" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.43))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.69))
     \euterpes-bars "30.15 50.69 70.92 91.38 111.87"
     \key bes \major bes'8(-\tweak extra-offset #'(-1.8 . 1.4) \p d'' f'' d'' f'' d'') | d''( c'' ees'' c'' a' f') | bes'( d'' f' d'' bes'' d'') | c''( ees'' f' ees'' c''' ees'') | d''^( bes'' c'' a'' bes' g'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 67.93))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 66.22))
     \euterpes-bars "26.91 45.74 64.64 83.63 102.54 121.64"
     a' f'' g' ees'' f' d'') | cis''( e''! a') bes''-- a''-- g''-- | f''-- d''( f''' d''' a'' f'') | bes'' bes'( g'' ees''! f'' d'') | cis''( bes'' a' g'' e''! cis'') | d''( fis'' e''! g'' fis'' a'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 79.23))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 75.81))
     \euterpes-bars "30.61 53.13 75.91 98.60 121.64"
     g''( b''! e'''! fis''' e''' d''' | cis''') a'( cis''' b''! a'' g'' | fis'') d'''( e''! cis''' d'' b''! | cis'' a'' b'! g'' a' fis'' | g') b'!( e''! fis'' e'' d'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 91.99))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 90.96))
     \euterpes-bars "26.89 45.79 64.85 83.67 102.64 121.64"
     cis'') e''!( b''! a'' b'' g'') | fis''( d'' f''! ees''! c'' a') | bes' d''( f'' d''' f'' d''') | d'''( c''' ees''' c''' a'' f'') | bes''( d''' f' d'' bes'') d''-. | c''-. ees''( f' ees'' c''') ees''-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.31))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.48))
     \euterpes-bars "28.00 48.10 67.87 87.64 107.50 121.64"
     d'' f''( f''' d''' bes'' f'') | aes''( ges'' ces''' ees'' ges'' ges') | f'( d'' bes' g''! f'' d''' | f''') c''( ees'' c''' f' a') | bes'( f'' d'' bes'' f'' d''') | bes'2. \bar "|."
   }
@@ -5383,19 +5383,19 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "121" } {
   \time 3/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 120.51))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 121.36))
     \euterpes-bars "50.22 80.07 111.87"
     \key bes \major \stemDown g'16^(-\tweak extra-offset #'(-1.8 . 1.4) \p bes' a' c'' \stemNeutral bes' d'' c'' ees'' d''\< g'' bes'' d''') | c'''8( bes'' a'' bes''\! g'' a'' | fis''16 d'' a' fis') d'4^( d''8) r |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 134.43))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 135.80))
     \euterpes-bars "45.35 82.55 121.64"
     ees''16( d'' c'' bes') bes'( a' c'' bes') a'8( ees''16) r | d''16( c'' bes' a') \stemDown a'^( g' bes' c'') \stemNeutral d''8( bes''16) r | ees'''16(\f bes'') g''-. ees''-. bes''( g'') ees''-. bes'-. g''( ees'') bes'-. g'-. |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 146.33))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 148.89))
     \euterpes-bars "31.19 56.49 84.94 121.64"
     ees''8-- d''-- cis''4( d'') | \tuplet 3/2 { d''8-- c''!-- bes'-- } a'4( \stemUp bes') \stemNeutral | \tuplet 3/2 { c''8(\> d'') ees''-. } \tuplet 3/2 { g'8( aes') g'-. } fis'4 | \stemDown g'16^(-\tweak extra-offset #'(-2.2 . 1.0) \p bes' a' c'' \stemNeutral bes' d'' c'' ees'' d''8 d'''16) r |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 160.63))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 160.97))
     \euterpes-bars "39.70 70.53 99.66 121.64"
     g''16( bes'' a'' c''' bes'' d''' c''' ees''' d''' c''') a''-. fis''-. | g''( d''') bes''-. g''-. d''( bes'') g''-. d''-. bes'( g'') d''-. bes'-. | g'8-. a'16-.\< bes'-. c''-. d''-. e''!-. fis''-. g''-. a''-. bes''-. c'''-. | d'''-. e'''!-. fis'''-. g'''-. g''4-.\f r \bar "|."
   }
@@ -5630,11 +5630,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "122" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.65))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 13.82))
     \euterpes-bars "22.95 40.51 57.84 75.41 92.81 110.81"
     \key c \major c''4 d''8 e'' f'' g'' a'' b'' | c''' b'' a'' g'' f'' e'' d'' c'' | b' c'' d'' e'' f'' g'' a'' b'' | a'' g'' f'' e'' d'' c'' b' a' | \stemDown g' a' b' c'' \stemNeutral d'' e'' f'' g'' | f'' e'' d'' c'' b' a' g' f' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 25.03))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 25.20))
     \euterpes-bars "24.06 43.90 63.90 83.91 104.15 120.58"
     e' f' g' a' b' c'' d'' e'' | d'' c'' b' a' g' f' e' d' | c' d' e' f' g' a' b' c'' | d'' e'' f'' g'' a'' b'' c''' b'' | a'' g'' f'' e'' d'' c'' b' a' | g' f' e' d' c'2 \bar "|."
   }
@@ -5648,7 +5648,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "123" } {
   \time 4/4 \key c \major
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 35.19) (alignment-distances . (9.14)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 35.36) (alignment-distances . (9.14)))
     \euterpes-bars "26.39 47.38 68.53 89.22 110.81"
     a''4 b''8 c''' d''' \once \override TextSpanner.bound-details.left.text = "┌" e'''\startTextSpan fis'''^\markup "☆" gis''' |
   a'''\stopTextSpan g'''! f'''! e''' d''' c''' b'' a'' | gis'' a'' b'' c''' d''' e''' f''' g'''! | f''' e''' d''' c''' b'' a'' g'' f'' | e'' fis'' gis'' a'' b'' c''' d''' e''' |
@@ -5678,11 +5678,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "124" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.13))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.30))
     \euterpes-bars "25.54 42.56 59.50 76.50 93.60 110.81"
     \key f \major f''4 g''8 a'' bes'' c''' d''' e''' | f''' e''' d''' c''' bes'' a'' g'' f'' | e'' f'' g'' a'' bes'' c''' d''' e''' | d''' c''' bes'' a'' g'' f'' e'' d'' | c'' d'' e'' f'' g'' a'' bes'' c''' | bes'' a'' g'' f'' e'' d'' c'' bes' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 103.73))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 103.90))
     \euterpes-bars "26.90 46.43 65.81 85.42 105.20 120.58"
     a' bes' c'' d'' e'' f'' g'' a'' | g'' f'' e'' d'' \stemDown c'' bes' a' g' \stemNeutral | f' g' a' bes' c'' d'' e'' f'' | g'' a'' bes'' c''' d''' e''' f''' e''' | d''' c''' bes'' a'' g'' f'' e'' d'' | c'' bes' a' g' f'2 \bar "|."
   }
@@ -5695,7 +5695,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "125" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 118.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 118.97))
     \euterpes-bars "28.32 48.87 69.43 89.81 110.81"
     \key f \major d''4 e''8 f'' g'' a'' b'' cis''' | d''' c'''! bes''! a'' g'' f'' e'' d'' | cis'' d'' e'' f'' g'' a'' bes'' c'''! | bes'' a'' g'' f'' e'' d'' c'' bes' | a' b' cis'' d'' e'' f'' g'' a'' |
   \break
@@ -5712,11 +5712,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "126" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 143.54))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 144.57))
     \euterpes-bars "25.80 42.88 59.88 76.78 93.78 110.81"
     \key bes \major bes''4 c'''8 d''' ees''' f''' g''' a''' | bes''' a''' g''' f''' ees''' d''' c''' bes'' | a'' bes'' c''' d''' ees''' f''' g''' a''' | g''' f''' ees''' d''' c''' bes'' a'' g'' | f'' g'' a'' bes'' c''' d''' ees''' f''' | ees''' d''' c''' bes'' a'' g'' f'' ees'' |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 157.85))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 158.02))
     \euterpes-bars "25.64 42.05 57.24 73.81 90.38 107.10 120.58"
     d'' ees'' f'' g'' a'' bes'' c''' d''' | c''' bes'' a'' g'' f'' ees'' d'' c'' | bes'4 c''8 d'' ees'' f'' g'' a'' | bes'' c''' d''' ees''' f''' g''' a''' bes''' | a''' g''' f''' ees''' d''' c''' bes'' a'' | g'' f'' ees'' d'' \stemDown c'' bes' a' g' \stemNeutral | a' f' g' a' bes'2 \bar "|."
   }
@@ -6088,7 +6088,7 @@ euterpes-space =
   <<
   \new Staff {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 21.00) (alignment-distances . (11.50 10.30)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 23.39) (alignment-distances . (11.50 10.30)))
     \euterpes-bars "32.53 57.79 82.72 107.98 122.10"
     d'8( cis' d' cis' d' cis' d' cis') | \noBreak e'( d' cis' d' e' d' cis' d') | \noBreak cis'( d' cis' d' e' d' e' d') | \noBreak cis'( d' e' f' e' d' cis' d') | \noBreak d'1 \bar ":|."
   }
@@ -6108,7 +6108,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "147" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.80) (alignment-distances . (10.90)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 52.52) (alignment-distances . (10.90)))
     \euterpes-bars "28.17 48.88 69.74 90.77 111.56 122.10"
     b'8( cis'' b' cis'' b' cis'' b' cis'') | \noBreak d''( cis'' d'' cis'' d'' cis'' d'' cis'') | \noBreak b'( cis'' d'' cis'' b' cis'' d'' cis'') | \noBreak a'( cis'' b' d'' cis'' d'' cis'' b') | \noBreak a'( cis'' d'' b' a' cis'' d'' b') | \noBreak a'1 \bar ":|."
   }
@@ -6124,7 +6124,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "148" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.40) (alignment-distances . (13.30)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 76.99) (alignment-distances . (13.30)))
     \euterpes-bars "32.16 57.52 82.80 108.00 122.10"
     a'8( cis'' e' cis'' a' cis'' e' cis'') | \noBreak d''( cis'' b' cis'' d'' cis'' b' cis'') | \noBreak a'( cis'' e'' cis'' a' cis'' e'' cis'') | \noBreak cis''( d'' cis'' e'' b' cis'' d'' b') | \noBreak a'1 \bar ":|."
   }
@@ -6139,7 +6139,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "149" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 107.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 102.28))
     \euterpes-bars "35.35 63.87 92.56 122.10"
     d'8( f' ees' g' d' f' ees' g') | dis'( e' dis' e' dis' e' dis' e') | dis'( e' g' e' dis' e' g' e') | dis'( e' dis' e' d'! g' d' g') \bar ":|."
   }
@@ -6149,7 +6149,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 115.10))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 109.58))
     \euterpes-bars "36.51 67.51 98.68 130.46"
     dis''8( e'' dis'' e'' dis'' e'' dis'' e'') | dis''( cis'' dis'' cis'' dis'' cis'' dis'' cis'') | cis''( dis'' eis'' dis'' cis'' dis'' eis'' dis'') | dis''( b' dis'' b' e''! cis'' e'' cis'') \bar ":|."
   }
@@ -6159,7 +6159,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 125.90))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 118.55))
     \euterpes-bars "30.27 55.37 80.06 104.68 130.46"
     d''!8( ees'' d'' ees'' d'' ees'' d'' ees'') | ees''( f'' ees'' f'' ees'' f'' ees'' f'') | c''( ees'' d'' ees'' c'' ees'' d'' ees'') | c''( d'' ees'' f'' g'' f'' ees'' d'') | c''( ees'' g'' ees'' c'' ees'' g'' ees'') \bar ":|."
   }
@@ -6169,7 +6169,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 138.60))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 130.98))
     \euterpes-bars "30.43 55.29 79.82 104.68 130.46"
     ees''8( g'' d'' g'' ees'' g'' d'' g'') | d''( f'' ees'' f'' d'' f'' ees'' f'') | d''( f'' ees'' g'' d'' f'' ees'' g'') | dis''( e'' d''! g'' dis'' e'' d''! g'') | \stemDown ees' ees''( d'' ees'') ees' ees''( d'' ees'') \stemNeutral \bar ":|."
   }
@@ -6179,7 +6179,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "150" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 147.50))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 140.37))
     \euterpes-bars "30.22 52.58 75.49 98.33 122.10"
     d'''8( ees''' d''' ees''' d''' ees''' d''' ees''') | ees'''( f''' ees''' f''' ees''' f''' ees''' f''') | d'''( ees''' f''' ees''' d''' ees''' f''' ees''') | d'''( f''' ees''' g''' d''' f''' ees''' g''') | ees'''( c''' ees''' d''' ees''' c''' ees''' d''') \bar ":|."
   }
@@ -6189,7 +6189,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 159.70))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 153.28))
     \euterpes-bars "36.59 67.59 98.44 130.46"
     c'''8( d''' ees''' f''' ees''' d''' c''' d''') | ees'''( d''' ees''' ees'') ees'''( d''' ees''' ees'') | dis'''( e''' dis''' e''' dis''' e''' dis''' e''') | dis'''( cis''' dis''' cis''' dis''' cis''' dis''' cis''') \bar ":|."
   }
@@ -6199,7 +6199,7 @@ euterpes-space =
 \score {
   \new Staff {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 169.40))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 163.16))
     \euterpes-bars "30.45 55.24 79.87 104.50 130.46"
     cis'''8( dis''' e''' dis''' cis''' dis''' e''' dis''') | dis'''( e''' d'''! g''') dis'''( e''' d'''! g''') | dis'''( b'' e''' cis''') dis'''( b'' e''' cis''') | c'''!( ees''' g''' ees''') c'''( ees''' g''' ees''') | ees'''( g''' d''' g''') ees'''( g''' d''' g''') \bar ":|."
   }
@@ -6215,7 +6215,7 @@ euterpes-space =
   <<
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "151" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 7.17) (alignment-distances . (10.93)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 7.51) (alignment-distances . (10.93)))
     \euterpes-bars "35.99 64.67 93.09 122.26"
     fis'8( a' g' b' fis' a' g' b') | \noBreak fis'( g' fis' g' fis' g' fis' g') | \noBreak fis'( g' b' g' fis' g' b' g') | \noBreak fis'( g' fis' g' f'! a' f' a') \bar ":|."
   }
@@ -6230,7 +6230,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "152" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.87))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 27.99))
     \euterpes-bars "35.86 64.52 93.35 122.26"
     fis''8( g'' fis'' g'' fis'' e'' fis'' e'') | \noBreak e''( fis'' gis'' fis'' e'' fis'' gis'' fis'') | \noBreak fis''( dis'' fis'' dis'') gis''( e'' gis'' e'') | \noBreak e''( fis'' gis'' a'' b'' a'' gis'' fis'') \bar ":|."
   }
@@ -6240,7 +6240,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "153" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 43.72))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 42.69))
     \euterpes-bars "29.97 53.03 76.07 99.12 122.26"
     e''8( gis'' b'' gis'') e''( gis'' b'' gis'') | \noBreak gis''( b'' fis'' b'') gis''( b'' fis'' b'') | \noBreak fis''( a'' gis'' a'') fis''( a'' gis'' a'') | \noBreak fis''( a'' gis'' b'') fis''( a'' gis'' b'') | \noBreak fis''( g''! fis'' g'') f''!( a'' f'' a'') \bar ":|."
   }
@@ -6250,11 +6250,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "154" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.46))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 56.63))
     \euterpes-bars "45.71 84.63 122.26"
     c'''8( b'' ais'' b'') b''( a''! gis'' a'') | a''( g''! fis'' g'') g''( f''! e'' f'') | f''( e'' dis'' e'') e''( d''! cis'' d'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 69.24))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 69.41))
     \euterpes-bars "37.15 70.34 103.69 131.63"
     d''( c''! b' c'') c''( b' ais' b') | b'( a'! gis' a') a'( g'! fis' g') | g'( f'! e' f') f'( e' dis' e') | e'( d'! cis' d') c'!2 \bar ":|."
   }
@@ -6264,7 +6264,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "155" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.74))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 81.08))
     \euterpes-bars "36.51 65.46 94.50 122.26"
     des'''8( c''' b'' c''') c'''( bes'' a'' bes'') | bes''( aes'' g'' aes'') aes''( ges'' f'' ges'') | ges''( f'' e'' f'') f''( ees'' d'' ees'') | ees''( des'' c'' des'') des''( c'' b' c'') |
   \break
@@ -6287,7 +6287,7 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "156" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.15))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 105.66))
     \euterpes-bars "36.02 65.22 94.34 122.26"
     d'''8( cis''' bis'' cis''') cis'''( b''! ais'' b'') | b''( a''! gis'' a'') a''( g''! fis'' g'') | g''( fis'' eis'' fis'') fis''( e''! dis'' e'') | e''( d''! cis'' d'') d''( cis'' bis' cis'') |
   \break
@@ -6301,11 +6301,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "157" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 129.18))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 129.52))
     \euterpes-bars "36.06 65.23 94.55 122.26"
     ees'''8( d''' cis''' d''') d'''( c'''! b'' c''') | c'''( bes'' a'' bes'') bes''( aes'' g'' aes'') | aes''( g'' fis'' g'') g''( f''! e'' f'') | f''( ees'' d'' ees'') ees''( d'' cis'' d'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 142.61))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 142.78))
     \euterpes-bars "40.30 75.83 111.12 131.63"
     d''( c''! b' c'') \stemUp c''( bes' a' bes') \stemNeutral | bes'( aes' g' aes') aes'( g' fis' g') | g'( f'! e' f') f'( ees' d' ees') | ees'1 \bar ":|."
   }
@@ -6315,11 +6315,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "158" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 153.79))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 154.13))
     \euterpes-bars "36.55 65.44 94.58 122.26"
     e'''!8( dis''' cisis''' dis''') dis'''( cis''' bis'' cis''') | cis'''( b''! ais'' b'') b''( a''! gis'' a'') | a''( gis'' fisis'' gis'') gis''( fis'' eis'' fis'') | fis''( e''! dis'' e'') e''( dis'' cisis'' dis'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 167.41))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 167.58))
     \euterpes-bars "40.46 75.83 111.36 131.63"
     dis''( cis'' bis' cis'') \stemUp cis''( b'! ais' b') \stemNeutral | b'( a'! gis' a') a'( gis' fisis' gis') | gis'( fis' eis' fis') fis'( e'! dis' e') | e'1 \bar ":|."
   }
@@ -6337,11 +6337,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "159" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 6.14))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 6.48))
     \euterpes-bars "35.92 64.52 93.05 122.11"
     f'''8( e''' dis''' e''') e'''( d'''! cis''' d''') | d'''( c'''! b'' c''') c'''( bes'' a'' bes'') | bes''( a'' gis'' a'') a''( g''! fis'' g'') | g''( f''! e'' f'') f''( e'' dis'' e'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 19.32))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 19.66))
     \euterpes-bars "37.80 72.04 106.59 129.84"
     e''( d''! cis'' d'') d''( c''! b' c'') | \stemUp c''( bes' a' bes') \stemNeutral bes'( a' gis' a') | a'( g'! fis' g') g'( f'! e' f') | f'1 \bar ":|."
   }
@@ -6351,11 +6351,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "160" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.58))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 29.75))
     \euterpes-bars "35.75 64.41 92.90 122.11"
     ges'''8( f''' e''' f''') f'''( ees''' d''' ees''') | ees'''( des''' c''' des''') des'''( ces''' bes'' ces''') | ces'''( bes'' a'' bes'') bes''( aes'' g'' aes'') | aes''( ges'' f'' ges'') ges''( f'' e'' f'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 42.74))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 43.08))
     \euterpes-bars "37.84 72.44 106.72 129.84"
     f''( ees'' d'' ees'') ees''( des'' c'' des'') | des''( ces'' bes' ces'') \stemUp ces''( bes' a' bes') \stemNeutral | bes'( aes' g' aes') aes'( ges' f' ges') | ges'1 \bar ":|."
   }
@@ -6365,11 +6365,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "161" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 52.43))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 53.63))
     \euterpes-bars "35.92 64.60 93.21 122.11"
     g'''8( fis''' eis''' fis''') fis'''( e'''! dis''' e''') | e'''( d'''! cis''' d''') d'''( c'''! b'' c''') | c'''( b'' ais'' b'') b''( a''! gis'' a'') | a''( g''! fis'' g'') g''( fis'' eis'' fis'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 66.65))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 66.99))
     \euterpes-bars "38.21 72.79 107.13 129.84"
     fis''( e''! dis'' e'') e''( d''! cis'' d'') | d''( c''! b' c'') \stemUp c''( b' ais' b') \stemNeutral | b'( a'! gis' a') a'( g'! fis' g') | g'1 \bar ":|."
   }
@@ -6379,11 +6379,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "162" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 76.86))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 77.03))
     \euterpes-bars "36.32 64.85 93.53 122.11"
     aes'''8( g''' fis''' g''') g'''( f'''! e''' f''') | f'''( ees''' d''' ees''') ees'''( des''' c''' des''') | des'''( c''' b'' c''') c'''( bes'' a'' bes'') | bes''( aes'' g'' aes'') aes''( g'' fis'' g'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 89.91))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 90.60))
     \euterpes-bars "38.29 72.55 107.13 129.84"
     g''( f''! e'' f'') f''( ees'' d'' ees'') | ees''( des'' c'' des'') des''( c'' b' c'') | \stemUp c''( bes' a' bes') \stemNeutral bes'( aes' g' aes') | aes'1 \bar ":|."
   }
@@ -6393,11 +6393,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "163" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 100.68))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 101.02))
     \euterpes-bars "36.23 64.89 93.39 122.11"
     a'''8( gis''' fisis''' gis''') gis'''( fis''' eis''' fis''') | fis'''( e'''! dis''' e''') e'''( d'''! cis''' d''') | d'''( cis''' bis'' cis''') cis'''( b''! ais'' b'') | b''( a''! gis'' a'') a''( gis'' fisis'' gis'') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 113.93))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 114.96))
     \euterpes-bars "38.44 72.75 107.14 129.84"
     gis''( fis'' eis'' fis'') fis''( e''! dis'' e'') | e''( d''! cis'' d'') d''( cis'' bis' cis'') | \stemUp cis''( b'! ais' b') \stemNeutral b'( a'! gis' a') | a'1 \bar ":|."
   }
@@ -6410,15 +6410,15 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "164" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 139.33))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 139.67))
     \euterpes-bars "30.54 53.40 76.18 98.96 122.11"
     c'8( cis' d' dis') e'( f' fis' g') | gis'( a' bes' b'!) c''( cis'' d'' dis'') | e''( f'' fis'' g'') gis''( a'' bes'' b''! | c''')[ \breathe b''( bes'' a'')] aes''( g'' fis'' f''!) | e''( ees'' d'' des'') \stemUp c''( b' bes' a') \stemNeutral |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 150.48))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 150.31))
     \euterpes-bars "29.37 54.47 79.50 104.52 129.84"
     aes'( g' fis' f'!) e'( ees' d' des' | c')[ \breathe e'( a' g'] fis' a' d'' fis') | g'^( gis' a' ais' b' c'' cis'' d'') | dis''( e'' eis'' fis'' g'' gis'' a'' ais'') | b''[ \breathe d'''( g''' fis'''] f'''! e''' ees''' d''') |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 163.67))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 164.87))
     \euterpes-bars "29.90 55.59 81.13 106.98 129.84"
     cis'''( c'''! b'' ais'') b''( ais'' a''! gis'') | g''!( fis'' f''! e'') dis''( d''! cis'' c''! | b')[ \breathe d''( g'' f'')] e''( f'' fis'' g'' | gis'' a'' ais'' b'' c''') a''!( g''! e'' | c'' a' g' e' c'4) r \bar "|." 
   }
@@ -6585,11 +6585,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "166" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 67.00))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 67.69))
     \euterpes-bars "27.26 47.91 68.72 89.12 110.23"
     << { g''1 \breathe } { s4.\p\< s8\! s8\f\> s4 s8\! } >> | << { f''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { e''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { f''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { g''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 77.90))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 78.93))
     \euterpes-bars "23.82 43.06 62.06 81.38 100.29 120.54"
     << { e''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { d''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { e''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { f''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { g''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { c''1 \breathe } { s4.\< s8\! s4.\> s8\! } >> \bar "|."
   }
@@ -6602,11 +6602,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "167" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 91.40))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 93.11))
     \euterpes-bars "27.31 47.91 68.51 89.34 110.23"
     << { g'1 \breathe } { s4.\p\< s8\! s8\f\> s4 s8\! } >> | << { a'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { g'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { e'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { f'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 102.30))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 104.35))
     \euterpes-bars "23.59 42.73 62.03 81.17 100.38 120.54"
     << { d'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { e'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { c'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { d'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { g'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> | << { c'1 \breathe } { s4.\< s8\! s4.\> s8\! } >> \bar "|."
   }
@@ -6619,11 +6619,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "168" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 115.80))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 118.36))
     \euterpes-bars "23.49 41.81 57.47 75.95 91.78 110.23"
     c''1\p\<( | b'2)\f r | c''1\p\<( | a'2)\f r | c''1\p\<( | g'2)\f r |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 126.70))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 129.51))
     \euterpes-bars "17.72 33.97 47.39 63.48 76.74 92.75 106.17 120.54"
     a'1_\p\<( | f'2)\f r | e'1_\p\<( | f'2)\f r | e'1_\p\<( | d'2)\f r | d'1_\p\<( | c'1)\f \bar "|." 
   }
@@ -6636,11 +6636,11 @@ euterpes-space =
 \score {
   \new Staff \with { instrumentName = \markup \bold \fontsize #3 "169" } {
   \time 4/4
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 141.20))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 143.86))
     \euterpes-bars "19.21 32.98 44.89 58.66 70.40 84.42 95.84 110.23"
     c''1^(\p\< | g''2)\f r | c''1^(\f\> | g'2)\p r | a'1^(\p\< | f''2)\f r | e''1^(\f\> | d''2)\p r |
   \break
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 152.60))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 154.48))
     \euterpes-bars "15.36 28.20 38.77 51.61 62.11 74.71 85.12 97.72 108.62 120.54"
     d''1^(\f\> | b'2)\p r | c''1^(\p\< | e'2)\f s | f'1_(\p\< | d'2)\f r | g'1^(\f\> | c''2)\p r | g'1_(\f\> | c'1)\p\fermata \bar "|." 
   }

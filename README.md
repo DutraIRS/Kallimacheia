@@ -13,8 +13,9 @@ Alexandria, wrote the *Pinakes*, a catalogue of Greek writers and their works.
 
 ## Rules
 
-1. **Public domain in the United States.** The edition transcribed was published 96 or more years
-   ago: in 2026, in 1930 or earlier. The year moves on every 1 January. CI checks it.
+1. **Public domain in the United States.** The edition transcribed was first published 96 or more
+   years ago: in 2026, in 1930 or earlier. The year moves on every 1 January. CI checks it. The copy
+   scanned may be a later printing, if it adds no music or words of its own.
 2. **Public-domain scans.** Scans come only from sources that say they may be reused.
    `metadata.json` links the scan and records its SHA-256; the scan itself is not stored here.
 3. **From the scan only.** Never copied from another digital edition.
@@ -54,7 +55,7 @@ the Euterpes commit; its PDF job is started by hand.
     python site/build_site.py --files build/files      # the search website, into build/site/
     python -m unittest discover -s site/tests -v      # every rule; CI runs it
 
-The site needs Python 3.11 or later and [Rational Web](https://pypi.org/project/rational/) 0.6;
+The site needs Python 3.11 or later and [Rational Web](https://pypi.org/project/rational/) 0.7;
 everything else is standard-library Python. Engraving needs Euterpes' `euterpes-cli`.
 
 ## Status
@@ -65,7 +66,12 @@ Transcribed so far:
 - Wohlfahrt, *Sixty Studies for the Violin*, Op. 45: both books and each study (G. Schirmer, 1905)
 - Taffanel and Gaubert, *Méthode complète de flûte*: Part 1 (Leduc, 1923)
 
-No second reader has compared them with the scans yet. The [search website](site/README.md) is not
-deployed yet, and the vocabularies are drafts until reviewed.
+The scores were transcribed with the help of AI, and no person has proofread them in full: expect some
+errors, and please report them. The [search website](site/README.md) is not deployed yet, and the
+vocabularies are drafts until reviewed.
+
+The PDFs are under [Releases](https://github.com/DutraIRS/Kallimacheia/releases). Known differences
+from the print, all from the engraver: in Taffanel and Gaubert's duets the second flute's staff is
+drawn as large as the first one's, and beams, slurs and fingerings may lie a little higher or lower.
 
 To add a piece, see [CONTRIBUTING.md](CONTRIBUTING.md).

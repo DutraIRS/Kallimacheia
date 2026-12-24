@@ -2881,7 +2881,7 @@ rightXX = \relative c {
   \noBreak
     c_1[ e_2 a_4 \set stemRightBeamCount = 1 c_5 \set stemLeftBeamCount = 1 a_4 g a f_2] |  % 6
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 38.81) (alignment-distances . (11.73)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 35.16) (alignment-distances . (11.73)))
     d_1[ f_2 b_4 \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 b_4 a b g] |  % 7
   \noBreak
     \stemDown e^1[ g^2 c^4 \set stemRightBeamCount = 1 e \set stemLeftBeamCount = 1 c b c a^2] |  % 8
@@ -2894,7 +2894,7 @@ rightXX = \relative c {
   \noBreak
     b^1[ d^2 g^4 \set stemRightBeamCount = 1 b \set stemLeftBeamCount = 1 g f g e^2] |  % 12
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 67.01) (alignment-distances . (10.80)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 61.92) (alignment-distances . (10.80)))
     c^1[ e^2 a^4 \set stemRightBeamCount = 1 c \set stemLeftBeamCount = 1 a g a f^2] |  % 13
   \noBreak
     d^1[ f^2 b^4 \set stemRightBeamCount = 1 d \set stemLeftBeamCount = 1 b a b g^2] |  % 14
@@ -2908,7 +2908,7 @@ rightXX = \relative c {
   \noBreak
     c'^5[ a^4 e^2 \set stemRightBeamCount = 1 c^1 \set stemLeftBeamCount = 1 e^3 d e c] |  % 18
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 92.38) (alignment-distances . (10.49)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 89.02) (alignment-distances . (10.49)))
     b'^5[ g^4 d^2 \set stemRightBeamCount = 1 b^1 \set stemLeftBeamCount = 1 d^3 c d b] |  % 19
   \noBreak
     a'^5[ f^4 c^2 \set stemRightBeamCount = 1 a^1 \set stemLeftBeamCount = 1 c^3 b c a] |  % 20
@@ -2921,7 +2921,7 @@ rightXX = \relative c {
   \noBreak
     d'_5[ b_4 f_2 \set stemRightBeamCount = 1 d_1 \set stemLeftBeamCount = 1 f_3 e f d] |  % 24
   \break \noPageBreak
-  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 117.50) (alignment-distances . (9.68)))
+  \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 118.29) (alignment-distances . (9.68)))
     c'_5[ a_4 e_2 \set stemRightBeamCount = 1 c_1 \set stemLeftBeamCount = 1 e_3 d e c] |  % 25
   \noBreak
     b'_5[ g_4 d_2 \set stemRightBeamCount = 1 b_1 \set stemLeftBeamCount = 1 d_3 c d b] |  % 26
