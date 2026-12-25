@@ -3,7 +3,7 @@
 Public-domain sheet music, transcribed from scans into editable LilyPond, so that no piece is lost to
 a scan that is hard to find or hard to read.
 
-**Search and download: https://dutrairs.github.io/Kallimacheia/**
+**Search and download: https://kallimacheia.com/**
 
 Each piece comes as a LilyPond score, a `metadata.json` that says where it comes from, and two PDFs
 engraved by [Euterpes](https://github.com/DutraIRS/Euterpes): one that follows the print page by

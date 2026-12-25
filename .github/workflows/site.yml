@@ -39,7 +39,7 @@ jobs:
           unzip -q release.zip "library/*"
           python site/engrave.py --pack --out .
       - name: Pages
-        run: python site/build_site.py --base-path /Kallimacheia --repo-url "https://github.com/${{ github.repository }}"
+        run: python site/build_site.py --repo-url "https://github.com/${{ github.repository }}"
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

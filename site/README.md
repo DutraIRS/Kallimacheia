@@ -22,19 +22,19 @@ test library instead (every page is labelled as test data):
 ## For publishing
 
     python site/engrave.py
-    python site/build_site.py --files build/files --base-path /Kallimacheia
+    python site/build_site.py --files build/files
 
 `engrave.py` writes each piece's PDF and zip with Euterpes' `euterpes-cli` (give its place with
 `--euterpes` if it is not on the PATH). The links of a contents page need `pypdf` 6.19 and
 `pypdfium2`.
 
 [The workflow](../.github/workflows/site.yml) publishes the site at
-https://dutrairs.github.io/Kallimacheia/ with GitHub Pages: the pages from `main`, the scores and PDFs
+https://kallimacheia.com/ with GitHub Pages: the pages from `main`, the scores and PDFs
 from the zip of the latest release. It runs when the site changes. After publishing a release, start it
 by hand.
 
-- `--base-path`: the URL prefix of the published site. Only `404.html` needs it; every other link is
-  relative.
+- `--base-path`: the URL prefix of the site, if it is not at the root of its domain. Only `404.html`
+  needs it; every other link is relative.
 - `--files DIR`: where the built PDFs and zips are, as `DIR/<path>/<id>.pdf` and `<id>.zip`. By
   default they are looked for beside the score. A piece without them says that no PDF is published.
 - `--repo-url URL`: adds a link to the source repository on the About page. Left out by default.
