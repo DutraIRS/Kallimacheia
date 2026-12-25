@@ -33,6 +33,7 @@ COLUMNS = (
 )  # fmt: skip
 CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 LILYPOND = "https://lilypond.org/"
+EUTERPES = "https://github.com/DutraIRS/Euterpes"
 RATIONAL_WEB = "https://github.com/DutraIRS/Rational-Web"
 
 NAVIGATION = (
@@ -443,6 +444,7 @@ class About(SitePage):
 
     def render(self):
         repository = self.app.repository  # type: ignore[union-attr]
+        sources = joined([h("a", s["label"], href=s["url"]) for s in self.library.scan_sources()])
         return self.frame(
             h1("About this library"),
             para("Kallimacheia holds public-domain sheet music, transcribed from scans into editable "
@@ -452,9 +454,10 @@ class About(SitePage):
                    "under ", h("a", "CC0 1.0", href=CC0), "."),  # fmt: skip
             h2("How to use the files"),
             h("ul",
-              h("li", h("strong", "PDF: "), "print it or play from it. The first follows the printed edition; "
-                "the optimized one sets the same music on A4 with even margins, without the publisher's "
-                "notices. Not every piece has one yet."),
+              h("li", h("strong", "PDF: "), "print it or play from it. One follows the printed edition; "
+                "the other sets the same music on A4 with even margins, without the publisher's "
+                "notices. Where a study shared its printed page with others, the first leaves their places "
+                "empty. Not every piece has both yet."),
               h("li", h("strong", "LilyPond score (.ly): "), "open it in Euterpes, or compile it with ",
                 h("a", "LilyPond", href=LILYPOND), "."),
               h("li", h("strong", "metadata.json: "), "where the piece comes from and what it is."),
@@ -479,9 +482,26 @@ class About(SitePage):
             h2("The name"),
             para("“Callimachus’s [library]”. Callimachus of Cyrene, a scholar at the Library of Alexandria, wrote "
                    "the ", h("em", "Pinakes"), ", a catalogue of Greek writers and their works."),  # fmt: skip
-            [h2("Corrections and additions"),
-             para(h("a", "The source repository", href=repository), " is where mistakes are reported and pieces "
-               "are added.")] if repository else None,  # fmt: skip
+            [h2("How to submit a piece"),
+             para("Pieces are added through ", h("a", "the source repository", href=repository), " on GitHub:"),
+             h("ol",
+               h("li", h("strong", "Find an edition that is free to use. "), "It must have been first published 96 or "
+                 f"more years ago (in {self.year}: {self.year - 96} or earlier)."),
+               h("li", h("strong", "Find a scan of it. "), *(["Scans are accepted from ", *sources, "."] if sources else [])),
+               h("li", h("strong", "Transcribe it from that scan "), "into LilyPond, with ",
+                 h("a", "Euterpes", href=EUTERPES), ". Do not start from another digital edition."),
+               h("li", h("strong", "Describe it in a metadata.json: "), "the title, the composer, the edition and "
+                 "where the scan is."),
+               h("li", h("strong", "Open a pull request "), "with both files. A reviewer compares the score with the "
+                 "scan before it is added."),
+               style=OL),
+             para(h("a", "The contributor’s guide", href=f"{repository}/blob/main/CONTRIBUTING.md"), " explains each "
+               "step: where the files go, what to record and how to check them. What you submit is dedicated to the "
+               "public domain under CC0 1.0."),
+             h2("Corrections"),
+             para("Found a mistake, or not sure whether an edition can be used? ",
+               h("a", "Open an issue", href=f"{repository}/issues"), " and link to the piece or the scan.")]
+            if repository else None,  # fmt: skip
             crumbs=[("Home", "index.html"), ("About", None)],
         )
 
@@ -586,9 +606,18 @@ class PiecePage(SitePage):
             return [self.link(text, f"{base}/{path.name}", download=path.name, style=BUTTON),
                     h("span", f" ({file_size(path)})", style=COUNT)]  # fmt: skip
 
+        if library.is_from_a_book(piece) and library.file(piece, "-optimized.pdf") is not None:
+            pdfs = [
+                download("-optimized.pdf", "Download the PDF (A4, even margins)"),
+                download(".pdf", "Download the PDF as placed on the printed page"),
+            ]
+        else:
+            pdfs = [
+                download(".pdf", "Download the PDF") or "No PDF is published yet.",
+                download("-optimized.pdf", "Download the PDF with optimized layout (A4, even margins)"),
+            ]
         items = [
-            download(".pdf", "Download the PDF") or "No PDF is published yet.",
-            download("-optimized.pdf", "Download the PDF with optimized layout (A4, even margins)"),
+            *pdfs,
             download(".ly", "Download the LilyPond score"),
             download(".zip", "Download all the files (zip)"),
         ]

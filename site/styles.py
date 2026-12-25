@@ -125,8 +125,9 @@ BRAND = Style(display="flex", align="center", justify="center", gap="1.2rem",
               viewport={"mobile": Style(gap="0.8rem")})
 LOGO = Style(height="5rem", width="auto", viewport={"mobile": Style(height="3.8rem")})
 # The five lines under the site's name. Each is a border, not a stripe of a gradient: a browser rounds
-# every border to the same number of screen pixels, so no line comes out thinner than the others.
-STAVE = Style(display="flex", direction="column", justify="between", height="25px", max_width="60rem",
+# every border to the same number of screen pixels, so no line comes out thinner than the others. They are as wide as
+# the page below (SHEET).
+STAVE = Style(display="flex", direction="column", justify="between", height="25px", max_width="52rem",
               margin_top="0.9rem", margin_x="auto", opacity=0.45)
 STAVE_LINE = Style(border_top="1px solid var(--rw-color-gold)")
 SITE_NAME = Style(font_size="2.6rem", line_height=1.1, letter_spacing="0.06em", margin="0",

@@ -135,6 +135,25 @@ class BuiltSite(unittest.TestCase):
         self.assertNotIn("(zip)", without.text)
         self.assertIn(f"{folder}/02/{HANON}02.ly", without.links)
 
+    def test_a_piece_of_a_book_offers_its_a4_pdf_first(self):
+        with tempfile.TemporaryDirectory() as temp:
+            data = fixture.write(Path(temp).resolve() / "data")
+            records = json.loads((data / "catalogue.json").read_text(encoding="utf-8"))
+            study, book = (next(r for r in records if r["id"] == f"{HANON}{n}") for n in ("01", "02"))
+            book["related"] = [{"relation": "contains", "piece": study["id"]}]
+            (data / "catalogue.json").write_text(json.dumps(records), encoding="utf-8")
+            for record in (study, book):
+                for suffix in (".pdf", "-optimized.pdf"):
+                    (data / record["path"] / f"{record['id']}{suffix}").write_bytes(b"%PDF-1.4\n")
+            site = Path(temp) / "site"
+            quietly(data, site, year=2026)
+            pdfs = {r["id"]: [link.rsplit("/", 1)[1] for link in Document(site / "piece" / f"{r['id']}.html").links
+                              if link.startswith("../pieces/") and link.endswith(".pdf")] for r in (study, book)}  # fmt: skip
+            text = Document(site / "piece" / f"{study['id']}.html").text
+        self.assertEqual(pdfs[study["id"]], [f"{study['id']}-optimized.pdf", f"{study['id']}.pdf"])
+        self.assertEqual(pdfs[book["id"]], [f"{book['id']}.pdf", f"{book['id']}-optimized.pdf"])
+        self.assertIn("as placed on the printed page", text)
+
     def test_a_piece_page_says_where_it_comes_from(self):
         document = self.page(f"piece/{DUET}.html")
         for words in ("Zwei Etüden", "Example Press", "1925", "E.P. 1", "Copyright 1925 by Example Press", "1-4",
@@ -204,6 +223,18 @@ class BuiltSite(unittest.TestCase):
         document = self.page("404.html")
         self.assertIn("/Library/index.html", document.links)
         self.assertTrue(any(link.startswith("/Library/_rational/theme.css") for link in document.links))
+
+    def test_about_says_how_to_submit_a_piece(self):
+        repository = "https://example.org/library"
+        with tempfile.TemporaryDirectory() as temp:
+            quietly(self.data, Path(temp) / "site", repository=repository, year=2026)
+            about = Document(Path(temp) / "site" / "about.html")
+        self.assertIn("How to submit a piece", about.text)
+        self.assertIn("in 2026: 1930 or earlier", about.text)
+        self.assertIn("Scans are accepted from Internet Archive", about.text)
+        for link in (repository, f"{repository}/blob/main/CONTRIBUTING.md", f"{repository}/issues"):
+            self.assertIn(link, about.links)
+        self.assertNotIn("How to submit a piece", self.page("about.html").text)  # nowhere to submit it to
 
     def test_test_data_is_labelled(self):
         for name in ("index.html", f"piece/{DUET}.html", "404.html"):

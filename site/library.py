@@ -193,6 +193,10 @@ class Library:
             term_id = replacement
         return term_id
 
+    def scan_sources(self) -> list[Record]:
+        """The only places a scan may come from."""
+        return [term for term in self._terms.get("sources", {}).values() if not term.get("deprecated")]
+
     def term(self, facet: str, term_id: str) -> Record:
         return self._terms.get(facet, {}).get(term_id, {"id": term_id})
 
@@ -324,6 +328,10 @@ class Library:
 
     def related(self, piece: Record) -> list[tuple[str, Record]]:
         return list({(said, other["id"]): (said, other) for said, other in self._related.get(piece["id"], [])}.values())
+
+    def is_from_a_book(self, piece: Record) -> bool:
+        """Whether a book here contains ``piece``: its facsimile then leaves the other pieces' places empty."""
+        return any(said == RELATIONS["contains"][1] for said, _ in self._related.get(piece["id"], []))
 
     def file(self, piece: Record, suffix: str) -> Path | None:
         """``<path>/<id><suffix>`` if it exists: ``.ly``, ``metadata.json`` (suffix ""), ``.pdf``, ``-optimized.pdf``, ``.zip``."""
