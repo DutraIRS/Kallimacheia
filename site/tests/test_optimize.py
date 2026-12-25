@@ -24,6 +24,20 @@ def piece(*places: float, lead: str = "") -> str:
     )
 
 
+def piano(*places: float) -> str:
+    """A piece on two staves: its first staff says where each system stands."""
+    return re.sub(
+        r"study = \{\n(.*?)\}\n\\markup \"Study\"\n\\score .*?\n",
+        lambda m: f"\\score {{ <<\n\\new Staff {{\n{m[1]}}}\n\\new Staff {{ c1 }} >> }}\n",
+        piece(*places).replace("))\n", ") (alignment-distances . (9)))\n"),
+        flags=re.DOTALL,
+    )
+
+
+def heights(text: str) -> list[float]:
+    return [float(at) for at in re.findall(r"Y-offset \. (-?[\d.]+)", text)]
+
+
 class OptimizeTest(unittest.TestCase):
     def test_letter_becomes_a4_without_the_plate_number(self):
         text = optimize(piece(10.0))
@@ -91,8 +105,42 @@ class OptimizeTest(unittest.TestCase):
         header = "  oddHeaderMarkup = \\markup \\fromproperty #'page:page-number-string % printed page number\n"
         text = optimize(piece(10.0).replace("\\paper {\n", "\\paper {\n" + header) + marks + '\\markup "24"\n')
         self.assertIn('\\bold \\column { " " } "Nº 23." }', text)
-        self.assertIn('oddHeaderMarkup = \\markup \\column { " " }\n', text)
+        self.assertIn('oddHeaderMarkup = \\markup \\null\n', text)
         self.assertIn('\\markup "24"', text)
+
+    def test_a_page_header_of_the_number_alone_goes_whole(self):
+        header = (
+            "  evenHeaderMarkup = \\markup \\fill-line { \\bold \\fromproperty #'page:page-number-string \"\" }"
+            " % printed page number\n"
+        )
+        text = optimize(piece(10.0).replace("\\paper {\n", "\\paper {\n" + header))
+        self.assertIn("evenHeaderMarkup = \\markup \\null\n", text)
+
+    def test_piano_systems_from_lower_on_a_page_go_to_the_top(self):
+        text = optimize(piano(87.0, 110.0, 133.5))
+        self.assertEqual(heights(text), [6.0, 29.0, 52.5])
+
+    def test_piano_systems_over_two_printed_pages_keep_the_step_between_them(self):
+        text = optimize(piano(120.0, 142.0, 1.0).replace("\\break", "\\pageBreak"))
+        self.assertEqual(heights(text), [6.0, 28.0, 50.0])
+        self.assertNotIn("pageBreak", text)
+
+    def test_piano_systems_at_the_top_stay(self):
+        self.assertEqual(heights(optimize(piano(4.0, 28.0))), [4.0, 28.0])
+
+    def test_a_title_in_the_middle_of_a_page_goes_to_the_top_with_its_systems(self):
+        title = "  top-markup-spacing.basic-distance = #46.5\n"
+        text = optimize(piano(55.0, 78.0).replace("\\paper {\n", "\\paper {\n" + title))
+        self.assertIn("basic-distance = #1.5\n", text)
+        self.assertEqual(heights(text), [10.0, 33.0])
+
+    def test_the_notes_go_along_with_a_stretched_line(self):
+        line = "\\euterpes-bars \"55.0 110.0\" \\euterpes-places \"10 20 | 60 70\""
+        text = optimize(piano(4.0).replace("c'1", line + " c'1"))
+        bars = [float(at) for at in re.search(r'bars "([^"]*)"', text)[1].split()]
+        places = [float(at) for at in re.search(r'places "([^"]*)"', text)[1].replace("|", "").split()]
+        self.assertGreater(bars[-1], 110.0)
+        self.assertAlmostEqual(places[2] / 60, bars[1] / 110, delta=0.002)
 
     def test_a_mark_without_its_partner_is_an_error(self):
         for mark in ("% facsimile only: begin", "% facsimile only: end", "%{ optimized only:"):

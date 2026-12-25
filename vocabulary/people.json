@@ -55,6 +55,22 @@
    "alt": ["Ph. Gaubert"],
    "born": 1879,
    "died": 1941
+  },
+  {
+   "id": "czerny-carl",
+   "name": "Czerny, Carl, 1791-1857",
+   "label": "Carl Czerny",
+   "alt": ["Karl Czerny", "C. Czerny"],
+   "born": 1791,
+   "died": 1857
+  },
+  {
+   "id": "buonamici-giuseppe",
+   "name": "Buonamici, Giuseppe, 1846-1914",
+   "label": "Giuseppe Buonamici",
+   "alt": ["G. Buonamici"],
+   "born": 1846,
+   "died": 1914
   }
  ]
 }

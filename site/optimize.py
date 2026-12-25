@@ -24,6 +24,9 @@ LETTER = (215.9, 279.4)
 SIDE, ENDS = 15.0, 12.0
 """The least room left at the sides, and at the top and bottom, in millimetres."""
 
+TOP_TITLE, TOP_SYSTEM = 1.5, 6.0
+"""How far below the top margin a piece printed lower on a page begins, in staff spaces: its title, or its music."""
+
 BINDING = 5.0
 """LilyPond's binding-offset for A4, where a file sets none, in millimetres."""
 
@@ -37,7 +40,8 @@ _PLACE = re.compile(
 )
 _SKIP = re.compile(r"\\vspace\s+#(\d+(?:\.\d+)?)")
 _SKIP_BLOCK = re.compile(r"(?m)^\\markup\s+\\vspace\s+#(\d+(?:\.\d+)?)[ \t]*\n")
-_BARS = re.compile(r'(\\euterpes-bars\s+")([\d.\s]+)"')
+_BARS = re.compile(r'(\\euterpes-bars\s+")([\d.\s]+)"(?:(\s*\\euterpes-places\s+")([\d.\s|]+)")?')
+_TITLE = re.compile(r"(top-markup-spacing\.basic-distance = #)(\d+(?:\.\d+)?)")
 _BASIC = re.compile(r"(system-system-spacing(?:\.basic-distance\s*=\s*|\s*=\s*#'\(\(basic-distance \. ))(\d+(?:\.\d+)?)")
 _PLATE = re.compile(r'"(?:[A-Z]\.[A-Z]\.\s?)?\d{4,6}"')
 _HOUSE = re.compile(r'"[A-Z]\.(?:[A-Z]\.?)?"(?=(?:\s*\\(?:fontsize|hspace) #-?[\d.]+)*\s*"\d{4,6}")')  # before its number
@@ -47,6 +51,11 @@ _FACSIMILE_ONLY = re.compile(r"(?ms)^[ \t]*% facsimile only: begin\n.*?^[ \t]*% 
 _OPTIMIZED_ONLY = re.compile(r"(?ms)^[ \t]*%\{ optimized only:\n(.*?)^[ \t]*%\}\n")
 _PAGE_NUMBER = re.compile(r"(?m)^(.*?)[ \t]*% printed page number$")
 _NUMBER = re.compile(r'"\d{1,3}"|\\fromproperty #\'page:page-number-string')
+_ONLY_NUMBER = re.compile(
+    r"(?m)^([ \t]*(?:odd|even)HeaderMarkup = \\markup )"
+    r"(?=.*page-number-string)(?:[^\"\n%]|\"\")*% printed page number$"
+)
+"""A page header of the number alone."""
 _BLANK = '\\column { " " }'
 """Stands where the number stood: Euterpes gives a row with no more than a space in it no height."""
 _LEFT_OPEN = re.compile(r"(?m)^[ \t]*(?:% facsimile only:|%\{ optimized only:).*")
@@ -55,6 +64,7 @@ _LEFT_OPEN = re.compile(r"(?m)^[ \t]*(?:% facsimile only:|%\{ optimized only:).*
 def _own_text(text: str) -> str:
     """The text with the facsimile's own passages out and the optimized edition's in."""
     text = _OPTIMIZED_ONLY.sub(lambda m: m[1], _FACSIMILE_ONLY.sub("", text))
+    text = _ONLY_NUMBER.sub(r"\1\\null", text)
     text = _PAGE_NUMBER.sub(lambda m: _NUMBER.sub(lambda _: _BLANK, m[1]), text)
     if open_mark := _LEFT_OPEN.search(text):
         raise ValueError(f"this mark has no partner: {open_mark[0].strip()}")
@@ -108,7 +118,11 @@ def _even_right(text: str, wide: float) -> str:
         places = [float(place) for place in found[2].split()]
         if not places or not 0.96 * room <= places[-1] < room:
             return found[0]
-        return found[1] + " ".join(f"{place * room / places[-1]:.1f}" for place in places) + '"'
+        more = room / places[-1]
+        text = found[1] + " ".join(f"{place * more:.1f}" for place in places) + '"'
+        if found[3]:  # the notes go along with their bar lines
+            text += found[3] + re.sub(r"[\d.]+", lambda m: f"{float(m[0]) * more:.1f}", found[4]) + '"'
+        return text
 
     return _BARS.sub(stretch, text)
 
@@ -139,6 +153,8 @@ def _to_the_top(text: str) -> str:
     if not 1 <= len(scores) <= 2 or "\\bookpart" in text:
         return text
     head = text[: scores[0].start()]
+    if len(scores) == 1 and not _Y_OFFSET.search(head) and "(alignment-distances . " in text:
+        return _systems_to_the_top(text)
     offset = _Y_OFFSET.search(head)
     bare = not re.search(r"(?m)^\\markup\b", head)
     room = [float(m[1]) for pattern in (_SPACE, _SKIP) for m in pattern.finditer(head)]
@@ -160,6 +176,29 @@ def _to_the_top(text: str) -> str:
     text = _PLACE.sub("", head + text[scores[0].start() :])
     text = re.sub(r"(?m)^([ \t]+)\\pageBreak\b", r"\1\\break", text)  # in the music the line still ends there
     return re.sub(r"\\pageBreak\b", "", text)
+
+
+def _systems_to_the_top(text: str) -> str:
+    """The same for a piece on several staves, where the music itself says at what height each system stands.
+
+    The first system goes to the top, below the title if there is one, and the others follow at
+    their printed distances, also those that stood on the next page.
+    """
+    title = _TITLE.search(text)
+    places = [float(m[2]) for m in _Y_OFFSET.finditer(text)]
+    steps = [b - a for a, b in zip(places, places[1:]) if b > a]
+    lead = 0.0
+    if title and float(title[2]) >= 40:
+        lead = float(title[2]) - TOP_TITLE
+        text = _TITLE.sub(lambda m: f"{m[1]}{TOP_TITLE}", text)
+    elif not title and places[0] > 2 * TOP_SYSTEM:
+        lead = places[0] - TOP_SYSTEM
+    moved = [places[0] - lead]
+    for before, place in zip(places, places[1:]):
+        moved.append(moved[-1] + (place - before if place > before else sum(steps) / len(steps) if steps else 25.0))
+    heights = iter(moved)
+    text = _Y_OFFSET.sub(lambda m: f"{m[1]}{next(heights):.2f}", text)
+    return re.sub(r"\\pageBreak\b", r"\\break", text)
 
 
 def optimize(text: str) -> str:

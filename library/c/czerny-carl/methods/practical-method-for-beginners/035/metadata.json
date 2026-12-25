@@ -1,0 +1,51 @@
+{
+ "id": "czerny-practical-method-for-beginners-035",
+ "title": "No. 35",
+ "work": "Practical Method for Beginners on the Pianoforte",
+ "number": "035",
+ "catalogue_number": "Op. 599 No. 35",
+ "people": [
+  {
+   "id": "czerny-carl",
+   "role": "composer"
+  },
+  {
+   "id": "buonamici-giuseppe",
+   "role": "editor"
+  }
+ ],
+ "form": "etude",
+ "work_form": "method",
+ "instruments": [
+  "piano"
+ ],
+ "period": "romantic",
+ "key": "C major",
+ "time": [
+  "4/4"
+ ],
+ "source": {
+  "edition": "Carl Czerny, Practical Method for Beginners on the Pianoforte, Op. 599, edited, revised and fingered by Giuseppe Buonamici (Schirmer's Library of Musical Classics, Vol. 146)",
+  "publisher": "G. Schirmer, Inc.",
+  "place": "New York",
+  "published": 1893,
+  "plate": "11038",
+  "copyright_notice": "Copyright, 1893, by G. Schirmer, Inc.",
+  "pages": "18"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Erster_Wiener_Lehrmeister_im_Pianoforte-Spiel,_Op.599_(Czerny,_Carl)",
+  "sha256": "5bb506419fce9434468ffe072c92601159f401cc490a188ed65299d1200b978b"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-25",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.3.0"
+ },
+ "notes": "Page 18 of the print, which it shares with Nos. 34 and 36, with the printed fingering. The type face, the curves of the slurs and the slant of the beams are Euterpes' own and differ a little from the print."
+}
