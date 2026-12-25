@@ -17,10 +17,11 @@ from rational import App, Page, h
 
 from library import FACETS, Facet, Library, Person, Record, Work, long_date, plain_number
 from search import PieceSearch
-from styles import (ABOUT, ABOUT_P, BRAND, BUTTON, BYLINE, CODE, COUNT, CRUMBS, CRUMBS_LIST, FILE_ITEM, FILES, FLAG, FOOTER,
-                    LOGO, MASTHEAD, MENU, MENU_LINK, MENU_LINK_HERE, MENU_LIST, NEIGHBOURS, NEIGHBOURS_LIST, NEIGHBOUR_LINK,
-                    OL, P, PIECES, PIECE_ITEM, PIECE_TITLE, SEPARATOR, SHEET, SITE_NAME, SITE_NAME_LINK, SKIP, STAVE, STAVE_LINE,
-                    TABLE, TD, TAGLINE, TEST_DATA, THEME, TH, TILE, TILE_LINK, TILES, UL, WARNING)
+from styles import (ABOUT, ABOUT_P, BRAND, BUTTON, BUTTON_SIZE, BYLINE, CODE, COUNT, CRUMBS, CRUMBS_LIST, FILE_ITEM,
+                    FILES, FLAG, FOOTER, LOGO, MASTHEAD, MENU, MENU_LINK, MENU_LINK_HERE, MENU_LIST, NEIGHBOURS,
+                    NEIGHBOURS_LIST, NEIGHBOUR_LINK, OL, P, PIECES, PIECE_ITEM, PIECE_TITLE, SEPARATOR, SHEET,
+                    SITE_NAME, SITE_NAME_LINK, SKIP, STAVE, STAVE_LINE, TABLE, TD, TAGLINE, TEST_DATA, THEME, TH, TILE,
+                    TILE_LINK, TILES, UL, WARNING)
 from styles import h1, h2, h3, para, list_ol, list_ul  # noqa: F401  (the styled h() wrappers)
 
 NAME = "Kallimacheia"
@@ -454,10 +455,10 @@ class About(SitePage):
                    "under ", h("a", "CC0 1.0", href=CC0), "."),  # fmt: skip
             h2("How to use the files"),
             h("ul",
-              h("li", h("strong", "PDF: "), "print it or play from it. One follows the printed edition; "
-                "the other sets the same music on A4 with even margins, without the publisher's "
-                "notices. Where a study shared its printed page with others, the first leaves their places "
-                "empty. Not every piece has both yet."),
+              h("li", h("strong", "PDF: "), "print it or play from it. The facsimile follows the printed edition "
+                "page by page; where a study shared its page with others, their places are left empty. The "
+                "optimized one sets the same music on A4 with even margins, without the publisher's "
+                "notices. Not every piece has both yet."),
               h("li", h("strong", "LilyPond score (.ly): "), "open it in Euterpes, or compile it with ",
                 h("a", "LilyPond", href=LILYPOND), "."),
               h("li", h("strong", "metadata.json: "), "where the piece comes from and what it is."),
@@ -603,19 +604,17 @@ class PiecePage(SitePage):
             path = library.file(piece, suffix)
             if path is None:
                 return None
-            return [self.link(text, f"{base}/{path.name}", download=path.name, style=BUTTON),
-                    h("span", f" ({file_size(path)})", style=COUNT)]  # fmt: skip
+            return self.link([h("span", text), " ", h("span", file_size(path), style=BUTTON_SIZE)],
+                             f"{base}/{path.name}", download=path.name, style=BUTTON)  # fmt: skip
 
-        if library.is_from_a_book(piece) and library.file(piece, "-optimized.pdf") is not None:
-            pdfs = [
-                download("-optimized.pdf", "Download the PDF (A4, even margins)"),
-                download(".pdf", "Download the PDF as placed on the printed page"),
-            ]
-        else:
-            pdfs = [
-                download(".pdf", "Download the PDF") or "No PDF is published yet.",
-                download("-optimized.pdf", "Download the PDF with optimized layout (A4, even margins)"),
-            ]
+        pdfs = [
+            download(".pdf", "Download the PDF (facsimile)"),
+            download("-optimized.pdf", "Download the PDF (optimized)"),
+        ]
+        if library.is_from_a_book(piece):
+            pdfs.reverse()
+        if not any(pdfs):
+            pdfs = ["No PDF is published yet."]
         items = [
             *pdfs,
             download(".ly", "Download the LilyPond score"),

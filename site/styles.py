@@ -192,12 +192,15 @@ WARNING = Style(background="#fdf0e6", border="1px solid #c98a6a", border_left="6
                 padding_x="0.9rem", padding_y="0.6rem")
 FILES = Style(list_style="none", padding="0")
 FILE_ITEM = Style(margin_y="0.6rem")
-BUTTON = Style(display="inline-block", min_width="17rem", padding_x="1.1rem", padding_y="0.6rem", text_align="center",
+# Every download button is as wide as the next, with the file's size at its right end.
+BUTTON = Style(display="flex", justify="between", align="baseline", gap="1rem", max_width="24rem",
+               padding_x="1.1rem", padding_y="0.6rem",
                color="#fff8e8", raw={"background": "linear-gradient(#7d262e, var(--rw-color-primary-hover))"},
                border=f"1px solid {WINE_DARK}", border_radius="3px", text_decoration="none",
                shadow="0 1px 3px rgb(60 20 20 / 0.3)",
                hover=Style(color="#fff", background=WINE_DARK),
-               viewport={"mobile": Style(display="block", min_width="0")})
+               viewport={"mobile": Style(max_width="none")})
+BUTTON_SIZE = Style(font_size="0.9rem", color="#e2cf9f", raw={"white-space": "nowrap"})
 
 TABLE = Style(width="100%", font_size="1rem", border=f"1px solid {RULE}", raw={"border-collapse": "collapse"})
 TH = Style(width="11rem", font_weight="bold", background=TINT, text_align="left",

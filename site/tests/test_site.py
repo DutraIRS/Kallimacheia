@@ -135,7 +135,7 @@ class BuiltSite(unittest.TestCase):
         self.assertNotIn("(zip)", without.text)
         self.assertIn(f"{folder}/02/{HANON}02.ly", without.links)
 
-    def test_a_piece_of_a_book_offers_its_a4_pdf_first(self):
+    def test_a_piece_of_a_book_offers_its_optimized_pdf_first(self):
         with tempfile.TemporaryDirectory() as temp:
             data = fixture.write(Path(temp).resolve() / "data")
             records = json.loads((data / "catalogue.json").read_text(encoding="utf-8"))
@@ -152,7 +152,7 @@ class BuiltSite(unittest.TestCase):
             text = Document(site / "piece" / f"{study['id']}.html").text
         self.assertEqual(pdfs[study["id"]], [f"{study['id']}-optimized.pdf", f"{study['id']}.pdf"])
         self.assertEqual(pdfs[book["id"]], [f"{book['id']}.pdf", f"{book['id']}-optimized.pdf"])
-        self.assertIn("as placed on the printed page", text)
+        self.assertLess(text.index("Download the PDF (optimized)"), text.index("Download the PDF (facsimile)"))
 
     def test_a_piece_page_says_where_it_comes_from(self):
         document = self.page(f"piece/{DUET}.html")
