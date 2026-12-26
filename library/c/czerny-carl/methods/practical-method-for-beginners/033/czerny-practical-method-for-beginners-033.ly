@@ -65,7 +65,7 @@ euterpes-places =
         <e,^\tweak extra-offset #'(0.5 . -0.7) -2 c,^\tweak extra-offset #'(0.4 . -0.6) -4>-. g,-. <e, c,>2^> |
         } \repeat volta 2 { g,16-\tweak extra-offset #'(0 . -0.5) -5( a, b, c d c b, a, g,2) |
         g,16( a, b, c d c b, a, g,2) |
-        c,16( d, e, f, g, f, e, d, c,2) |
+        c,16^\tweak extra-offset #'(0 . -2.2) -5( d, e, f, g, f, e, d, c,2) |
         c,16( d, e, f, g, f, e, d, c,2) |
         f,,16-\tweak extra-offset #'(0 . -0.9) -5( g,, a,, b,, c, b,, a,, g,, f,,2) |
         f,,16( g,, a,, b,, c, b,, a,, g,, f,,2) |

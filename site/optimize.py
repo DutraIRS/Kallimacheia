@@ -27,6 +27,9 @@ SIDE, ENDS = 15.0, 12.0
 TOP_TITLE, TOP_SYSTEM = 1.5, 6.0
 """How far below the top margin a piece printed lower on a page begins, in staff spaces: its title, or its music."""
 
+UNDER_TITLE, OVER_TURN = 13.0, 3.0
+"""Where the music begins under a heading, and what a page turn adds to the widest step between lines, in staff spaces."""
+
 BINDING = 5.0
 """LilyPond's binding-offset for A4, where a file sets none, in millimetres."""
 
@@ -42,6 +45,7 @@ _SKIP = re.compile(r"\\vspace\s+#(\d+(?:\.\d+)?)")
 _SKIP_BLOCK = re.compile(r"(?m)^\\markup\s+\\vspace\s+#(\d+(?:\.\d+)?)[ \t]*\n")
 _BARS = re.compile(r'(\\euterpes-bars\s+")([\d.\s]+)"(?:(\s*\\euterpes-places\s+")([\d.\s|]+)")?')
 _TITLE = re.compile(r"(top-markup-spacing\.basic-distance = #)(\d+(?:\.\d+)?)")
+_HEADING = re.compile(r"(?m)^\s*title = (?!##f)")
 _BASIC = re.compile(r"(system-system-spacing(?:\.basic-distance\s*=\s*|\s*=\s*#'\(\(basic-distance \. ))(\d+(?:\.\d+)?)")
 _PLATE = re.compile(r'"(?:[A-Z]\.[A-Z]\.\s?)?\d{4,6}"')
 _HOUSE = re.compile(r'"[A-Z]\.(?:[A-Z]\.?)?"(?=(?:\s*\\(?:fontsize|hspace) #-?[\d.]+)*\s*"\d{4,6}")')  # before its number
@@ -182,7 +186,7 @@ def _systems_to_the_top(text: str) -> str:
     """The same for a piece on several staves, where the music itself says at what height each system stands.
 
     The first system goes to the top, below the title if there is one, and the others follow at
-    their printed distances, also those that stood on the next page.
+    their printed distances, also those that stood on the next page. Under a heading they leave it room.
     """
     title = _TITLE.search(text)
     places = [float(m[2]) for m in _Y_OFFSET.finditer(text)]
@@ -193,9 +197,12 @@ def _systems_to_the_top(text: str) -> str:
         text = _TITLE.sub(lambda m: f"{m[1]}{TOP_TITLE}", text)
     elif not title and places[0] > 2 * TOP_SYSTEM:
         lead = places[0] - TOP_SYSTEM
+    if _HEADING.search(text):
+        lead = min(lead, places[0] - UNDER_TITLE)
     moved = [places[0] - lead]
+    turn = max(steps, default=25.0) + OVER_TURN
     for before, place in zip(places, places[1:]):
-        moved.append(moved[-1] + (place - before if place > before else sum(steps) / len(steps) if steps else 25.0))
+        moved.append(moved[-1] + (place - before if place > before else turn))
     heights = iter(moved)
     text = _Y_OFFSET.sub(lambda m: f"{m[1]}{next(heights):.2f}", text)
     return re.sub(r"\\pageBreak\b", r"\\break", text)

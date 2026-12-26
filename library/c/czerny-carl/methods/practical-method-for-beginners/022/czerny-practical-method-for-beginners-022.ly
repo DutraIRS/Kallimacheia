@@ -40,7 +40,7 @@ euterpes-places =
         c'8^1)-.[ e'^2-. g'^3-. c''^5-.] |
         b'-4-. b'-3-\tweak extra-offset #'(0 . 0.4) \staccato c''16-4( b'-\tweak extra-offset #'(0 . -1.1) -3 a'-2 b'-\tweak extra-offset #'(0 . -0.5) -3) |
         c''4^4( g'^1) |
-        g'8^5-. e'16( f' g' f' e' d' |
+        g'8^5-. e'16( f' g' f' e' d'^\tweak extra-offset #'(0 . 2.5) -5 |
         c'-\tweak extra-offset #'(0 . -0.5) -1 d' e'-\tweak extra-offset #'(0 . -0.5) -3 f'-1 g' a' b' c'') |
         g'8-\tweak extra-offset #'(0 . -0.6) -3( f'-2) f'-\tweak extra-offset #'(0 . -0.7) -3( e'-2) |
         d'^\tweak extra-offset #'(0 . -0.7) -1-. g'^\tweak extra-offset #'(0 . -0.6) -4-. g'4^\tweak extra-offset #'(0 . -0.5) -3 |

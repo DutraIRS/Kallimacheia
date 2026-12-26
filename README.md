@@ -67,7 +67,7 @@ Transcribed so far:
 - Hanon, *The Virtuoso Pianist*, Parts 1 to 3: all 60 exercises (G. Schirmer, copyright 1900 and 1911)
 - Wohlfahrt, *Sixty Studies for the Violin*, Op. 45: both books and each study (G. Schirmer, 1905)
 - Taffanel and Gaubert, *Méthode complète de flûte*: Part 1 (Leduc, 1923)
-- Czerny, *Practical Method for Beginners on the Pianoforte*, Op. 599: Nos. 1 to 42 of 100 (G. Schirmer, 1893)
+- Czerny, *Practical Method for Beginners on the Pianoforte*, Op. 599: complete, 100 exercises (G. Schirmer, 1893)
 
 The scores were transcribed with the help of AI, and no person has proofread them in full: expect some
 errors, and please report them. The vocabularies are drafts until reviewed.

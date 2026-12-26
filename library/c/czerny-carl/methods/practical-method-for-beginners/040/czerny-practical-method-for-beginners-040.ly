@@ -36,7 +36,7 @@ euterpes-places =
   <<
     \new PianoStaff \with { instrumentName = \markup \concat { \fontsize #4 "40." \hspace #0.6 } } <<
       \new Staff \with { midiInstrument = "acoustic grand" } \fixed c' {
-        \time 2/4 \clef treble \key f \major \autoBreaksOff \repeat volta 2 { \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.96) (alignment-distances . (10.65))) \euterpes-bars "28.62 47.17 67.52 85.28 104.17" \euterpes-places "13 16.6 19.3 21.8 25.4 | 31.5 35.2 37.9 40.5 43.9 | 50 53.3 57 59.7 62.5 65.2 | 70.3 74.1 78 82.1 | 88.2 91.9 94.4 97.3 100.7" \once \override DynamicLineSpanner.Y-offset = #-4.79 c'8^\tweak extra-offset #'(0 . -0.9) -4(\p f'16-2 a'^\tweak extra-offset #'(0 . -0.9) -4 c''4-5) |
+        \time 2/4 \clef treble \key f \major \autoBreaksOff \repeat volta 2 { \once \override Score.NonMusicalPaperColumn.line-break-system-details = #'((Y-offset . 80.96) (alignment-distances . (10.65))) \euterpes-bars "28.62 47.17 67.52 85.28 104.17" \euterpes-places "13 16.6 19.3 21.8 25.4 | 31.5 35.2 37.9 40.5 43.9 | 50 53.3 57 59.7 62.5 65.2 | 70.3 74.1 78 82.1 | 88.2 91.9 94.4 97.3 100.7" \once \override DynamicLineSpanner.Y-offset = #-4.79 c'8^\tweak extra-offset #'(0 . -0.9) -1(\p f'16-2 a'^\tweak extra-offset #'(0 . -0.9) -4 c''4-5) |
         c'8( f'16 a' c''4) |
         bes'8-\tweak extra-offset #'(0 . 0.5) -3-. bes'-\tweak extra-offset #'(0 . 0.5) -2-\tweak extra-offset #'(0 . 0.4) \staccato c''16^\tweak extra-offset #'(0 . 0.5) -4 bes' a' g'^\tweak extra-offset #'(0 . 0.5) -1 |
         a'8-\tweak extra-offset #'(0 . 0.5) -2-\tweak extra-offset #'(0 . 0.5) \staccato c''^\tweak extra-offset #'(0 . 0.8) -4-\tweak extra-offset #'(0 . 0.7) \staccato f'4-\tweak extra-offset #'(-0.4 . 0.5) -1 |

@@ -120,9 +120,9 @@ class OptimizeTest(unittest.TestCase):
         text = optimize(piano(87.0, 110.0, 133.5))
         self.assertEqual(heights(text), [6.0, 29.0, 52.5])
 
-    def test_piano_systems_over_two_printed_pages_keep_the_step_between_them(self):
+    def test_piano_systems_over_two_printed_pages_stand_a_little_wider_there(self):
         text = optimize(piano(120.0, 142.0, 1.0).replace("\\break", "\\pageBreak"))
-        self.assertEqual(heights(text), [6.0, 28.0, 50.0])
+        self.assertEqual(heights(text), [6.0, 28.0, 53.0])
         self.assertNotIn("pageBreak", text)
 
     def test_piano_systems_at_the_top_stay(self):
@@ -133,6 +133,11 @@ class OptimizeTest(unittest.TestCase):
         text = optimize(piano(55.0, 78.0).replace("\\paper {\n", "\\paper {\n" + title))
         self.assertIn("basic-distance = #1.5\n", text)
         self.assertEqual(heights(text), [10.0, 33.0])
+
+    def test_piano_systems_leave_room_for_a_heading(self):
+        heading = '\\header {\n  title = "Exercises"\n}\n'
+        text = piano(9.0, 32.0)
+        self.assertEqual(heights(optimize(heading + text)), [13.0, 36.0])
 
     def test_the_notes_go_along_with_a_stretched_line(self):
         line = "\\euterpes-bars \"55.0 110.0\" \\euterpes-places \"10 20 | 60 70\""
