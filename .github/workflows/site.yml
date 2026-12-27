@@ -6,6 +6,8 @@ on:
     branches: [main]
     paths: ["site/**", "vocabulary/**", ".github/workflows/site.yml"]
   workflow_dispatch:  # by hand, from the Actions tab: after publishing a release
+  schedule:
+    - cron: "0 6 1 1 *"  # every 1 January: the pages say what is in the public domain that year
 
 permissions:
   contents: read

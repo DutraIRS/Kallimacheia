@@ -34,7 +34,7 @@ COLUMNS = (
 )  # fmt: skip
 CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 LILYPOND = "https://lilypond.org/"
-EUTERPES = "https://github.com/DutraIRS/Euterpes"
+EUTERPES = "https://dutrairs.github.io/Euterpes/"
 RATIONAL_WEB = "https://github.com/DutraIRS/Rational-Web"
 
 NAVIGATION = (
@@ -446,31 +446,31 @@ class About(SitePage):
     def render(self):
         repository = self.app.repository  # type: ignore[union-attr]
         sources = joined([h("a", s["label"], href=s["url"]) for s in self.library.scan_sources()])
+        cutoff = f"(in {self.year}: {self.year - 96} or earlier)"
         return self.frame(
             h1("About this library"),
             para("Kallimacheia holds public-domain sheet music, transcribed from scans into editable "
-                   "LilyPond, so that no piece is lost to a scan that is hard to find or hard to read."),  # fmt: skip
+                   "LilyPond, so that no piece is lost to a scan that is hard to find or read."),  # fmt: skip
             h2("What you may do"),
-            para("Anything. The transcriptions and the records about them are dedicated to the public domain "
+            para("Anything! The transcriptions and the records about them are dedicated to the public domain "
                    "under ", h("a", "CC0 1.0", href=CC0), "."),  # fmt: skip
             h2("How to use the files"),
             h("ul",
               h("li", h("strong", "PDF: "), "print it or play from it. The facsimile follows the printed edition "
-                "page by page; where a study shared its page with others, their places are left empty. The "
-                "optimized one sets the same music on A4 with even margins, without the publisher's "
-                "notices. Not every piece has both yet."),
-              h("li", h("strong", "LilyPond score (.ly): "), "open it in Euterpes, or compile it with ",
+                "page by page. The optimized one sets the same music on A4 with even margins, without the "
+                "publisher's notices."),
+              h("li", h("strong", "LilyPond score (.ly): "), "open it in ",
+                h("a", "Euterpes", href=EUTERPES), ", or compile it with ",
                 h("a", "LilyPond", href=LILYPOND), "."),
-              h("li", h("strong", "metadata.json: "), "where the piece comes from and what it is."),
+              h("li", h("strong", "metadata.json: "), "information about the piece."),
               style=UL),  # fmt: skip
             h2("The rules"),
             h("ol",
               h("li", h("strong", "Public domain in the United States. "), "The edition transcribed was first published "
-                "96 or more years ago (in 2026: 1930 or earlier)."),
+                f"96 or more years ago {cutoff}."),
               h("li", h("strong", "Public-domain scans. "), "Scans come only from sources that say they may be "
                 "reused. Each piece links to its scan and records the file’s SHA-256; the scans are not stored "
                 "here."),
-              h("li", h("strong", "From the scan only. "), "Never copied from another digital edition."),
               h("li", h("strong", "A warning where copyright lasts longer. "), "Some countries, such as Brazil and "
                 "those of the EU, protect works until 70 years after the author’s death. Pieces still protected "
                 "there say so."),
@@ -478,19 +478,18 @@ class About(SitePage):
             h2("Checking"),
             para("A transcription is meant to be compared with its scan by someone other than its transcriber. "
                    "Each piece’s page says whether that has happened."),  # fmt: skip
-            para("The scores published so far were transcribed with the help of AI, and no person has proofread "
-                   "them in full: expect some errors, and please report them."),  # fmt: skip
             h2("The name"),
-            para("“Callimachus’s [library]”. Callimachus of Cyrene, a scholar at the Library of Alexandria, wrote "
-                   "the ", h("em", "Pinakes"), ", a catalogue of Greek writers and their works."),  # fmt: skip
+            para("Kallimacheia means “Callimachus’s [library]”. Callimachus of Cyrene was a scholar at the Library of "
+                   "Alexandria. He wrote the ", h("em", "Pinakes"), ", a catalogue of Greek "
+                   "writers and their works."),  # fmt: skip
             [h2("How to submit a piece"),
              para("Pieces are added through ", h("a", "the source repository", href=repository), " on GitHub:"),
              h("ol",
                h("li", h("strong", "Find an edition that is free to use. "), "It must have been first published 96 or "
-                 f"more years ago (in {self.year}: {self.year - 96} or earlier)."),
+                 f"more years ago {cutoff}."),
                h("li", h("strong", "Find a scan of it. "), *(["Scans are accepted from ", *sources, "."] if sources else [])),
                h("li", h("strong", "Transcribe it from that scan "), "into LilyPond, with ",
-                 h("a", "Euterpes", href=EUTERPES), ". Do not start from another digital edition."),
+                 h("a", "Euterpes", href=EUTERPES), "."),
                h("li", h("strong", "Describe it in a metadata.json: "), "the title, the composer, the edition and "
                  "where the scan is."),
                h("li", h("strong", "Open a pull request "), "with both files. A reviewer compares the score with the "

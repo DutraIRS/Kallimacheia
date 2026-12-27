@@ -15,8 +15,7 @@ checked against that scan by someone other than its transcriber.
 3. **Record the scan:** the source it comes from (its id in `vocabulary/sources.json`), the page
    where it is published, and the SHA-256 of the exact file used
    (`certutil -hashfile file.pdf SHA256` on Windows, `sha256sum file.pdf` elsewhere).
-4. **Transcribe it with Euterpes, from the scan only.** Never start from another digital edition
-   (MuseScore, OpenSheets…): its engraving may belong to someone else.
+4. **Transcribe it with Euterpes.**
 5. **File it** under `library/`, as `<id>.ly` beside `metadata.json`.
 6. **Check it:** `python -m unittest discover -s site/tests -v` builds the library and runs every
    rule the site applies.

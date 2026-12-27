@@ -227,10 +227,10 @@ class BuiltSite(unittest.TestCase):
     def test_about_says_how_to_submit_a_piece(self):
         repository = "https://example.org/library"
         with tempfile.TemporaryDirectory() as temp:
-            quietly(self.data, Path(temp) / "site", repository=repository, year=2026)
+            quietly(self.data, Path(temp) / "site", repository=repository, year=2030)
             about = Document(Path(temp) / "site" / "about.html")
         self.assertIn("How to submit a piece", about.text)
-        self.assertIn("in 2026: 1930 or earlier", about.text)
+        self.assertEqual(about.text.count("in 2030: 1934 or earlier"), 2)  # the rule and the first step
         self.assertIn("Scans are accepted from Internet Archive", about.text)
         for link in (repository, f"{repository}/blob/main/CONTRIBUTING.md", f"{repository}/issues"):
             self.assertIn(link, about.links)

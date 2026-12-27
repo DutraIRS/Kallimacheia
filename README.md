@@ -20,10 +20,9 @@ Alexandria, wrote the *Pinakes*, a catalogue of Greek writers and their works.
    scanned may be a later printing, if it adds no music or words of its own.
 2. **Public-domain scans.** Scans come only from sources that say they may be reused.
    `metadata.json` links the scan and records its SHA-256; the scan itself is not stored here.
-3. **From the scan only.** Never copied from another digital edition.
-4. **A warning where copyright lasts longer.** Pieces still protected where copyright lasts 70 years
+3. **A warning where copyright lasts longer.** Pieces still protected where copyright lasts 70 years
    after death (Brazil, the EU and others) say so in the catalogue.
-5. **Free for anyone.** Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
+4. **Free for anyone.** Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 Text in a score stays as printed, in whatever language it is. Anyone can translate it in the `.ly`
 and engrave the piece again.
