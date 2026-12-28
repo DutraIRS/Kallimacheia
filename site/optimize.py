@@ -47,7 +47,7 @@ _BARS = re.compile(r'(\\euterpes-bars\s+")([\d.\s]+)"(?:(\s*\\euterpes-places\s+
 _TITLE = re.compile(r"(top-markup-spacing\.basic-distance = #)(\d+(?:\.\d+)?)")
 _HEADING = re.compile(r"(?m)^\s*title = (?!##f)")
 _BASIC = re.compile(r"(system-system-spacing(?:\.basic-distance\s*=\s*|\s*=\s*#'\(\(basic-distance \. ))(\d+(?:\.\d+)?)")
-_PLATE = re.compile(r'"(?:[A-Z]\.[A-Z]\.\s?)?\d{4,6}"')
+_PLATE = re.compile(r'"(?:[A-Z]\.\s?[A-Z]\.\s?)?\d{4,6}"')
 _HOUSE = re.compile(r'"[A-Z]\.(?:[A-Z]\.?)?"(?=(?:\s*\\(?:fontsize|hspace) #-?[\d.]+)*\s*"\d{4,6}")')  # before its number
 _NOTICE = re.compile(r'"[^"]*(?:Copyright|Printed in)[^"]*"')
 

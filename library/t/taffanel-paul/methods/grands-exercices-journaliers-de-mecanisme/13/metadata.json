@@ -1,0 +1,54 @@
+{
+ "id": "taffanel-gaubert-grands-exercices-journaliers-de-mecanisme-13",
+ "title": "No. 13 (broken arpeggios)",
+ "original_title": "E. J. 13 — Arpèges brisés",
+ "work": "17 grands exercices journaliers de mécanisme",
+ "number": "13",
+ "people": [
+  {
+   "id": "taffanel-paul",
+   "role": "composer"
+  },
+  {
+   "id": "gaubert-philippe",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "flute"
+ ],
+ "time": [
+  "12/8"
+ ],
+ "source": {
+  "edition": "Taffanel et Gaubert, Méthode complète de flûte en huit parties, Quatrième partie",
+  "publisher": "Alphonse Leduc",
+  "place": "Paris",
+  "published": 1923,
+  "plate": "A.L. 16588",
+  "copyright_notice": "Copyright by Alphonse Leduc et Cie, 1923",
+  "pages": "128-129"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Complete_Flute_Method_(Taffanel,_Paul)",
+  "sha256": "8deaf7700457340cb6320ce80b3502a235d5c9e694fe3213a5ee4c8b825a7c6d"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-28",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "daily exercises",
+  "exercices journaliers",
+  "E. J.",
+  "méthode complète de flûte"
+ ],
+ "notes": "Pages 128 to 129 of the print, in Part 4 of the Méthode complète de flûte. The scan cuts off the last bar lines of some lines on page 128; they are supplied. The type face, the curves of the slurs and the slant of the beams are Euterpes' own and differ a little from the print. Library stamps are left out. The .ly places its lines and notes with Euterpes' own commands; LilyPond compiles it but lays the page out in its own way."
+}
