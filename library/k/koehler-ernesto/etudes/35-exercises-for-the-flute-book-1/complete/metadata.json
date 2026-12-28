@@ -1,0 +1,109 @@
+{
+ "id": "koehler-35-exercises-for-the-flute-book-1-complete",
+ "title": "Complete (Nos. 1 to 15)",
+ "original_title": "15 Easy Exercises for the Flute",
+ "work": "35 Exercises for the Flute, Book I",
+ "catalogue_number": "Op. 33, Book I",
+ "people": [
+  {
+   "id": "koehler-ernesto",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "flute"
+ ],
+ "period": "romantic",
+ "source": {
+  "edition": "E. Koehler, Op. 33, Exercises for the Flute, Book I",
+  "publisher": "Carl Fischer",
+  "place": "New York",
+  "published": 1905,
+  "plate": "9088",
+  "copyright_notice": "Published MCMV by Carl Fischer New York.",
+  "pages": "2-16"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Der_Fortschritt_im_Fl%C3%B6tenspiel,_Op.33_(K%C3%B6hler,_Ernesto)",
+  "sha256": "4939f26297ab4ca79da3eea618bdda5ed9e30ebb4c69ecc42b1842b07fca1033"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-28",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "related": [
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-01"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-02"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-03"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-04"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-05"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-06"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-07"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-08"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-09"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-10"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-11"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-12"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-13"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-14"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-1-15"
+  }
+ ],
+ "tags": [
+  "flute studies",
+  "Der Fortschritt im Flötenspiel",
+  "Progress in Flute Playing"
+ ],
+ "notes": "The cover, the title page and exercises 1 to 15, each of which is also a piece of its own here. The copy scanned is a later printing of the edition of 1905: its cover, with the price, is not from that year. Every line of words on the front pages stands where the scan has it; the ornamental border is plain lines, the publisher's emblem, library labels and handwriting are left out, and the letters are not the print's. The optimized edition has a title page without the publisher, a list of the exercises with links, and each exercise on pages of its own. The .ly file holds the front pages only; the zip has the exercises' files too."
+}

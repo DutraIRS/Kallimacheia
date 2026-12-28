@@ -1,0 +1,52 @@
+{
+ "id": "koehler-35-exercises-for-the-flute-book-3-04",
+ "title": "No. 4",
+ "work": "35 Exercises for the Flute, Book III",
+ "number": "04",
+ "catalogue_number": "Op. 33, Book III, No. 4",
+ "people": [
+  {
+   "id": "koehler-ernesto",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "flute"
+ ],
+ "period": "romantic",
+ "key": "D major",
+ "time": [
+  "4/4"
+ ],
+ "tempo": "Moderato",
+ "source": {
+  "edition": "E. Koehler, Op. 33, Exercises for the Flute, Book III",
+  "publisher": "Carl Fischer",
+  "place": "New York",
+  "published": 1905,
+  "plate": "9090",
+  "copyright_notice": "Published MCMV by Carl Fischer New York.",
+  "pages": "10-11"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Der_Fortschritt_im_Fl%C3%B6tenspiel,_Op.33_(K%C3%B6hler,_Ernesto)",
+  "sha256": "ea28d18fd6bd5b8a948da981df10127b9a74cf19d06a648fc57ada575053958d"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-28",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "flute studies",
+  "Der Fortschritt im Flötenspiel",
+  "Progress in Flute Playing"
+ ],
+ "notes": "Pages 10 and 11 of the print. In lines 9 and 10 seven quarters hold nine thirty-seconds each, as printed. A natural the print forgot in line 21, and the last bar line of line 12, are shown in the optimized edition only. The slant of the hairpins, the curves of the slurs and the type face are Euterpes' own and differ a little from the print. Breath marks and other signs written in by hand are left out. The .ly places its lines and notes with Euterpes' own commands; LilyPond compiles it but lays the page out in its own way."
+}

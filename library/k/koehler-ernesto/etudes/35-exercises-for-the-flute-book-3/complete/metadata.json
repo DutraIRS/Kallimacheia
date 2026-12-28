@@ -1,0 +1,81 @@
+{
+ "id": "koehler-35-exercises-for-the-flute-book-3-complete",
+ "title": "Complete (Nos. 1 to 8)",
+ "original_title": "8 Difficult Exercises for the Flute",
+ "work": "35 Exercises for the Flute, Book III",
+ "catalogue_number": "Op. 33, Book III",
+ "people": [
+  {
+   "id": "koehler-ernesto",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "flute"
+ ],
+ "period": "romantic",
+ "source": {
+  "edition": "E. Koehler, Op. 33, Exercises for the Flute, Book III",
+  "publisher": "Carl Fischer",
+  "place": "New York",
+  "published": 1905,
+  "plate": "9090",
+  "copyright_notice": "Published MCMV by Carl Fischer New York.",
+  "pages": "3-19"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Der_Fortschritt_im_Fl%C3%B6tenspiel,_Op.33_(K%C3%B6hler,_Ernesto)",
+  "sha256": "ea28d18fd6bd5b8a948da981df10127b9a74cf19d06a648fc57ada575053958d"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-28",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "related": [
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-01"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-02"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-03"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-04"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-05"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-06"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-07"
+  },
+  {
+   "relation": "contains",
+   "piece": "koehler-35-exercises-for-the-flute-book-3-08"
+  }
+ ],
+ "tags": [
+  "flute studies",
+  "Der Fortschritt im Flötenspiel",
+  "Progress in Flute Playing"
+ ],
+ "notes": "The cover, the title page and exercises 1 to 8, each of which is also a piece of its own here. The copy scanned is a later printing of the edition of 1905: its cover, with the price, is not from that year. The advertisements at the end are left out. Every line of words on the front pages stands where the scan has it; the ornamental border is plain lines, the publisher's emblem, library labels and handwriting are left out, and the letters are not the print's. The optimized edition has a title page without the publisher, a list of the exercises with links, and each exercise on pages of its own. The .ly file holds the front pages only; the zip has the exercises' files too."
+}

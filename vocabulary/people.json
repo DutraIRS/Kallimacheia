@@ -71,6 +71,14 @@
    "alt": ["G. Buonamici"],
    "born": 1846,
    "died": 1914
+  },
+  {
+   "id": "koehler-ernesto",
+   "name": "Köhler, Ernesto, 1849-1907",
+   "label": "Ernesto Köhler",
+   "alt": ["Ernesto Koehler", "Ernesto Kohler", "E. Koehler", "E. Köhler"],
+   "born": 1849,
+   "died": 1907
   }
  ]
 }

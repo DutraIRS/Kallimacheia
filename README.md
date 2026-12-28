@@ -67,6 +67,7 @@ Transcribed so far:
 - Wohlfahrt, *Sixty Studies for the Violin*, Op. 45: both books and each study (G. Schirmer, 1905)
 - Taffanel and Gaubert, *Méthode complète de flûte*: Part 1, and Part 4, the 17 daily exercises (Leduc, 1923)
 - Czerny, *Practical Method for Beginners on the Pianoforte*, Op. 599: complete, 100 exercises (G. Schirmer, 1893)
+- Ernesto Köhler, *35 Exercises for the Flute*, Op. 33: the three books and each exercise (Carl Fischer, 1905)
 
 The scores were transcribed with the help of AI, and no person has proofread them in full: expect some
 errors, and please report them. The vocabularies are drafts until reviewed.
@@ -74,7 +75,8 @@ errors, and please report them. The vocabularies are drafts until reviewed.
 The PDFs are under [Releases](https://github.com/DutraIRS/Kallimacheia/releases). Known differences
 from the print, all from the engraver: in Taffanel and Gaubert's duets the second flute's staff is
 drawn as large as the first one's, and beams, slurs and fingerings may lie a little higher or lower.
-The PDFs of Czerny and of Taffanel and Gaubert's daily exercises were made with a newer Euterpes, with
-corrections that are not in its repository yet, so the commit named in the workflow does not reproduce them.
+The PDFs of Czerny, of Köhler and of Taffanel and Gaubert's daily exercises were made with a newer
+Euterpes, with corrections that are not in its repository yet, so the commit named in the workflow does
+not reproduce them.
 
 To add a piece, see [CONTRIBUTING.md](CONTRIBUTING.md).

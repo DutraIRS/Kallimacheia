@@ -50,7 +50,8 @@ class OptimizeTest(unittest.TestCase):
         text = optimize(piece(10.0) + imprint)
         self.assertNotIn("A.L.", text)
         self.assertNotIn("16588", text)
-        self.assertIn('\\bold ""', optimize(piece(10.0) + '\\markup \\bold "A. L. 16588"\n'))
+        for plate in ("A. L. 16588", "9088_15"):
+            self.assertIn('\\bold ""', optimize(piece(10.0) + f'\\markup \\bold "{plate}"\n'))
 
     def test_a_piece_from_lower_on_a_page_moves_up_with_its_lines(self):
         text = optimize(piece(72.0, 84.0, lead='\\euterpes-space "70"\n'))

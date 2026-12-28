@@ -1,0 +1,52 @@
+{
+ "id": "koehler-35-exercises-for-the-flute-book-2-02",
+ "title": "No. 2",
+ "work": "35 Exercises for the Flute, Book II",
+ "number": "02",
+ "catalogue_number": "Op. 33, Book II, No. 2",
+ "people": [
+  {
+   "id": "koehler-ernesto",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "flute"
+ ],
+ "period": "romantic",
+ "key": "A major",
+ "time": [
+  "4/4"
+ ],
+ "tempo": "Allegro moderato",
+ "source": {
+  "edition": "E. Koehler, Op. 33, Exercises for the Flute, Book II",
+  "publisher": "Carl Fischer",
+  "place": "New York",
+  "published": 1905,
+  "plate": "9089",
+  "copyright_notice": "Published MCMV by Carl Fischer New York.",
+  "pages": "3"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Der_Fortschritt_im_Fl%C3%B6tenspiel,_Op.33_(K%C3%B6hler,_Ernesto)",
+  "sha256": "90b716d40438e1f773bbd434d8be0cc72867255c30b2122cc14c070465a95f84"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-28",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "flute studies",
+  "Der Fortschritt im Flötenspiel",
+  "Progress in Flute Playing"
+ ],
+ "notes": "Page 3 of the print. The slant of the hairpins, the curves of the slurs and the type face are Euterpes' own and differ a little from the print. Breath marks and other signs written in by hand are left out. The .ly places its lines and notes with Euterpes' own commands; LilyPond compiles it but lays the page out in its own way."
+}
