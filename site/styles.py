@@ -106,6 +106,7 @@ H2 = Style(font_size="1.4rem", font_weight="normal", line_height=1.2, color=HEAD
 H3 = Style(font_size="1.15rem", font_weight="normal", line_height=1.2, color=HEAD_COLOR,
            margin_top="1.5rem", margin_bottom="0.5rem", letter_spacing="0.04em",
            raw={"font-variant": "small-caps"})  # fmt: skip
+PAGE = Style(overflow_y="scroll")  # always a scrollbar: a search that shortens the page must not move it sideways
 P = Style(margin_y="0.6rem")
 UL = Style(padding_left="1.4rem", margin_y="0.6rem")
 OL = UL

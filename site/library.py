@@ -83,6 +83,13 @@ def plain_number(number: str) -> str:
     return number.lstrip("0") or number
 
 
+def full_name(piece: Record) -> str:
+    """What to search for: the work, its catalogue number, the piece ("Sixty Studies for the Violin, Op. 45, No. 5")."""
+    number = re.split(r",| No\.", piece.get("catalogue_number") or "")[0]  # the piece's own number is in its title
+    title = piece["title"] if piece["title"] != piece["work"] else ""
+    return ", ".join(part for part in (piece["work"], number, title) if part)
+
+
 def long_date(value: str) -> str:
     """``2026-12-09`` as "9 December 2026"; anything else as it is."""
     try:

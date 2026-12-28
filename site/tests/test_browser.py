@@ -199,7 +199,7 @@ class InABrowser(unittest.TestCase):
         page = self.open("index.html", java_script_enabled=False, **PHONE)
         page.get_by_role("link", name="All pieces").first.click()
         page.get_by_role("link", name="Exercise No. 20").click()
-        self.assertEqual(page.locator("h1").inner_text(), "Exercise No. 20")
+        self.assertEqual(page.locator("h1").inner_text(), "The Virtuoso Pianist, Exercise No. 20")
 
     def test_a_wrong_address_gets_a_styled_page_with_working_links(self):
         page = self.open("piece/no-such-piece.html")

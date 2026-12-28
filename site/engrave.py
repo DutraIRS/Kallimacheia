@@ -8,6 +8,7 @@
 Each piece gets ``<path>/<id>.pdf``, Euterpes' own export of its score, ``<path>/<id>-optimized.pdf``,
 the same music on A4 with even margins (see ``optimize.py``) and a contents page one can click
 (see ``contents.py``). A book is put together from the pieces it contains (see ``books.py``).
+Both PDFs say in their properties what they are and whose; search engines show that as the title.
 ``<path>/<id>.zip`` holds the score, both PDFs, ``metadata.json`` and any pictures the score names.
 A score in which Euterpes reports a problem is not engraved: an older Euterpes than the score needs
 would otherwise set it wrongly without a word.
@@ -30,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from books import BookError, bind_facsimile, bind_optimized, contained  # noqa: E402
 from contents import ContentsError, link_contents  # noqa: E402
-from library import Library, LibraryError, load  # noqa: E402
+from library import Library, LibraryError, full_name, load  # noqa: E402
 from optimize import optimize  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
@@ -93,12 +94,28 @@ def bind(library: Library, piece: dict, out: Path, command: Sequence[str]) -> No
         raise EngraveError(str(error)) from error
 
 
+def name_pdf(pdf: Path, title: str, author: str) -> None:
+    """Write the title and the author into a PDF's properties; one that has them already is left alone."""
+    from pypdf import PdfReader, PdfWriter
+
+    names = {"/Title": title, "/Author": author}
+    said = PdfReader(pdf).metadata or {}
+    if all(said.get(key) == value for key, value in names.items()):
+        return
+    writer = PdfWriter(clone_from=pdf)
+    writer.add_metadata(names)
+    writer.xmp_metadata = None  # a second copy of the properties, with the file's name for a title
+    writer.write(pdf)
+
+
 def pack(library: Library, piece: dict, out: Path) -> None:
-    """Write the zip of one piece, from its two PDFs in ``out`` and its files in the library."""
+    """Name the two PDFs of one piece in ``out`` and write its zip, with its files in the library."""
     score, book = library.file(piece, ".ly"), out / piece["path"] / piece["id"]
     pdf, optimized = Path(f"{book}.pdf"), Path(f"{book}-optimized.pdf")
     if score is None or not pdf.is_file() or not optimized.is_file():
         raise EngraveError("its score or a PDF of it is missing")
+    name_pdf(pdf, f"{full_name(piece)} (facsimile)", library.byline(piece))
+    name_pdf(optimized, full_name(piece), library.byline(piece))
     parts = [library.file(library.pieces[part], ".ly") for part in contained(piece)]
     pictures = sorted(score.parent.glob("*.png"))  # the score names them, so it needs them
     with zipfile.ZipFile(f"{book}.zip", "w", zipfile.ZIP_DEFLATED) as archive:

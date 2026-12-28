@@ -8,6 +8,7 @@ from __future__ import annotations
 import contextlib
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -20,7 +21,7 @@ sys.path[:0] = [str(HERE), str(HERE.parent)]
 
 import fixture  # noqa: E402
 from build_site import BuildError, build  # noqa: E402
-from library import _REQUIRED, LibraryError, load, long_date  # noqa: E402
+from library import _REQUIRED, LibraryError, full_name, load, long_date  # noqa: E402
 from search import fold, matches  # noqa: E402
 
 DUET = "testperson-etude-for-two-testers"
@@ -235,6 +236,44 @@ class BuiltSite(unittest.TestCase):
         for link in (repository, f"{repository}/blob/main/CONTRIBUTING.md", f"{repository}/issues"):
             self.assertIn(link, about.links)
         self.assertNotIn("How to submit a piece", self.page("about.html").text)  # nowhere to submit it to
+
+    def test_search_engines_are_told_of_every_page_and_pdf(self):
+        address = "https://scores.example"
+        with tempfile.TemporaryDirectory() as temp:
+            site = Path(temp) / "site"
+            quietly(self.data, site, site_url=address, year=2026)
+            robots, sitemap = ((site / name).read_text(encoding="utf-8") for name in ("robots.txt", "sitemap.xml"))
+            page = (site / "piece" / f"{HANON}01.html").read_text(encoding="utf-8")
+            home = (site / "index.html").read_text(encoding="utf-8")
+            listed = re.findall(r"<loc>(.*?)</loc>", sitemap)
+            for url in listed:
+                path = unquote(url.removeprefix(f"{address}/")) or "index.html"
+                self.assertTrue((site / path).is_file(), url)
+            pages = {path.relative_to(site).as_posix() for path in site.rglob("*.html")}
+        self.assertEqual(len(listed), len(set(listed)))
+        self.assertEqual(sum(url.endswith(".pdf") for url in listed), 1)
+        self.assertEqual(len(listed), len(pages - {"404.html"}) + 1)
+        self.assertIn(f"Sitemap: {address}/sitemap.xml", robots)
+        self.assertIn(f'<link rel="canonical" href="{address}/">', home)
+        self.assertIn(f'<link rel="canonical" href="{address}/piece/{HANON}01.html">', page)
+        data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page)[1])
+        self.assertEqual((data["@type"], data["name"]), ("SheetMusic", "The Virtuoso Pianist, Exercise No. 1"))
+        self.assertEqual(data["author"][0]["name"], "Charles-Louis Hanon")
+        self.assertIn(data["encoding"][0]["contentUrl"], listed)
+        self.assertFalse((self.site / "sitemap.xml").exists())  # nor a word of it where no address is given
+        self.assertNotIn("canonical", self.page("index.html").source)
+
+    def test_a_piece_is_called_by_its_work_and_number(self):
+        for work, title, number, name in (
+            ("Studies", "No. 5", "Op. 45 No. 5", "Studies, Op. 45, No. 5"),
+            ("Exercises, Book II", "No. 8", "Op. 33, Book II, No. 8", "Exercises, Book II, Op. 33, No. 8"),
+            ("Concerto", "Concerto", "RV 428", "Concerto, RV 428"),
+            ("Method", "Part 1", None, "Method, Part 1"),
+        ):
+            with self.subTest(name):
+                self.assertEqual(full_name({"work": work, "title": title, "catalogue_number": number}), name)
+        source = self.page(f"piece/{DUET}.html").source
+        self.assertIn("<title>Étude for Two Testers, Op. 1 – ", source)
 
     def test_test_data_is_labelled(self):
         for name in ("index.html", f"piece/{DUET}.html", "404.html"):

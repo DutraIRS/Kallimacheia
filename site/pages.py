@@ -14,17 +14,19 @@ from typing import Any, ClassVar
 from urllib.parse import quote
 
 from rational import App, Page, h
+from rational.seo import Seo, structured
 
-from library import FACETS, Facet, Library, Person, Record, Work, long_date, plain_number
+from library import FACETS, Facet, Library, Person, Record, Work, full_name, long_date, plain_number
 from search import PieceSearch
 from styles import (ABOUT, ABOUT_P, BRAND, BUTTON, BUTTON_SIZE, BYLINE, CODE, COUNT, CRUMBS, CRUMBS_LIST, FILE_ITEM,
                     FILES, FLAG, FOOTER, LOGO, MASTHEAD, MENU, MENU_LINK, MENU_LINK_HERE, MENU_LIST, NEIGHBOURS,
-                    NEIGHBOURS_LIST, NEIGHBOUR_LINK, OL, P, PIECES, PIECE_ITEM, PIECE_TITLE, SEPARATOR, SHEET,
+                    NEIGHBOURS_LIST, NEIGHBOUR_LINK, OL, P, PAGE, PIECES, PIECE_ITEM, PIECE_TITLE, SEPARATOR, SHEET,
                     SITE_NAME, SITE_NAME_LINK, SKIP, STAVE, STAVE_LINE, TABLE, TD, TAGLINE, TEST_DATA, THEME, TH, TILE,
                     TILE_LINK, TILES, UL, WARNING)
 from styles import h1, h2, h3, para, list_ol, list_ul  # noqa: F401  (the styled h() wrappers)
 
 NAME = "Kallimacheia"
+OFFER = "free sheet music (PDF)"
 CATALOGUE = "catalogue.json"
 # The fields of a catalogue record that go into catalogue.json as they are.
 COLUMNS = (
@@ -48,6 +50,11 @@ NAVIGATION = (
 
 def count(n: int, one: str = "piece", many: str | None = None) -> str:
     return f"{n} {one}" if n == 1 else f"{n} {many or one + 's'}"
+
+
+def titled(*parts: str) -> str:
+    """A page's title: what it holds first, the site's name last."""
+    return " – ".join((*parts, NAME))
 
 
 def joined(items: list[Any]) -> list[Any]:
@@ -229,6 +236,16 @@ def where(piece: Record) -> str:
     return f"{piece['work']}, no. {number}" if number else piece["work"]
 
 
+def address(library: Library, piece: Record, suffix: str) -> str | None:
+    """Where a piece's file is, from the site's root; ``None`` if there is none (see ``Library.file``)."""
+    path = library.file(piece, suffix)
+    return None if path is None else quote(f"{piece['path'].strip('/')}/{path.name}")
+
+
+def pdf_addresses(library: Library, piece: Record) -> list[str]:
+    return [found for suffix in (".pdf", "-optimized.pdf") if (found := address(library, piece, suffix))]
+
+
 def catalogue(library: Library) -> list[dict[str, Any]]:
     """The table of ``catalogue.json``: one row per piece, every row with the same columns.
 
@@ -237,11 +254,6 @@ def catalogue(library: Library) -> list[dict[str, Any]]:
     """
     rows = []
     for piece in library.ordered:
-
-        def address(suffix: str) -> str | None:
-            path = library.file(piece, suffix)
-            return None if path is None else quote(f"{piece['path'].strip('/')}/{path.name}")
-
         rows.append(
             {
                 "id": piece["id"],
@@ -250,9 +262,9 @@ def catalogue(library: Library) -> list[dict[str, Any]]:
                 "context": where(piece),
                 "reviewed": bool(piece.get("transcription_reviewed_by")),
                 "page": f"piece/{piece['id']}.html",
-                "metadata": address(""),
-                "ly": address(".ly"),
-                "pdf": address(".pdf"),
+                "metadata": address(library, piece, ""),
+                "ly": address(library, piece, ".ly"),
+                "pdf": address(library, piece, ".pdf"),
                 "search": library.search_text(piece),
             }
         )
@@ -263,9 +275,13 @@ def catalogue(library: Library) -> list[dict[str, Any]]:
 
 
 class Home(SitePage):
-    title = f"{NAME}: public-domain sheet music in LilyPond"
-    description = "Public-domain sheet music, transcribed from scans into editable LilyPond. Free for anyone."
+    title = f"{NAME}: free public-domain sheet music (PDF and LilyPond)"
+    description = "Free public-domain sheet music to print or edit: PDFs and LilyPond scores, transcribed from scans."
     current = "index.html"
+
+    def mount(self):
+        if self.app.seo:
+            self.structured_data = structured("WebSite", name=NAME, url=self.app.seo.absolute("/"))
 
     def render(self):
         library = self.library
@@ -314,8 +330,8 @@ class Home(SitePage):
 
 
 class AllPieces(SitePage):
-    title = f"All pieces – {NAME}"
-    description = "Every piece in the library, by composer and work."
+    title = titled("All pieces", OFFER)
+    description = "Every piece in the library, by composer and work: free public-domain sheet music, PDF and LilyPond."
     current = "pieces.html"
 
     def render(self):
@@ -333,9 +349,12 @@ class AllPieces(SitePage):
 
 
 class Composers(SitePage):
-    title = f"Composers – {NAME}"
-    description = "The composers whose music is in the library."
+    title = titled("Composers", OFFER)
     current = "composers.html"
+
+    def mount(self):
+        names = ", ".join(person.label for person in self.library.composers())
+        self.description = f"Free public-domain sheet music by composer: {names}."
 
     def people(self, people: list[Person]) -> Any:
         items = []
@@ -362,8 +381,15 @@ class PersonPage(SitePage):
 
     def mount(self):
         self.person = self.library.people[self.person_id]
-        self.title = f"{self.person.label} – {NAME}"
-        self.description = f"Music by {self.person.label} in {NAME}, with editable LilyPond scores."
+        person, library = self.person, self.library
+        self.title = titled(person.label, OFFER)
+        works = "; ".join(dict.fromkeys(piece["work"] for piece in library.pieces_by(person.id)))
+        by = "by" if person in library.composers() else "edited or translated by"
+        self.description = f"Free public-domain sheet music {by} {person.label}, PDF and LilyPond: {works}."
+        if self.app.seo:
+            facts = {"birthDate": person.born, "deathDate": person.died, "sameAs": person.lc}
+            known = {name: str(value) for name, value in facts.items() if value}
+            self.structured_data = structured("Person", name=person.label, **known)
 
     def render(self):
         library, person = self.library, self.person
@@ -387,8 +413,9 @@ class FacetIndex(SitePage):
     facet: ClassVar[Facet]
 
     def mount(self):
-        self.title = f"{self.facet.heading} – {NAME}"
-        self.description = f"Browse the library by {self.facet.one}."
+        self.title = titled(self.facet.heading, OFFER)
+        terms = ", ".join(self.library.heading_label(self.facet.name, t) for t in self.library.browse(self.facet))
+        self.description = f"Free public-domain sheet music by {self.facet.one}: {terms}."
 
     def render(self):
         facet = self.facet
@@ -417,8 +444,9 @@ class TermPage(SitePage):
 
     def mount(self):
         self.label = self.library.heading_label(self.facet.name, self.term_id)
-        self.title = f"{self.label} – {NAME}"
-        self.description = f"Pieces listed under {self.label} in {NAME}."
+        self.title = titled(self.label, OFFER)
+        works = "; ".join(dict.fromkeys(p["work"] for p in self.library.browse(self.facet)[self.term_id]))
+        self.description = f"{self.label}: free public-domain sheet music, PDF and LilyPond. {works}."
 
     def render(self):
         facet = self.facet
@@ -439,7 +467,7 @@ class TermPage(SitePage):
 
 
 class About(SitePage):
-    title = f"About – {NAME}"
+    title = titled("About")
     description = "What the library is, what you may do with it and how to use the files."
     current = "about.html"
 
@@ -507,7 +535,7 @@ class About(SitePage):
 
 
 class NotFound(SitePage):
-    title = f"Page not found – {NAME}"
+    title = titled("Page not found")
     noindex = True
 
     def render(self):
@@ -539,29 +567,55 @@ class PiecePage(SitePage):
     piece_id: str
 
     def mount(self):
-        self.piece = self.library.pieces[self.piece_id]
-        byline = self.library.byline(self.piece)
-        context = where(self.piece)
-        self.title = " – ".join(a for a in (self.piece["title"], context, byline, NAME) if a)
-        self.description = f"{self.piece['title']} by {byline}: editable LilyPond score, with its source."
+        library = self.library
+        self.piece = piece = library.pieces[self.piece_id]
+        name, byline = full_name(piece), library.byline(piece)
+        has_pdf = bool(pdf_addresses(library, piece))
+        self.title = titled(name, byline, OFFER if has_pdf else "free LilyPond score")
+        instruments = ", ".join(dict.fromkeys(library.label("instruments", i).lower() for i in piece["instruments"]))
+        details = ", ".join(piece[field] for field in ("tempo", "key") if piece.get(field))
+        files = f"PDF (as printed in {piece['source_published']}, or A4) and LilyPond" if has_pdf else "LilyPond"
+        self.description = " ".join(
+            f"{part}."
+            for part in (f"Free sheet music for {instruments}: {name}, by {byline}", details, f"{files} to download")
+            if part
+        )
+        if self.app.seo:
+            self.structured_data = self.sheet_music(name)
+
+    def sheet_music(self, name: str) -> dict[str, Any]:
+        """The page's piece and its PDFs, for search engines (https://schema.org/SheetMusic)."""
+        library, piece, absolute = self.library, self.piece, self.app.seo.absolute
+        people = [
+            {"@type": "Person", "name": person.label, "url": absolute(f"person/{person.id}.html")}
+            for person, _ in library.authors(piece)
+        ]
+        music = {"@type": "MusicComposition", "name": name, "composer": people}
+        optional = {"alternateName": piece.get("original_title"), "musicalKey": piece.get("key")}
+        return structured(
+            "SheetMusic",
+            name=name,
+            author=people,
+            description=self.description,
+            url=absolute(f"piece/{self.piece_id}.html"),
+            license=CC0,
+            isAccessibleForFree=True,
+            exampleOfWork=music | {field: value for field, value in optional.items() if value},
+            encoding=[
+                {"@type": "MediaObject", "contentUrl": absolute(pdf), "encodingFormat": "application/pdf"}
+                for pdf in pdf_addresses(library, piece)
+            ],
+        )
 
     # -- parts -------------------------------------------------------------------------------------
 
-    def heading(self, work: Work) -> list[Any]:
+    def heading(self) -> list[Any]:
         library, piece = self.library, self.piece
         people = []
         for person, role in library.authors(piece):
             extra = "" if role == "composer" else f" ({library.label('roles', role).lower()})"
             people.append(h("span", self.person_link(person), extra))
-        context = where(piece)
-        return [
-            h1(piece["title"]),
-            para("by ", *joined(people), style=BYLINE),
-            para("From ", self.link(piece["work"], f"person/{work.composer.id}.html#{work.anchor}"),
-              context.removeprefix(piece["work"]), ".")  # fmt: skip
-            if context
-            else None,
-        ]
+        return [h1(full_name(piece)), para("by ", *joined(people), style=BYLINE)]
 
     def neighbours(self, work: Work) -> Any:
         """Previous and next number of the same work."""
@@ -739,7 +793,7 @@ class PiecePage(SitePage):
         related = library.related(piece)
         composer = work.composer
         return self.frame(
-            *self.heading(work),
+            *self.heading(),
             self.neighbours(work),
             self.warning(),
             *self.files(),
@@ -775,7 +829,7 @@ def new_app(library: Library, *, repository: str | None = None, year: int | None
         theme=THEME,
         api_docs=False,
         debug=False,
-        stylesheets=["/static/site.css"],
+        root_style=PAGE,
         favicon="/static/icon.svg",
     )
     app.static("/static", str(Path(__file__).resolve().parent / "static"))
@@ -785,9 +839,20 @@ def new_app(library: Library, *, repository: str | None = None, year: int | None
     return app
 
 
-def site_app(library: Library, **options: Any) -> App:
-    """Every page of the library."""
+class LibrarySeo(Seo):
+    """``robots.txt``, the tags for search engines and a ``sitemap.xml`` that lists the PDFs beside the pages."""
+
+    async def urls(self) -> list[str]:
+        library = self.app.library  # type: ignore[attr-defined]
+        pdfs = [f"/{pdf}" for piece in library.ordered for pdf in pdf_addresses(library, piece)]
+        return await super().urls() + pdfs
+
+
+def site_app(library: Library, *, site_url: str | None = None, **options: Any) -> App:
+    """Every page of the library. Search engines are told of them only at a public ``site_url``."""
     app = new_app(library, **options)
+    if site_url:
+        LibrarySeo(app, site_url=site_url, site_name=NAME)
     app.page("/")(Home)
     app.page("/pieces.html")(AllPieces)
     app.page("/composers.html")(Composers)

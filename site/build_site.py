@@ -52,6 +52,7 @@ def build(
     *,
     files: Path | None = None,
     base_path: str = "",
+    site_url: str | None = None,
     repository: str | None = None,
     year: int | None = None,
 ) -> Library:
@@ -64,7 +65,8 @@ def build(
     options = {"repository": repository, "year": year}
 
     async def export() -> None:
-        main = await export_site(site_app(library, **options), out, relative=True, not_found=False)
+        pages = site_app(library, site_url=site_url, **options)
+        main = await export_site(pages, out, relative=True, not_found=False)
         lost = await export_site(not_found_app(library, **options), out, base_path=base_path, not_found=False)
         skipped = main.skipped + lost.skipped
         if skipped:
@@ -95,10 +97,18 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--files", type=Path, help="folder holding <path>/<id>.pdf and .zip (default: --data)")
     parser.add_argument("--out", type=Path, default=REPO / "build" / "site", help="default: build/site")
     parser.add_argument("--base-path", default="", help="URL prefix of the published site, for its 404 page")
+    parser.add_argument("--site-url", help="the published site's address: adds what search engines read")
     parser.add_argument("--repo-url", help="link to the source repository from the About page")
     args = parser.parse_args(argv)
     try:
-        build(args.data, args.out, files=args.files, base_path=args.base_path, repository=args.repo_url)
+        build(
+            args.data,
+            args.out,
+            files=args.files,
+            base_path=args.base_path,
+            site_url=args.site_url,
+            repository=args.repo_url,
+        )
     except (BuildError, LibraryError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1

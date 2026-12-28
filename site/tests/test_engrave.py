@@ -12,20 +12,21 @@ import unittest
 import zipfile
 from pathlib import Path
 
+from test_contents import pdf_of
 from test_site import HANON, Document, fixture, quietly
 
 from engrave import EngraveError, engrave, pack_all
 
-# "check" finds a problem in a score that says BROKEN; "export" writes a file that is not a score.
+# "check" finds a problem in a score that says BROKEN; "export" writes an empty page.
 STAND_IN = """
-import sys
+import shutil, sys
 from pathlib import Path
 command, score = sys.argv[1], Path(sys.argv[2])
 if command == "check" and "BROKEN" in score.read_text(encoding="utf-8"):
     print(f"{score}:1:1: error: a made-up problem")
     sys.exit(1)
 if command == "export":
-    Path(sys.argv[4]).write_bytes(b"%PDF-1.4 stand-in")
+    shutil.copyfile(Path(__file__).with_name("empty.pdf"), sys.argv[4])
 """
 
 # "export" writes a real PDF: a page for each \\bookpart and one of music.
@@ -41,6 +42,9 @@ if sys.argv[1] == "export":
 """
 
 
+@unittest.skipUnless(
+    importlib.util.find_spec("pypdf") and importlib.util.find_spec("pypdfium2"), "needs pypdf and pypdfium2"
+)
 class Engraving(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
@@ -50,6 +54,7 @@ class Engraving(unittest.TestCase):
         self.files = self.root / "files"
         stand_in = self.root / "stand_in.py"
         stand_in.write_text(STAND_IN, encoding="utf-8")
+        pdf_of(self.root / "empty.pdf", [[]])
         self.command = [sys.executable, str(stand_in)]
         self.folder = "pieces/h/hanon-charles-louis/exercises/the-virtuoso-pianist"
 
@@ -89,9 +94,19 @@ class Engraving(unittest.TestCase):
         self.assertFalse((self.files / self.folder / "02" / f"{HANON}02.zip").exists())
         self.assertTrue((self.files / self.folder / "03" / f"{HANON}03.pdf").is_file())  # the rest go on
 
-    @unittest.skipUnless(
-        importlib.util.find_spec("pypdf") and importlib.util.find_spec("pypdfium2"), "needs pypdf and pypdfium2"
-    )
+    def test_the_pdfs_say_what_they_are_and_whose(self):
+        from pypdf import PdfReader
+
+        self.engrave()
+        made = self.files / self.folder / "02" / f"{HANON}02"
+        name = "The Virtuoso Pianist, Exercise No. 2"
+        for kind, title in (("", f"{name} (facsimile)"), ("-optimized", name)):
+            said = PdfReader(f"{made}{kind}.pdf").metadata
+            self.assertEqual((said.title, said.author), (title, "Charles-Louis Hanon"))
+        written = Path(f"{made}.pdf").stat().st_mtime_ns
+        pack_all(self.data, self.files)
+        self.assertEqual(Path(f"{made}.pdf").stat().st_mtime_ns, written)  # named already: not written again
+
     def test_a_book_is_bound_from_its_pieces_after_them(self):
         from pypdf import PdfReader
 

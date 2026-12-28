@@ -25,8 +25,8 @@ test library instead (every page is labelled as test data):
     python site/build_site.py --files build/files
 
 `engrave.py` writes each piece's PDF and zip with Euterpes' `euterpes-cli` (give its place with
-`--euterpes` if it is not on the PATH). The links of a contents page need `pypdf` 6.19 and
-`pypdfium2`.
+`--euterpes` if it is not on the PATH). The PDFs' titles and the links of a contents page need `pypdf`
+6.19 and `pypdfium2`.
 
 [The workflow](../.github/workflows/site.yml) publishes the site at
 https://kallimacheia.com/ with GitHub Pages: the pages from `main`, the scores and PDFs
@@ -37,6 +37,8 @@ by hand.
   needs it; every other link is relative.
 - `--files DIR`: where the built PDFs and zips are, as `DIR/<path>/<id>.pdf` and `<id>.zip`. By
   default they are looked for beside the score. A piece without them says that no PDF is published.
+- `--site-url URL`: the published site's address. Adds what search engines read: `sitemap.xml` (every page
+  and PDF), `robots.txt`, and each page's own address and description of its piece. Left out by default.
 - `--repo-url URL`: adds a link to the source repository on the About page. Left out by default.
 
 ## Addresses
@@ -45,6 +47,7 @@ Everything has its own, so a visitor is only sent what they ask for.
 
 | Address | What it is |
 |---|---|
+| `sitemap.xml`, `robots.txt` | every page and PDF, for search engines |
 | `catalogue.json` | the table: one row per piece, with what it can be searched or filtered by and the addresses below |
 | `piece/<id>.html` | one piece's page, written from its `metadata.json` when the site is built |
 | `library/…/<id>.ly`, `.pdf`, `.zip`, `metadata.json` | that piece's files |
@@ -69,7 +72,6 @@ desktop width.
 | `pages.py` | one class per page, plain HTML built with Rational's `h` |
 | `search.py` | the search box, a Rational `ClientComponent` compiled to JavaScript |
 | `styles.py` | the whole look, as a Rational theme and `Style` constants |
-| `static/site.css` | the rules for the page itself, which `styles.py` cannot say |
 | `static/logo.svg`, `static/icon.svg` | the logo, a C clef that is also a K: for the header, and for the browser tab |
 | `tests/` | `fixture.py` (test data), `test_site.py`, `test_browser.py`, `test_engrave.py` |
 
