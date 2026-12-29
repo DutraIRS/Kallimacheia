@@ -6,7 +6,9 @@ checked against that scan by someone other than its transcriber.
 ## Steps
 
 1. **Find the edition.** It must have been first published 96 or more years ago (in 2026: 1930 or
-   earlier); a later printing of it is fine if it adds no music or words of its own. The scan must
+   earlier); a later printing of it is fine if it adds no music or words of its own. If it names no
+   year, the source of the scan must mark it as public domain; write what is known in
+   `source.undated` and never guess a year. The scan must
    come from a source on the list in `vocabulary/sources.json` — the Internet Archive, the Library of
    Congress, IMSLP, Mutopia. A scan from anywhere else is refused until the source itself is verified
    and added to that list.
@@ -94,7 +96,7 @@ over it, while `#'(0 . -6)` moves it in both.
 | `key` | | `C major`, `F-sharp minor`, `B-flat major` |
 | `time` | | Time signatures as printed: `["2/4"]`, `["C"]`, `["C\|"]` |
 | `tempo` | | The tempo marking as printed |
-| `source` | yes | Required: `edition`, `publisher`, `published` (year), `pages`. Optional, as printed: `place`, `plate`, `copyright_notice` |
+| `source` | yes | Required: `edition`, `publisher`, `pages`, and either `published` (year) or `undated` (what is known, for an edition that names no year). Optional, as printed: `place`, `plate`, `copyright_notice` |
 | `scan` | yes | Required: `source` (the id in `vocabulary/sources.json`), `url` (the page there where the scan is published), `sha256`. Optional: `file_url` (a direct link) |
 | `transcription` | yes | Required: `by`, `date` (YYYY-MM-DD), `reviewed_by` (empty until reviewed), `lilypond` (the `\version` in the .ly). Optional: `euterpes` (the version used) |
 | `related` | | Links to other pieces here: `{"relation": "arrangement-of" \| "based-on" \| "version-of" \| "contains", "piece": <id>}` |
@@ -107,7 +109,7 @@ something in the edition.
 
 ## What CI refuses
 
-- an edition published after the cut-off year;
+- an edition published after the cut-off year, or one with neither a year nor a note that it has none;
 - a scan from a source that is not on the list in `vocabulary/sources.json`, or from a host that
   source does not run on;
 - a term that isn't in `vocabulary/`, or a deprecated one;

@@ -17,7 +17,8 @@ Alexandria, wrote the *Pinakes*, a catalogue of Greek writers and their works.
 
 1. **Public domain in the United States.** The edition transcribed was first published 96 or more
    years ago: in 2026, in 1930 or earlier. The year moves on every 1 January. CI checks it. The copy
-   scanned may be a later printing, if it adds no music or words of its own.
+   scanned may be a later printing, if it adds no music or words of its own. An edition that names no
+   year is taken only if the source of its scan marks it as public domain, and its page says so.
 2. **Public-domain scans.** Scans come only from sources that say they may be reused.
    `metadata.json` links the scan and records its SHA-256; the scan itself is not stored here.
 3. **A warning where copyright lasts longer.** Pieces still protected where copyright lasts 70 years
@@ -68,6 +69,9 @@ Transcribed so far:
 - Taffanel and Gaubert, *Méthode complète de flûte*: Part 1, and Part 4, the 17 daily exercises (Leduc, 1923)
 - Czerny, *Practical Method for Beginners on the Pianoforte*, Op. 599: complete, 100 exercises (G. Schirmer, 1893)
 - Ernesto Köhler, *35 Exercises for the Flute*, Op. 33: the three books and each exercise (Carl Fischer, 1905)
+- Schradieck, *The School of Violin Technics*, Book I: the book and each of its 20 numbers (G. Schirmer, 1899)
+- Ševčík, *School of Violin Technics*, Op. 1, Book 1: the book and each of its 29 numbers (G. Schirmer, 1905)
+- Vivaldi, *Flute Concerto in D major*, RV 428 (*Il gardellino*): full score, and each movement (Broude Brothers, no year)
 
 The scores were transcribed with the help of AI, and no person has proofread them in full: expect some
 errors, and please report them. The vocabularies are drafts until reviewed.
@@ -75,8 +79,8 @@ errors, and please report them. The vocabularies are drafts until reviewed.
 The PDFs are under [Releases](https://github.com/DutraIRS/Kallimacheia/releases). Known differences
 from the print, all from the engraver: in Taffanel and Gaubert's duets the second flute's staff is
 drawn as large as the first one's, and beams, slurs and fingerings may lie a little higher or lower.
-The PDFs of Czerny, of Köhler and of Taffanel and Gaubert's daily exercises were made with a newer
-Euterpes, with corrections that are not in its repository yet, so the commit named in the workflow does
-not reproduce them.
+The PDFs of Czerny, of Köhler, of Schradieck, of Ševčík, of Vivaldi and of Taffanel and
+Gaubert's daily exercises were made with a newer Euterpes, with corrections that are not in its
+repository yet, so the commit named in the workflow does not reproduce them.
 
 To add a piece, see [CONTRIBUTING.md](CONTRIBUTING.md).

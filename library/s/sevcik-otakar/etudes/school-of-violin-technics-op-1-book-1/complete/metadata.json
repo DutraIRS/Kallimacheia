@@ -1,0 +1,175 @@
+{
+ "id": "sevcik-school-of-violin-technics-op-1-book-1-complete",
+ "title": "Complete (Nos. 1 to 29)",
+ "work": "School of Violin Technics, Book 1",
+ "original_title": "School of Violin Technics, Op. 1, Book 1",
+ "catalogue_number": "Op. 1, Book 1",
+ "people": [
+  {
+   "id": "sevcik-otakar",
+   "role": "composer"
+  },
+  {
+   "id": "mittell-philipp",
+   "role": "editor"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "violin"
+ ],
+ "period": "romantic",
+ "techniques": [
+  "evenness",
+  "finger-strength",
+  "double-stops",
+  "bowing"
+ ],
+ "source": {
+  "edition": "Otakar Ševčík, School of Violin Technics, Op. 1, Book 1: Exercises in the First Position, edited by Philipp Mittell",
+  "publisher": "G. Schirmer",
+  "place": "New York",
+  "published": 1905,
+  "pages": "1-42"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/School_of_Violin_Technique,_Op.1_(%C5%A0ev%C4%8D%C3%ADk,_Otakar)",
+  "sha256": "ca7584235efbdd3105a973723742efd324698a3eeaabe014ae4c8619b0d969a0"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-29",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "related": [
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-01"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-02"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-03"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-04"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-05"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-06"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-07"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-08"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-09"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-10"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-11"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-12"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-13"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-14"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-15"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-16"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-17"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-18"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-19"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-20"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-21"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-22"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-23"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-24"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-25"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-26"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-27"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-28"
+  },
+  {
+   "relation": "contains",
+   "piece": "sevcik-school-of-violin-technics-op-1-book-1-29"
+  }
+ ],
+ "tags": [
+  "violin technique",
+  "first position",
+  "School of Violin Technique",
+  "Schule der Violintechnik",
+  "Sevcik Opus 1"
+ ],
+ "notes": "The twenty-nine numbers, each of which is also a piece of its own here. IMSLP gives 1881 as the year of the first edition, in Prague. The scan has no page before the music. The optimized edition has a title page, a list of the numbers with links, and each number on pages of its own. The .ly file holds those front pages only; the zip has the numbers' files too."
+}

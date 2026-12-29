@@ -17,6 +17,13 @@
    "note": "A piece written to train a skill and meant to be played as music. A set of études is one work; each étude is a piece."
   },
   {
+   "id": "concerto",
+   "label": "Concerto",
+   "plural": "Concertos",
+   "alt": ["Concerti", "Concert", "Konzert"],
+   "note": "A work for one or more soloists and orchestra. The whole concerto is one piece, and so is each of its movements."
+  },
+  {
    "id": "collection",
    "label": "Collection",
    "plural": "Collections",

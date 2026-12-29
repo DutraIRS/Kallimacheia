@@ -39,7 +39,7 @@ _NAME_DATES = re.compile(r",\s*(?:(?:b\.|d\.|born|died|active|approximately)\s*)
 # (transcription_reviewed_by is required too, but empty until the piece is reviewed).
 _REQUIRED = (
     "id", "title", "work", "people", "form", "instruments", "path",
-    "source_edition", "source_publisher", "source_published", "source_pages",
+    "source_edition", "source_publisher", "source_pages",
     "scan_source", "scan_url", "scan_sha256",
     "transcription_by", "transcription_date", "transcription_lilypond",
 )  # fmt: skip
@@ -363,7 +363,7 @@ class Library:
                 term = self.term(facet.name, term_id)
                 words += [self.label(facet.name, term_id), str(term.get("plural", "")), *term.get("alt", [])]
         words += piece.get("tags") or []
-        words += [str(piece["source_publisher"]), str(piece["source_published"])]
+        words += [str(piece["source_publisher"]), str(piece.get("source_published") or "")]
         return " " + " ".join(dict.fromkeys(fold(" ".join(words)).split())) + " "
 
 
@@ -374,6 +374,8 @@ def _validate(record: Record) -> None:
     missing = [k for k in _REQUIRED if not record.get(k)]
     if missing:
         raise LibraryError(f"catalogue.json, piece {name!r}: missing {', '.join(missing)}")
+    if bool(record.get("source_published")) == bool(record.get("source_undated")):
+        raise LibraryError(f"catalogue.json, piece {name!r}: its edition needs a year, or a note that it has none")
     if not _SLUG.match(str(name)):
         raise LibraryError(f"catalogue.json: {name!r} is not a usable piece id")
     for key in ("transcription_by", "transcription_reviewed_by"):

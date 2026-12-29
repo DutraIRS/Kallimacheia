@@ -18,12 +18,41 @@
    "note": "Piano, including music printed for pianoforte or fortepiano. Two pianos: repeat the term."
    },
    {
+   "id": "harpsichord",
+   "label": "Harpsichord",
+   "plural": "Harpsichord",
+   "alt": ["Cembalo", "Clavecin"],
+   "broader": "keyboard",
+   "note": "Harpsichord, including a continuo part written out for it."
+   },
+   {
    "id": "violin",
    "label": "Violin",
    "plural": "Violin",
    "alt": ["Violins"],
    "note": "Violin. Two violins: repeat the term."
    },
+  {
+   "id": "viola",
+   "label": "Viola",
+   "plural": "Viola",
+   "alt": ["Violas"],
+   "note": "Viola. Two violas: repeat the term."
+  },
+  {
+   "id": "cello",
+   "label": "Cello",
+   "plural": "Cello",
+   "alt": ["Violoncello", "Cellos"],
+   "note": "Cello, also as the bowed bass of a continuo. Two cellos: repeat the term."
+  },
+  {
+   "id": "double-bass",
+   "label": "Double bass",
+   "plural": "Double bass",
+   "alt": ["Contrabass", "Bass", "Double basses"],
+   "note": "Double bass, also where it shares the cello's part."
+  },
   {
    "id": "flute",
    "label": "Flute",

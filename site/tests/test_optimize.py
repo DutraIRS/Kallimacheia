@@ -84,6 +84,15 @@ class OptimizeTest(unittest.TestCase):
         self.assertIn('"51.1 111.5"', text)
         self.assertIn('"50 60.0"', text)
 
+    def test_a_full_line_is_one_nearly_as_long_as_the_longest(self):
+        def ends(*given: float) -> list[str]:
+            bars = "".join(f'\\euterpes-bars "50 {end}"\n' for end in given)
+            text = optimize(piece(10.0).replace("study = {\n", "study = {\n" + bars))
+            return re.findall(r'euterpes-bars "\S+ (\S+)"', text)
+
+        self.assertEqual(ends(108.5, 105.0, 60.0), ["111.5", "111.5", "60.0"])
+        self.assertEqual(ends(105.0, 103.0), ["105.0", "103.0"])  # short on purpose, all of them
+
     def test_a_two_sided_book_stands_in_the_middle_of_its_pages(self):
         text = optimize("\\paper {\n  two-sided = ##t\n  inner-margin = 10\\mm\n  outer-margin = 10\\mm\n}\n")
         inner, outer = (float(re.search(rf"{side}-margin = ([\d.]+)", text)[1]) for side in ("inner", "outer"))
@@ -148,6 +157,20 @@ class OptimizeTest(unittest.TestCase):
         places = [float(at) for at in re.search(r'places "([^"]*)"', text)[1].replace("|", "").split()]
         self.assertGreater(bars[-1], 110.0)
         self.assertAlmostEqual(places[2] / 60, bars[1] / 110, delta=0.002)
+
+    def test_a_full_score_keeps_its_pages_and_loses_the_scans_drift(self):
+        line = '(Y-offset . 40.0) (alignment-distances . (7 9)))\n\\euterpes-bars "{}" \\euterpes-places "10 60"\n'
+        text = optimize(
+            piano(40.0, 40.0)
+            .replace("\\break\nc'1", "\\pageBreak\nc'1")
+            .replace("\\paper {\n", "\\paper {\n  indent = 17.57\\mm\n")
+            .replace("(Y-offset . 40.0) (alignment-distances . (9)))\n", "(X-offset . 0.9) " + line.format("100"), 1)
+            .replace("#'((Y-offset . 40.0) (alignment-distances . (9)))\n", "#'((X-offset . -1.2) " + line.format("109"), 1)
+        )
+        self.assertEqual(heights(text), [40.0, 40.0])
+        self.assertEqual(re.findall(r"X-offset \. (-?[\d.]+)", text), ["0", "0"])
+        first, second = (float(at) for at in re.findall(r'bars "([^"]*)"', text))
+        self.assertAlmostEqual(second - first, 10.0, delta=0.2)  # the first begins after an indent of ten spaces
 
     def test_a_mark_without_its_partner_is_an_error(self):
         for mark in ("% facsimile only: begin", "% facsimile only: end", "%{ optimized only:"):

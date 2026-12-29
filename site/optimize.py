@@ -30,6 +30,9 @@ TOP_TITLE, TOP_SYSTEM = 1.5, 6.0
 UNDER_TITLE, OVER_TURN = 13.0, 3.0
 """Where the music begins under a heading, and what a page turn adds to the widest step between lines, in staff spaces."""
 
+FULL = 0.96
+"""How much of the full length a line has at the least that is meant to be a full one."""
+
 BINDING = 5.0
 """LilyPond's binding-offset for A4, where a file sets none, in millimetres."""
 
@@ -44,6 +47,8 @@ _PLACE = re.compile(
 _SKIP = re.compile(r"\\vspace\s+#(\d+(?:\.\d+)?)")
 _SKIP_BLOCK = re.compile(r"(?m)^\\markup\s+\\vspace\s+#(\d+(?:\.\d+)?)[ \t]*\n")
 _BARS = re.compile(r'(\\euterpes-bars\s+")([\d.\s]+)"(?:(\s*\\euterpes-places\s+")([\d.\s|]+)")?')
+_DRIFT = re.compile(r"\(X-offset \. -?[\d.]+\)(?= \(Y-offset \. -?[\d.]+\) \(alignment-distances)")
+"""Where a system of a full score begins, from the left margin."""
 _TITLE = re.compile(r"(top-markup-spacing\.basic-distance = #)(\d+(?:\.\d+)?)")
 _HEADING = re.compile(r"(?m)^\s*title = (?!##f)")
 _BASIC = re.compile(r"(system-system-spacing(?:\.basic-distance\s*=\s*|\s*=\s*#'\(\(basic-distance \. ))(\d+(?:\.\d+)?)")
@@ -111,24 +116,37 @@ def _even_right(text: str, wide: float) -> str:
     """Let every full line of a piece reach the right margin.
 
     A scan's lines differ by a millimetre or two, and ``\\euterpes-bars`` keeps that in the
-    facsimile. A line well short of the margin is meant so and stays; a book is left as it is.
+    facsimile. A line well short of the piece's longest is meant so and stays, and so does a
+    piece whose lines all are short of the margin; a book is left as it is. In a score that says
+    where its systems begin, the first one's indent counts as part of its length.
     """
     if not 1 <= len(re.findall(r"(?m)^\\score\b", text)) <= 2 or "\\bookpart" in text:
         return text
     size = _STAFF_SIZE.search(text)
-    room = wide / ((float(size[2]) if size else 20.0) / 4 * 25.4 / 72.27)
+    space = (float(size[2]) if size else 20.0) / 4 * 25.4 / 72.27
+    room = wide / space
+    first = _BARS.search(text)
+    indent = (_setting(text, "indent") or 0.0) / space if _DRIFT.search(text) else 0.0
+    longest = max((float(found[2].split()[-1]) for found in _BARS.finditer(text) if found[2].split()), default=room)
+    full = min(longest, room) if longest >= FULL * room else room
 
     def stretch(found: re.Match[str]) -> str:
         places = [float(place) for place in found[2].split()]
-        if not places or not 0.96 * room <= places[-1] < room:
+        moved = indent if found.start() == first.start() else 0.0
+        if not places or not FULL * full <= places[-1] + moved < room:
             return found[0]
-        more = room / places[-1]
+        more = (room - moved) / places[-1]
         text = found[1] + " ".join(f"{place * more:.1f}" for place in places) + '"'
         if found[3]:  # the notes go along with their bar lines
             text += found[3] + re.sub(r"[\d.]+", lambda m: f"{float(m[0]) * more:.1f}", found[4]) + '"'
         return text
 
     return _BARS.sub(stretch, text)
+
+
+def _flush_left(text: str) -> str:
+    """Begin all the systems of a score at the left margin: how far each lies from it is the scan's drift."""
+    return _DRIFT.sub("(X-offset . 0)", text)
 
 
 def _drop_notices(text: str) -> str:
@@ -151,10 +169,11 @@ def _to_the_top(text: str) -> str:
 
     The empty room above it goes, and so do its lines' fixed places and the printed page
     break, so what now fits on one page stays on one page. Only a piece of one score, or two
-    (one with its bowings), is such a part of a page; a book is left as it is.
+    (one with its bowings), is such a part of a page; a book is left as it is, and so is a full
+    score, which says where each of its systems begins: its pages are its own.
     """
     scores = list(re.finditer(r"(?m)^\\score\b", text))
-    if not 1 <= len(scores) <= 2 or "\\bookpart" in text:
+    if not 1 <= len(scores) <= 2 or "\\bookpart" in text or _DRIFT.search(text):
         return text
     head = text[: scores[0].start()]
     if len(scores) == 1 and not _Y_OFFSET.search(head) and "(alignment-distances . " in text:
@@ -215,7 +234,7 @@ def optimize(text: str) -> str:
     side = (A4[0] - wide * scale) / 2
     end = (A4[1] - high * scale) / 2
     bound = _binding(text) / 2
-    text = _drop_notices(_even_right(text, wide))
+    text = _drop_notices(_even_right(_flush_left(text), wide))
     text = _PAPER.sub(lambda m: f'{m[1]}"a4"', text)
     text = _MM.sub(lambda m: f"{float(m[1]) * scale:.2f}\\mm", text)
     page = {

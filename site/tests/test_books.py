@@ -74,6 +74,12 @@ class Binding(unittest.TestCase):
         bind_facsimile(text, [("3", self.piece("a", "first"))], self.out, export)
         self.assertEqual(self.words(), ["", "first"])
 
+    def test_a_print_without_front_pages_begins_with_the_music(self):
+        text = "%{ optimized only:\n" + FRONT + "%}\n"
+        export = lambda _, to: pdf_of(to, [[(60, 700, "music", "")]])  # noqa: E731
+        bind_facsimile(text, [("3", self.piece("a", "first")), ("4", self.piece("b", "second"))], self.out, export)
+        self.assertEqual(self.words(), ["first", "second"])
+
     def test_a_missing_page_is_an_error(self):
         with self.assertRaisesRegex(BookError, "stands on page 5, after page 3"):
             bind_facsimile(FRONT, [("3", self.piece("a", "first")), ("5", self.piece("b", "second"))], self.out, self.export)

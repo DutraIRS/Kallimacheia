@@ -1,0 +1,132 @@
+{
+ "id": "schradieck-school-of-violin-technics-book-1-complete",
+ "title": "Complete (Nos. I to XX)",
+ "work": "School of Violin Technics, Book I",
+ "original_title": "The School of Violin Technics, Book I",
+ "people": [
+  {
+   "id": "schradieck-henry",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "violin"
+ ],
+ "period": "romantic",
+ "techniques": [
+  "agility",
+  "finger-independence",
+  "finger-strength"
+ ],
+ "source": {
+  "edition": "Henry Schradieck, The School of Violin Technics, Book I: Exercises for Promoting Dexterity in the Various Positions",
+  "publisher": "G. Schirmer",
+  "place": "New York",
+  "published": 1899,
+  "pages": "2-48"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/School_of_Violin_Technics_(Schradieck,_Henry)",
+  "sha256": "b6f5da3c46286edc3c15486f5f123e568a00c8c1771da7a87ae119994bdb9af5"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-29",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "related": [
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-01"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-02"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-03"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-04"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-05"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-06"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-07"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-08"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-09"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-10"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-11"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-12"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-13"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-14"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-15"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-16"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-17"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-18"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-19"
+  },
+  {
+   "relation": "contains",
+   "piece": "schradieck-school-of-violin-technics-book-1-20"
+  }
+ ],
+ "tags": [
+  "violin technique",
+  "The School of Violin Technics",
+  "School of Violin-Technics",
+  "dexterity in the various positions"
+ ],
+ "notes": "The twenty numbers, each of which is also a piece of its own here. The scan has no page before the music. The optimized edition has a title page, a list of the numbers with links, and each number on pages of its own. The .ly file holds those front pages only; the zip has the numbers' files too."
+}

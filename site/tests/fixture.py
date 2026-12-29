@@ -192,6 +192,8 @@ def pieces() -> list[dict]:
         life70_free_from=None,
         **{**duet, "work": "Étude for Two Testers, for violins"},
     )
+    arrangement["source"] = {k: v for k, v in duet["source"].items() if k not in ("published", "copyright_notice")}
+    arrangement["source"]["undated"] = "TEST DATA: no year is printed"
     # The one optional scan field no other piece has: the arrangement names no direct file.
     arrangement["scan"] = {k: v for k, v in arrangement["scan"].items() if k != "file_url"}
     arrangement["transcription"] = {**arrangement["transcription"], "reviewed_by": ["Test Reviewer"]}

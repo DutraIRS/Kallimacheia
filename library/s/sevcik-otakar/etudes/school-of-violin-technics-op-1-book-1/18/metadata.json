@@ -1,0 +1,57 @@
+{
+ "id": "sevcik-school-of-violin-technics-op-1-book-1-18",
+ "title": "No. 18",
+ "work": "School of Violin Technics, Book 1",
+ "number": "18",
+ "catalogue_number": "Op. 1, Book 1, No. 18",
+ "people": [
+  {
+   "id": "sevcik-otakar",
+   "role": "composer"
+  },
+  {
+   "id": "mittell-philipp",
+   "role": "editor"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "violin"
+ ],
+ "period": "romantic",
+ "time": [
+  "C"
+ ],
+ "techniques": [
+  "bowing"
+ ],
+ "source": {
+  "edition": "Otakar Ševčík, School of Violin Technics, Op. 1, Book 1: Exercises in the First Position, edited by Philipp Mittell",
+  "publisher": "G. Schirmer",
+  "place": "New York",
+  "published": 1905,
+  "pages": "21-22"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/School_of_Violin_Technique,_Op.1_(%C5%A0ev%C4%8D%C3%ADk,_Otakar)",
+  "sha256": "ca7584235efbdd3105a973723742efd324698a3eeaabe014ae4c8619b0d969a0"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-29",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "violin technique",
+  "first position",
+  "School of Violin Technique",
+  "Schule der Violintechnik",
+  "Sevcik Opus 1"
+ ],
+ "notes": "Pages 21 and 22 of the scan; the print has no page numbers. The second footnote is printed in German only. The type face is Euterpes' own and differs a little from the print. Specks are left out, and worn dashed lines are drawn whole. The .ly places its lines and notes with Euterpes' own commands; LilyPond compiles it but lays the page out in its own way."
+}

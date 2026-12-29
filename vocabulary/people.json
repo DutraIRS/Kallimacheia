@@ -79,6 +79,38 @@
    "alt": ["Ernesto Koehler", "Ernesto Kohler", "E. Koehler", "E. Köhler"],
    "born": 1849,
    "died": 1907
+  },
+  {
+   "id": "schradieck-henry",
+   "name": "Schradieck, Henry, 1846-1918",
+   "label": "Henry Schradieck",
+   "alt": ["Heinrich Schradieck", "H. Schradieck", "Carl Franz Heinrich Schradieck"],
+   "born": 1846,
+   "died": 1918
+  },
+  {
+   "id": "vivaldi-antonio",
+   "name": "Vivaldi, Antonio, 1678-1741",
+   "label": "Antonio Vivaldi",
+   "alt": ["Antonio Lucio Vivaldi", "A. Vivaldi"],
+   "born": 1678,
+   "died": 1741
+  },
+  {
+   "id": "sevcik-otakar",
+   "name": "Ševčík, Otakar, 1852-1934",
+   "label": "Otakar Ševčík",
+   "alt": ["Otakar Sevcik", "Ottokar Sevcik", "O. Sevcik", "O. Ševčík"],
+   "born": 1852,
+   "died": 1934
+  },
+  {
+   "id": "mittell-philipp",
+   "name": "Mittell, Philipp, 1865-1943",
+   "label": "Philipp Mittell",
+   "alt": ["P. Mittell"],
+   "born": 1865,
+   "died": 1943
   }
  ]
 }

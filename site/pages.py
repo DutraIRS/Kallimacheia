@@ -495,7 +495,8 @@ class About(SitePage):
             h2("The rules"),
             h("ol",
               h("li", h("strong", "Public domain in the United States. "), "The edition transcribed was first published "
-                f"96 or more years ago {cutoff}."),
+                f"96 or more years ago {cutoff}. An edition that names no year is taken only if the source of its "
+                "scan marks it as public domain, and its page says so."),
               h("li", h("strong", "Public-domain scans. "), "Scans come only from sources that say they may be "
                 "reused. Each piece links to its scan and records the file’s SHA-256; the scans are not stored "
                 "here."),
@@ -574,7 +575,8 @@ class PiecePage(SitePage):
         self.title = titled(name, byline, OFFER if has_pdf else "free LilyPond score")
         instruments = ", ".join(dict.fromkeys(library.label("instruments", i).lower() for i in piece["instruments"]))
         details = ", ".join(piece[field] for field in ("tempo", "key") if piece.get(field))
-        files = f"PDF (as printed in {piece['source_published']}, or A4) and LilyPond" if has_pdf else "LilyPond"
+        printed = f"as printed in {piece['source_published']}" if piece.get("source_published") else "as printed"
+        files = f"PDF ({printed}, or A4) and LilyPond" if has_pdf else "LilyPond"
         self.description = " ".join(
             f"{part}."
             for part in (f"Free sheet music for {instruments}: {name}, by {byline}", details, f"{files} to download")
@@ -737,7 +739,7 @@ class PiecePage(SitePage):
                     ("Title page", piece["source_edition"]),
                     ("Publisher", piece["source_publisher"]),
                     ("Place", piece.get("source_place")),
-                    ("Published", str(piece["source_published"])),
+                    ("Published", str(piece.get("source_published") or piece["source_undated"])),
                     ("Plate number", piece.get("source_plate")),
                     ("Copyright line", piece.get("source_copyright_notice")),
                     ("Pages used", piece["source_pages"]),

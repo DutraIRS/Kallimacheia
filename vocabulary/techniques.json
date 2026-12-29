@@ -31,6 +31,18 @@
    "label": "Supple wrist",
    "alt": ["Wrist suppleness", "Suppleness of the wrist"],
    "note": "Freedom of the wrist."
+  },
+  {
+   "id": "bowing",
+   "label": "Bowing",
+   "alt": ["Bowings", "Bow strokes"],
+   "note": "The strokes of the bow and the part of the bow they are played with."
+  },
+  {
+   "id": "double-stops",
+   "label": "Double stops",
+   "alt": ["Double-stops", "Chords on strings"],
+   "note": "Two or more strings sounded together."
   }
  ]
 }

@@ -1,0 +1,70 @@
+{
+ "id": "vivaldi-flute-concerto-in-d-major-rv-428-complete",
+ "title": "Complete (three movements)",
+ "original_title": "Concerto No. 3 in D major for Flute and String Orchestra, 'Il Cardellino'",
+ "work": "Flute Concerto in D major (Il gardellino)",
+ "catalogue_number": "RV 428, Op. 10 No. 3",
+ "people": [
+  {
+   "id": "vivaldi-antonio",
+   "role": "composer"
+  }
+ ],
+ "composed": "c. 1728",
+ "form": "concerto",
+ "instruments": [
+  "flute",
+  "violin",
+  "violin",
+  "viola",
+  "cello",
+  "double-bass",
+  "harpsichord"
+ ],
+ "period": "baroque",
+ "key": "D major",
+ "source": {
+  "edition": "Antonio Vivaldi, Concerto No. 3 in D major for Flute and String Orchestra, 'Il Cardellino', Op. 10 (RV 428): Full Score",
+  "publisher": "Broude Brothers",
+  "place": "New York",
+  "undated": "No year is printed. IMSLP lists the edition as Broude Brothers, n.d., in a reprint by E. F. Kalmus, n.d. [1933–70], and marks the file as public domain.",
+  "pages": "1-17"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Flute_Concerto_in_D_major,_RV_428_(Vivaldi,_Antonio)",
+  "sha256": "7e6c5d17eb8e562dc0ec4c3a1f98ad0adc4697512c707f0cc6f44c15bb767852"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-29",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "related": [
+  {
+   "relation": "contains",
+   "piece": "vivaldi-flute-concerto-in-d-major-rv-428-01"
+  },
+  {
+   "relation": "contains",
+   "piece": "vivaldi-flute-concerto-in-d-major-rv-428-02"
+  },
+  {
+   "relation": "contains",
+   "piece": "vivaldi-flute-concerto-in-d-major-rv-428-03"
+  }
+ ],
+ "tags": [
+  "Il Cardellino",
+  "Il gardellino",
+  "The Goldfinch",
+  "string orchestra",
+  "continuo",
+  "full score"
+ ],
+ "notes": "The three movements, each of which is also a piece of its own here, after the scan's cover, which is newer than the edition and set here in Euterpes' own type. The optimized edition has a title page and a list of the movements with links instead. The .ly file holds those front pages only; the zip has the movements' files too."
+}

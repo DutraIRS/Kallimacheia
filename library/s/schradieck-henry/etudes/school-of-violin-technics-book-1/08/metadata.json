@@ -1,0 +1,54 @@
+{
+ "id": "schradieck-school-of-violin-technics-book-1-08",
+ "title": "No. VIII: Exercises in the Second Position",
+ "work": "School of Violin Technics, Book I",
+ "number": "08",
+ "people": [
+  {
+   "id": "schradieck-henry",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "violin"
+ ],
+ "period": "romantic",
+ "key": "B-flat major",
+ "time": [
+  "4/4"
+ ],
+ "techniques": [
+  "agility",
+  "finger-independence",
+  "finger-strength"
+ ],
+ "source": {
+  "edition": "Henry Schradieck, The School of Violin Technics, Book I: Exercises for Promoting Dexterity in the Various Positions",
+  "publisher": "G. Schirmer",
+  "place": "New York",
+  "published": 1899,
+  "pages": "11"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/School_of_Violin_Technics_(Schradieck,_Henry)",
+  "sha256": "b6f5da3c46286edc3c15486f5f123e568a00c8c1771da7a87ae119994bdb9af5"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-29",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "violin technique",
+  "The School of Violin Technics",
+  "School of Violin-Technics",
+  "dexterity in the various positions"
+ ],
+ "notes": "Page 11 of the print. The type face is Euterpes' own and differs a little from the print. Library stamps and handwriting are left out. The .ly places its lines and notes with Euterpes' own commands; LilyPond compiles it but lays the page out in its own way."
+}

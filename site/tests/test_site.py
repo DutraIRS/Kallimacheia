@@ -12,6 +12,7 @@ import re
 import sys
 import tempfile
 import unittest
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -167,7 +168,9 @@ class BuiltSite(unittest.TestCase):
         self.assertIn("https://archive.org/about/terms", document.links)
         self.assertNotIn("Download the scan", self.page(f"piece/{DUET}-violins.html").text)
         self.assertIn("New York", self.page(f"piece/{HANON}01.html").text)
-        self.assertIn("Test Reviewer", self.page(f"piece/{DUET}-violins.html").text)
+        undated = self.page(f"piece/{DUET}-violins.html")
+        self.assertIn("Test Reviewer", undated.text)
+        self.assertIn("TEST DATA: no year is printed", undated.text)
 
     def test_the_catalogue_fields_are_the_schemas(self):
         schema = json.loads((HERE.parent.parent / "schema" / "metadata.schema.json").read_text(encoding="utf-8"))
@@ -182,6 +185,7 @@ class BuiltSite(unittest.TestCase):
                 required |= {name} & set(schema["required"])
         used = {key for record in fixture.records() for key in record}
         self.assertEqual(used, expected)
+        self.assertEqual(schema["properties"]["source"]["oneOf"], [{"required": ["published"]}, {"required": ["undated"]}])
         # The site insists on what the schema requires; reviewed_by may be an empty list.
         self.assertEqual(set(_REQUIRED), required - {"transcription_reviewed_by"})
 
@@ -375,7 +379,8 @@ class EmptyAndBrokenLibraries(unittest.TestCase):
 
     def test_unusable_records_are_refused_by_name(self):
         good = fixture.records()[0]
-        for change in ({"source_edition": None}, {"transcription_by": "one name, not a list"},
+        for change in ({"source_edition": None}, {"source_published": None}, {"source_undated": "but it has a year"},
+                       {"transcription_by": "one name, not a list"},
                        {"path": "../elsewhere"}, {"id": "Not An Id"}, {"form": "a/b"}):  # fmt: skip
             (self.data / "catalogue.json").write_text(json.dumps([{**good, **change}]), encoding="utf-8")
             with self.subTest(change=change), self.assertRaises(LibraryError):
@@ -396,6 +401,14 @@ class EmptyAndBrokenLibraries(unittest.TestCase):
         with self.assertRaises(BuildError):
             quietly(self.data, self.out)
         self.assertTrue((self.out / "precious.txt").is_file())
+
+
+class PublishedPieces(unittest.TestCase):
+    def test_every_edition_is_old_enough_or_says_that_it_has_no_year(self):
+        latest = date.today().year - 96
+        for piece in load(HERE.parent.parent).pieces.values():
+            with self.subTest(piece=piece["id"]):
+                self.assertLessEqual(piece.get("source_published") or latest, latest)
 
 
 class SearchRules(unittest.TestCase):

@@ -1,0 +1,61 @@
+{
+ "id": "vivaldi-flute-concerto-in-d-major-rv-428-03",
+ "title": "III. Allegro",
+ "original_title": "Concerto for Flute and String Orchestra",
+ "work": "Flute Concerto in D major (Il gardellino)",
+ "number": "03",
+ "catalogue_number": "RV 428, Op. 10 No. 3",
+ "people": [
+  {
+   "id": "vivaldi-antonio",
+   "role": "composer"
+  }
+ ],
+ "composed": "c. 1728",
+ "form": "concerto",
+ "instruments": [
+  "flute",
+  "violin",
+  "violin",
+  "viola",
+  "cello",
+  "double-bass",
+  "harpsichord"
+ ],
+ "period": "baroque",
+ "key": "D major",
+ "time": [
+  "3/4"
+ ],
+ "tempo": "Allegro",
+ "source": {
+  "edition": "Antonio Vivaldi, Concerto No. 3 in D major for Flute and String Orchestra, 'Il Cardellino', Op. 10 (RV 428): Full Score",
+  "publisher": "Broude Brothers",
+  "place": "New York",
+  "undated": "No year is printed. IMSLP lists the edition as Broude Brothers, n.d., in a reprint by E. F. Kalmus, n.d. [1933–70], and marks the file as public domain.",
+  "pages": "10-17"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Flute_Concerto_in_D_major,_RV_428_(Vivaldi,_Antonio)",
+  "sha256": "7e6c5d17eb8e562dc0ec4c3a1f98ad0adc4697512c707f0cc6f44c15bb767852"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-29",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "Il Cardellino",
+  "Il gardellino",
+  "The Goldfinch",
+  "string orchestra",
+  "continuo",
+  "full score"
+ ],
+ "notes": "Printed pages 10 to 17. Single dots over or under one note of a run, or beside it, are taken for specks and not for staccato (or for a second dot): on page 11 in system 3, on page 12 in system 3. The type face is Euterpes' own and differs a little from the print, most in the rehearsal letters, which the print has narrower and taller. Specks of ink are left out. The .ly places its systems, notes and signs with Euterpes' own commands and with LilyPond's offsets; LilyPond compiles it but lays the page out in its own way."
+}
