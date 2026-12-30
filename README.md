@@ -69,6 +69,7 @@ Transcribed so far:
 - Taffanel and Gaubert, *Méthode complète de flûte*: Part 1, and Part 4, the 17 daily exercises (Leduc, 1923)
 - Czerny, *Practical Method for Beginners on the Pianoforte*, Op. 599: complete, 100 exercises (G. Schirmer, 1893)
 - Ernesto Köhler, *35 Exercises for the Flute*, Op. 33: the three books and each exercise (Carl Fischer, 1905)
+- Ernesto Köhler, *Schule der Geläufigkeit* (School of Velocity), Op. 77: the book, its 24 keys and 7 studies (Zimmermann, 1898)
 - Schradieck, *The School of Violin Technics*, Book I: the book and each of its 20 numbers (G. Schirmer, 1899)
 - Ševčík, *School of Violin Technics*, Op. 1, Book 1: the book and each of its 29 numbers (G. Schirmer, 1905)
 - Vivaldi, *Flute Concerto in D major*, RV 428 (*Il gardellino*): full score, and each movement (Broude Brothers, no year)

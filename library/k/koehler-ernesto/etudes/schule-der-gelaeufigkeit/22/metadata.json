@@ -1,0 +1,58 @@
+{
+ "id": "koehler-schule-der-gelaeufigkeit-22",
+ "title": "B-flat minor",
+ "original_title": "B-moll",
+ "work": "Schule der Geläufigkeit",
+ "number": "22",
+ "catalogue_number": "Op. 77",
+ "people": [
+  {
+   "id": "koehler-ernesto",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "flute"
+ ],
+ "period": "romantic",
+ "techniques": [
+  "agility",
+  "evenness"
+ ],
+ "key": "B-flat minor",
+ "time": [
+  "C",
+  "3/4"
+ ],
+ "source": {
+  "edition": "Ernesto Köhler, Op. 77, Schule der Geläufigkeit: Tägliche Studien für Flöte",
+  "publisher": "Jul. Heinr. Zimmermann",
+  "place": "Leipzig",
+  "published": 1898,
+  "plate": "Z. 2761",
+  "copyright_notice": "Copyright 1898 by Jul. Heinr. Zimmermann, Leipzig.",
+  "pages": "17"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/Schule_der_Gel%C3%A4ufigkeit,_Op.77_(K%C3%B6hler,_Ernesto)",
+  "sha256": "28f7f471af97aae7d48123c4d7e87ab58cd2415d928c0920972ed0aaa0f533be"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-30",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "flute studies",
+  "daily studies",
+  "School of Velocity",
+  "Tägliche Studien für Flöte"
+ ],
+ "notes": "Page 17 of the print. The type face is Euterpes' own and differs a little from the print. Specks, library marks and signs written in by hand are left out. The .ly places its lines and notes with Euterpes' own commands; LilyPond compiles it but lays the page out in its own way."
+}
