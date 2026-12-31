@@ -136,6 +136,16 @@ class OptimizeTest(unittest.TestCase):
         self.assertEqual(heights(text), [6.0, 28.0, 53.0])
         self.assertNotIn("pageBreak", text)
 
+    def test_piano_systems_too_many_for_one_page_keep_their_pages(self):
+        text = optimize(piano(40.0, 70.0, 100.0, 4.0, 60.0).replace("\\break", "\\pageBreak"))
+        self.assertEqual(heights(text), [6.0, 36.0, 66.0, 4.0, 60.0])
+        self.assertIn("\\pageBreak", text)
+
+    def test_a_page_of_one_piano_system_takes_some_from_the_other(self):
+        text = optimize(piano(110.0, 4.0, 30.0, 56.0, 82.0, 108.0).replace("\\break", "\\pageBreak", 1))
+        self.assertEqual(heights(text), [6.0, 35.0, 61.0, 4.0, 30.0, 56.0])
+        self.assertEqual(re.findall(r"\\(pageBreak|break)\b", text), ["break"] * 2 + ["pageBreak"] + ["break"] * 3)
+
     def test_piano_systems_at_the_top_stay(self):
         self.assertEqual(heights(optimize(piano(4.0, 28.0))), [4.0, 28.0])
 
@@ -157,6 +167,11 @@ class OptimizeTest(unittest.TestCase):
         places = [float(at) for at in re.search(r'places "([^"]*)"', text)[1].replace("|", "").split()]
         self.assertGreater(bars[-1], 110.0)
         self.assertAlmostEqual(places[2] / 60, bars[1] / 110, delta=0.002)
+
+    def test_piano_systems_go_to_the_top_and_lose_the_scans_drift(self):
+        text = optimize(piano(170.0, 200.0).replace("#'((Y-offset", "#'((X-offset . 1.5) (Y-offset"))
+        self.assertEqual(heights(text), [6.0, 36.0])
+        self.assertEqual(re.findall(r"X-offset \. (-?[\d.]+)", text), ["0", "0"])
 
     def test_a_full_score_keeps_its_pages_and_loses_the_scans_drift(self):
         line = '(Y-offset . 40.0) (alignment-distances . (7 9)))\n\\euterpes-bars "{}" \\euterpes-places "10 60"\n'

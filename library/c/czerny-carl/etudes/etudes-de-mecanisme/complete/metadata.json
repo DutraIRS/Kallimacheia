@@ -1,0 +1,171 @@
+{
+ "id": "czerny-etudes-de-mecanisme-complete",
+ "title": "Complete (Nos. 1 to 30)",
+ "work": "30 Études de mécanisme",
+ "catalogue_number": "Op. 849",
+ "people": [
+  {
+   "id": "czerny-carl",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "piano"
+ ],
+ "period": "romantic",
+ "techniques": [
+  "agility",
+  "evenness"
+ ],
+ "source": {
+  "edition": "Charles Czerny, 30 Etudes de mécanisme, Op. 849, pour servir d'introduction à l'École de la vélocité: nouvelle édition revue et soigneusement doigtée (Universal-Edition)",
+  "publisher": "Universal-Edition A.-G.",
+  "place": "Vienna and Leipzig",
+  "undated": "No year is printed. IMSLP gives the edition as Vienna: Universal Edition, n.d. (ca. 1901).",
+  "plate": "U. E. 143",
+  "pages": "1-55"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/30_%C3%89tudes_de_m%C3%A9canisme,_Op.849_(Czerny,_Carl)",
+  "sha256": "59c3918a925c93e3c9c3a26942882cf8c80c0c7c7491af8ea3d1abe93a09fc26"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-30",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "related": [
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-01"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-02"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-03"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-04"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-05"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-06"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-07"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-08"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-09"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-10"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-11"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-12"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-13"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-14"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-15"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-16"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-17"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-18"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-19"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-20"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-21"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-22"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-23"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-24"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-25"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-26"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-27"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-28"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-29"
+  },
+  {
+   "relation": "contains",
+   "piece": "czerny-etudes-de-mecanisme-30"
+  }
+ ],
+ "tags": [
+  "piano studies",
+  "Études de mécanisme",
+  "School of Velocity"
+ ],
+ "notes": "The title page and the thirty studies, each of which is also a piece of its own here. On the title page every line of text stands where the scan has it, in Euterpes' type face; its frame of leaves and figures and its small ornaments are left out. It says Op. 229 for the School of Velocity, which is Op. 299. The optimized edition has a title page without the publisher's lines, a list of the studies with links, and each study on pages of its own. The .ly file holds the front pages only; the zip has the studies' files too."
+}

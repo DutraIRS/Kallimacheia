@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import re
+from itertools import count
 from pathlib import Path
 
 A4 = (210.0, 297.0)
@@ -30,6 +31,11 @@ TOP_TITLE, TOP_SYSTEM = 1.5, 6.0
 UNDER_TITLE, OVER_TURN = 13.0, 3.0
 """Where the music begins under a heading, and what a page turn adds to the widest step between lines, in staff spaces."""
 
+LAST_SYSTEM = 14.0
+"""The least room the last system of a page needs, from its first staff's upper line, in staff spaces."""
+FEW = 3
+"""A page of a piano piece with fewer systems than this takes some from the other page."""
+
 FULL = 0.96
 """How much of the full length a line has at the least that is meant to be a full one."""
 
@@ -41,6 +47,7 @@ _STAFF_SIZE = re.compile(r"(set-global-staff-size\s+)(\d+(?:\.\d+)?)")
 _PAPER = re.compile(r'(set-default-paper-size\s+)"(\w+)"')
 _SPACE = re.compile(r'(?m)^\\euterpes-space\s+"(\d+(?:\.\d+)?)"[ \t]*\n')
 _Y_OFFSET = re.compile(r"(\(Y-offset \. )(-?\d+(?:\.\d+)?)")
+_BREAK = re.compile(r"\\(?:pageBreak|break)\b")
 _PLACE = re.compile(
     r"\\once\s+\\override\s+Score\.NonMusicalPaperColumn\.line-break-system-details\s*=\s*#'\(\(Y-offset \. -?[\d.]+\)\)"
 )
@@ -48,7 +55,9 @@ _SKIP = re.compile(r"\\vspace\s+#(\d+(?:\.\d+)?)")
 _SKIP_BLOCK = re.compile(r"(?m)^\\markup\s+\\vspace\s+#(\d+(?:\.\d+)?)[ \t]*\n")
 _BARS = re.compile(r'(\\euterpes-bars\s+")([\d.\s]+)"(?:(\s*\\euterpes-places\s+")([\d.\s|]+)")?')
 _DRIFT = re.compile(r"\(X-offset \. -?[\d.]+\)(?= \(Y-offset \. -?[\d.]+\) \(alignment-distances)")
-"""Where a system of a full score begins, from the left margin."""
+"""Where a system begins, from the left margin."""
+_FULL_SCORE = re.compile(_DRIFT.pattern + r" \(Y-offset \. -?[\d.]+\) \(alignment-distances \. \(-?[\d.]+ ")
+"""The same in a score of more than two staves."""
 _TITLE = re.compile(r"(top-markup-spacing\.basic-distance = #)(\d+(?:\.\d+)?)")
 _HEADING = re.compile(r"(?m)^\s*title = (?!##f)")
 _BASIC = re.compile(r"(system-system-spacing(?:\.basic-distance\s*=\s*|\s*=\s*#'\(\(basic-distance \. ))(\d+(?:\.\d+)?)")
@@ -83,6 +92,12 @@ def _own_text(text: str) -> str:
 def _setting(text: str, name: str) -> float | None:
     found = re.search(rf"(?<![\w-]){name}\s*=\s*(-?\d+(?:\.\d+)?)\\mm", text)
     return float(found[1]) if found else None
+
+
+def _staff_space(text: str) -> float:
+    """The distance between two staff lines, in millimetres."""
+    size = _STAFF_SIZE.search(text)
+    return (float(size[2]) if size else 20.0) / 4 * 25.4 / 72.27
 
 
 def _factor(text: str) -> tuple[float, float, float]:
@@ -122,8 +137,7 @@ def _even_right(text: str, wide: float) -> str:
     """
     if not 1 <= len(re.findall(r"(?m)^\\score\b", text)) <= 2 or "\\bookpart" in text:
         return text
-    size = _STAFF_SIZE.search(text)
-    space = (float(size[2]) if size else 20.0) / 4 * 25.4 / 72.27
+    space = _staff_space(text)
     room = wide / space
     first = _BARS.search(text)
     indent = (_setting(text, "indent") or 0.0) / space if _DRIFT.search(text) else 0.0
@@ -173,7 +187,7 @@ def _to_the_top(text: str) -> str:
     score, which says where each of its systems begins: its pages are its own.
     """
     scores = list(re.finditer(r"(?m)^\\score\b", text))
-    if not 1 <= len(scores) <= 2 or "\\bookpart" in text or _DRIFT.search(text):
+    if not 1 <= len(scores) <= 2 or "\\bookpart" in text or _FULL_SCORE.search(text):
         return text
     head = text[: scores[0].start()]
     if len(scores) == 1 and not _Y_OFFSET.search(head) and "(alignment-distances . " in text:
@@ -206,6 +220,7 @@ def _systems_to_the_top(text: str) -> str:
 
     The first system goes to the top, below the title if there is one, and the others follow at
     their printed distances, also those that stood on the next page. Under a heading they leave it room.
+    A piece too long for one page keeps its printed pages, but no page of two has only a system or two.
     """
     title = _TITLE.search(text)
     places = [float(m[2]) for m in _Y_OFFSET.finditer(text)]
@@ -222,9 +237,21 @@ def _systems_to_the_top(text: str) -> str:
     turn = max(steps, default=25.0) + OVER_TURN
     for before, place in zip(places, places[1:]):
         moved.append(moved[-1] + (place - before if place > before else turn))
+    _, _, high = _factor(text)
+    joined = moved[-1] + LAST_SYSTEM <= high / _staff_space(text)
+    if not joined:
+        turned = next((at for at in range(1, len(places)) if places[at] < places[at - 1]), len(places))
+        half, two_pages = (len(places) + 1) // 2, places[turned:] == sorted(places[turned:])
+        one_each = len(places) - len(_BREAK.findall(text)) in (0, 1)  # the last system may end with one too
+        if two_pages and one_each and 0 < min(turned, len(places) - turned) < FEW:
+            moved[half:] = [place - moved[half] + places[turned] for place in moved[half:]]
+            ends = count(1)
+            text = _BREAK.sub(lambda _: "\\pageBreak" if next(ends) == half else "\\break", text)
+        else:
+            moved = [place - lead for place in places[:turned]] + places[turned:]
     heights = iter(moved)
     text = _Y_OFFSET.sub(lambda m: f"{m[1]}{next(heights):.2f}", text)
-    return re.sub(r"\\pageBreak\b", r"\\break", text)
+    return re.sub(r"\\pageBreak\b", r"\\break", text) if joined else text
 
 
 def optimize(text: str) -> str:

@@ -68,6 +68,7 @@ Transcribed so far:
 - Wohlfahrt, *Sixty Studies for the Violin*, Op. 45: both books and each study (G. Schirmer, 1905)
 - Taffanel and Gaubert, *Méthode complète de flûte*: Part 1, and Part 4, the 17 daily exercises (Leduc, 1923)
 - Czerny, *Practical Method for Beginners on the Pianoforte*, Op. 599: complete, 100 exercises (G. Schirmer, 1893)
+- Czerny, *30 Études de mécanisme*, Op. 849: the book and each of its 30 studies (Universal Edition, no year, about 1901)
 - Ernesto Köhler, *35 Exercises for the Flute*, Op. 33: the three books and each exercise (Carl Fischer, 1905)
 - Ernesto Köhler, *Schule der Geläufigkeit* (School of Velocity), Op. 77: the book, its 24 keys and 7 studies (Zimmermann, 1898)
 - Schradieck, *The School of Violin Technics*, Book I: the book and each of its 20 numbers (G. Schirmer, 1899)

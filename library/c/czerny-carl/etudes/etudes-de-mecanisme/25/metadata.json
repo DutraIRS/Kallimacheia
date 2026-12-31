@@ -1,0 +1,55 @@
+{
+ "id": "czerny-etudes-de-mecanisme-25",
+ "title": "No. 25",
+ "work": "30 Études de mécanisme",
+ "number": "25",
+ "catalogue_number": "Op. 849 No. 25",
+ "people": [
+  {
+   "id": "czerny-carl",
+   "role": "composer"
+  }
+ ],
+ "form": "etude",
+ "instruments": [
+  "piano"
+ ],
+ "period": "romantic",
+ "techniques": [
+  "agility",
+  "evenness"
+ ],
+ "key": "D major",
+ "time": [
+  "C"
+ ],
+ "tempo": "Allegro en galop",
+ "source": {
+  "edition": "Charles Czerny, 30 Etudes de mécanisme, Op. 849, pour servir d'introduction à l'École de la vélocité: nouvelle édition revue et soigneusement doigtée (Universal-Edition)",
+  "publisher": "Universal-Edition A.-G.",
+  "place": "Vienna and Leipzig",
+  "undated": "No year is printed. IMSLP gives the edition as Vienna: Universal Edition, n.d. (ca. 1901).",
+  "plate": "U. E. 143",
+  "pages": "46-47"
+ },
+ "scan": {
+  "source": "imslp",
+  "url": "https://imslp.org/wiki/30_%C3%89tudes_de_m%C3%A9canisme,_Op.849_(Czerny,_Carl)",
+  "sha256": "59c3918a925c93e3c9c3a26942882cf8c80c0c7c7491af8ea3d1abe93a09fc26"
+ },
+ "transcription": {
+  "by": [
+   "Iago Riveiro Santos Dutra"
+  ],
+  "date": "2026-12-30",
+  "reviewed_by": [],
+  "lilypond": "2.26.0",
+  "euterpes": "1.4.2"
+ },
+ "tags": [
+  "piano studies",
+  "Études de mécanisme",
+  "School of Velocity"
+ ],
+ "notes": "Pages 46 and 47 of the print. The type face is Euterpes' own and differs a little from the print; the slurs follow the print's curves as nearly as one curve can. Specks and signs written in by hand are left out. The .ly places its lines and notes with Euterpes' own commands; LilyPond compiles it but lays the page out in its own way."
+}
