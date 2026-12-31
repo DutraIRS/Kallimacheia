@@ -41,7 +41,7 @@ VOCABULARY = {
     ],
     "periods": [
         term("early-20th-century", "Early 20th century", **{"from": 1900, "to": 1945}),
-        term("romantic", "Romantic", **{"from": 1820, "to": 1910}),
+        term("romantic", "Romantic", wikipedia="https://example.org/romantic", **{"from": 1820, "to": 1910}),
     ],
     "roles": [term(r, r.capitalize()) for r in ("composer", "arranger", "editor", "translator")],
     "techniques": [

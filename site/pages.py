@@ -452,13 +452,13 @@ class TermPage(SitePage):
         facet = self.facet
         term = self.library.term(facet.name, self.term_id)
         pieces = self.library.browse(facet)[self.term_id]
-        years = ""
-        if term.get("from") and term.get("to"):
-            years = f"{term['from']}–{term['to']}. "
+        about = [f"{term['from']}–{term['to']}. "] if term.get("from") and term.get("to") else []
+        about += [term["note"]] if term.get("note") else []
+        about += [" ", h("a", "More on Wikipedia", href=term["wikipedia"]), "."] if term.get("wikipedia") else []
         also = [a for a in term.get("alt", []) if a != self.label]
         return self.frame(
             h1(self.label),
-            para(years, term.get("note", "")) if years or term.get("note") else None,
+            para(*about) if about else None,
             para("Also called: ", ", ".join(also), ".", style=ABOUT_P) if also else None,
             para(count(len(pieces)), "."),
             self.work_lists(pieces),

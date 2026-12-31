@@ -8,7 +8,8 @@
    "alt": [],
    "from": 1600,
    "to": 1750,
-   "note": "About 1600 to 1750."
+   "note": "Ornament, drive and sharp contrasts: a soloist against the orchestra, over a bass line that never rests. The age of Vivaldi, Bach and Handel.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Baroque_music"
   },
   {
    "id": "classical",
@@ -16,7 +17,8 @@
    "alt": [],
    "from": 1750,
    "to": 1820,
-   "note": "About 1750 to 1820."
+   "note": "Clear melodies, balanced phrases and quick changes of mood: Haydn, Mozart and the young Beethoven. The piano takes the harpsichord's place.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Classical_period_(music)"
   },
   {
    "id": "romantic",
@@ -24,7 +26,8 @@
    "alt": ["Romanticism"],
    "from": 1820,
    "to": 1910,
-   "note": "About 1820 to 1910, including music written in that style later."
+   "note": "Big feelings, long melodies and dazzling virtuosos: Chopin, Liszt, Paganini. The étude leaves the practice room for the concert hall. Later music in the same style is listed here too.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Romantic_music"
   }
  ]
 }

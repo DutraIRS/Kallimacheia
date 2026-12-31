@@ -218,6 +218,12 @@ class BuiltSite(unittest.TestCase):
     def test_a_broader_term_lists_the_narrower_ones(self):
         self.assertIn(f"../piece/{HANON}01.html", self.page("instrument/keyboard.html").links)
 
+    def test_a_period_says_its_years_once_and_links_to_wikipedia_if_told(self):
+        romantic, later = (self.page(f"period/{name}.html") for name in ("romantic", "early-20th-century"))
+        self.assertIn("1820–1910. Test note on romantic. More on Wikipedia.", romantic.text)
+        self.assertIn("https://example.org/romantic", romantic.links)
+        self.assertNotIn("Wikipedia", later.text)
+
     def test_the_search_script_is_exported_and_no_page_needs_a_server(self):
         self.assertTrue(list((self.site / "_rational" / "c").glob("*.js")))
         self.assertTrue((self.site / "_rational" / "islands.js").is_file())

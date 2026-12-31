@@ -120,6 +120,6 @@ something in the edition.
 ## Vocabulary
 
 `vocabulary/` holds the only accepted terms. Each term has an `id` that never changes, a `label`,
-accepted variants (`alt`) and a `note` on what it covers and what it doesn't. A new term comes with
-its note in the same pull request. Terms are never renamed or deleted: a replaced term gets
-`"deprecated": "<id of its replacement>"`.
+accepted variants (`alt`) and a `note` on what it covers and what it doesn't. It may have a
+`wikipedia` link to read more. A new term comes with its note in the same pull request. Terms are
+never renamed or deleted: a replaced term gets `"deprecated": "<id of its replacement>"`.
